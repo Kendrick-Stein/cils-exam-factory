@@ -1,0 +1,56 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "○ 1. **Orson Welles**\n\nDal 1 aprile al 5 ottobre 2026, il Museo Nazionale del Cinema presenta una mostra con oltre 400 materiali di Orson Welles, artista statunitense.\n\n○ 2. **Il Sodoma**\n\nDal 31 marzo al 6 settembre 2026, una mostra presenta Giovanni Antonio Bazzi, detto il Sodoma: un artista di Vercelli del periodo del Rinascimento.\n\n○ 3. **Nick Brandt**\n\nDal 18 marzo al 6 settembre 2026, circa 60 opere in quattro capitoli mostrano persone e animali colpiti dai cambiamenti del clima.\n\n○ 4. **Scarecrow**\n\nDal 12 marzo al 27 settembre 2026, mostra nel Padiglione B di Flash Back, a cura di Alessandro Bulgini e Christian Caliandro.\n\n○ 5. **Vermeer**\n\nDal 5 marzo al 29 giugno 2026, la mostra di Vermeer è dedicata a «Donna in blu che legge una lettera».\n\n○ 6. **MonumenTO**\n\nDal 26 febbraio al 7 settembre 2026, la mostra presenta le fotografie di Giorgio Boschetti: i monumenti di Torino appaiono in modo nuovo.",
+    "L3_OPTIONS": "A. Le fotografie permettono di vedere in modo diverso i monumenti della città, tra febbraio e settembre.  \nB. La donna che legge è il soggetto della mostra, che si può visitare fino alla fine di giugno.  \nC. Le opere sulle persone e sugli animali sono divise in quattro capitoli; la mostra termina in ottobre.  \nD. La mostra permette di conoscere un artista di Vercelli, conosciuto anche con un nome diverso dal suo.  \nE. Per vedere questi materiali al Museo Nazionale del Cinema, si può scegliere una data tra aprile e ottobre.  \nF. Questa mostra si visita nel Padiglione B; i due nomi indicati sono quelli delle persone che la curano.  \nG. Per vedere la donna con la lettera, si può scegliere una data tra luglio e settembre.  \nH. Queste opere mostrano gli effetti dei cambiamenti del clima sulla vita delle persone e degli animali."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | E | «Oltre 400 materiali» sono al «Museo Nazionale del Cinema», dal 1 aprile al 5 ottobre. 中文：注意展馆和月份。 |\n| L3.2 | D | «Giovanni Antonio Bazzi, detto il Sodoma» è «un artista di Vercelli»: Sodoma è un altro nome dello stesso artista. 中文：detto 表示又名。 |\n| L3.3 | H | Le opere mostrano «persone e animali colpiti dai cambiamenti del clima»; la chiusura è il 6 settembre. 中文：不是十月结束。 |\n| L3.4 | F | Il testo indica «Padiglione B» e «a cura di Alessandro Bulgini e Christian Caliandro». 中文：a cura di 表示由两人策划。 |\n| L3.5 | B | Il titolo è «Donna in blu che legge una lettera» e il periodo termina il «29 giugno 2026». 中文：六月结束，七月不能参观。 |\n| L3.6 | A | Le «fotografie di Giorgio Boschetti» mostrano «i monumenti di Torino» che «appaiono in modo nuovo». 中文：是城市的纪念建筑。 |",
+    "ANS_L3_UNUSED": "C, G. C sposta la chiusura delle opere sul clima da settembre a ottobre; G propone luglio–settembre per Vermeer, ma la mostra finisce il 29 giugno. 中文：两个干扰项都改变了日期。 Alternative corrette: nessuna."
+  },
+  "key": {
+    "L3.1": "E",
+    "L3.2": "D",
+    "L3.3": "H",
+    "L3.4": "F",
+    "L3.5": "B",
+    "L3.6": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "oltre",
+      "categoria": "avverbio",
+      "zh": "超过",
+      "en": "more than",
+      "esempio": "oltre 400 materiali"
+    },
+    {
+      "parola": "detto",
+      "categoria": "participio passato",
+      "zh": "又名",
+      "en": "called",
+      "esempio": "Giovanni Antonio Bazzi, detto il Sodoma"
+    },
+    {
+      "parola": "colpiti",
+      "categoria": "participio passato",
+      "zh": "受到影响的",
+      "en": "affected",
+      "esempio": "persone e animali colpiti dai cambiamenti del clima"
+    },
+    {
+      "parola": "a cura di",
+      "categoria": "locuzione",
+      "zh": "由……策划",
+      "en": "curated by",
+      "esempio": "a cura di Alessandro Bulgini e Christian Caliandro"
+    },
+    {
+      "parola": "monumenti",
+      "categoria": "nome plurale",
+      "zh": "纪念建筑",
+      "en": "monuments",
+      "esempio": "i monumenti di Torino appaiono in modo nuovo"
+    }
+  ]
+}

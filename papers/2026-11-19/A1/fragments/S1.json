@@ -1,0 +1,60 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "IN BIBLIOTECA",
+    "S1_TEXT_WITH_GAPS": "__La (0)__ biblioteca offre uno spazio per bambine e bambini da 0 a 10 anni circa. Qui __(1)__ sale sono due. In quella più piccola, __(2)__ bambini trovano mobili morbidi. Anche __(3)__ bebè possono prendere facilmente __(4)__ libri. Nelle sale si possono trovare __(5)__ fumetti, __(6)__ libri senza parole e __(7)__ poesie. Ci sono anche libri in altre lingue e libri con caratteri speciali, più facili da leggere. Sono disponibili anche audiolibri: sono libri da ascoltare. La biblioteca offre inoltre __(8)__ letture, __(9)__ laboratori e __(10)__ incontri per il pubblico."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | le | S1.6 | i |\n| S1.2 | i | S1.7 | le |\n| S1.3 | i | S1.8 | le |\n| S1.4 | i | S1.9 | i |\n| S1.5 | i | S1.10 | gli |",
+    "ANS_S1_NOTES": "**S1.1.** «sale sono due»: «sale» è femminile plurale; serve «le». 中文：阴性复数。\n\n**S1.2.** «bambini»: nome maschile plurale davanti a consonante semplice; serve «i». 中文：阳性复数。\n\n**S1.3.** «bebè possono»: «bebè» è invariabile, ma «possono» indica il plurale; davanti a b si usa «i». 中文：名词不变，动词提示复数。\n\n**S1.4.** «libri»: maschile plurale davanti a l; serve «i». 中文：阳性复数。\n\n**S1.5.** «fumetti»: maschile plurale davanti a f; serve «i». 中文：阳性复数。\n\n**S1.6.** «libri senza parole»: «senza parole» non cambia il genere o il numero di «libri»; serve «i». 中文：看中心词 libri。\n\n**S1.7.** «poesie»: femminile plurale; serve «le». 中文：阴性复数。\n\n**S1.8.** «letture»: femminile plurale; serve «le». 中文：阴性复数。\n\n**S1.9.** «laboratori»: maschile plurale davanti a l; serve «i». 中文：阳性复数。\n\n**S1.10.** «incontri»: maschile plurale davanti a vocale; serve «gli». 中文：阳性复数元音前用 gli。\n\nNon ci sono forme alternative di articolo determinativo per questi completamenti."
+  },
+  "key": {
+    "S1.1": "le",
+    "S1.2": "i",
+    "S1.3": "i",
+    "S1.4": "i",
+    "S1.5": "i",
+    "S1.6": "i",
+    "S1.7": "le",
+    "S1.8": "le",
+    "S1.9": "i",
+    "S1.10": "gli"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "morbidi",
+      "categoria": "aggettivo",
+      "zh": "柔软的",
+      "en": "soft",
+      "esempio": "«mobili morbidi»"
+    },
+    {
+      "parola": "facilmente",
+      "categoria": "avverbio",
+      "zh": "容易地",
+      "en": "easily",
+      "esempio": "«possono prendere facilmente»"
+    },
+    {
+      "parola": "senza parole",
+      "categoria": "espressione",
+      "zh": "没有文字的",
+      "en": "wordless",
+      "esempio": "«libri senza parole»"
+    },
+    {
+      "parola": "ascoltare",
+      "categoria": "verbo",
+      "zh": "听",
+      "en": "to listen",
+      "esempio": "«sono libri da ascoltare»"
+    },
+    {
+      "parola": "pubblico",
+      "categoria": "nome maschile",
+      "zh": "公众",
+      "en": "public",
+      "esempio": "«per il pubblico»"
+    }
+  ]
+}

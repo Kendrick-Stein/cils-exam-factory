@@ -1,0 +1,61 @@
+{
+  "prova": "L3",
+  "slots": {
+    "T3_TITLE": "VIAGGIO VERSO LE ISOLE",
+    "T3_PART_A": "A causa dello sciopero Trenitalia raggiungiamo Milano con un giorno di anticipo. Approfittiamo del tempo a disposizione per una visita all'interno del Duomo.",
+    "T3_PART_B": "Davanti a questo spettacolo, a quasi ottanta anni torniamo bambini. A piedi, sotto una leggera nevicata, raggiungiamo l'albergo, dove ceniamo alla norvegese.",
+    "T3_PART_C": "Lungo questa strada il bus si ferma spesso e attraversa villaggi e paesetti. I paesaggi sono indimenticabili: vediamo anche alcune renne! Arriviamo così alla nostra base.",
+    "T3_PART_D": "Da questa visita, che non facevamo da anni, passiamo a una passeggiata in Galleria fino alla Scala. Il mattino dopo prendiamo il bus per l'aeroporto di Bergamo.",
+    "T3_PART_E": "In questo centro ci sono molti negozi e ristorantini, e si sviluppa molta della vita sociale della zona. Quanto al nostro alloggio, è un monolocale.",
+    "T3_PART_F": "Questa cena non è male. Dopo la colazione, anch'essa norvegese, iniziamo il viaggio verso la nostra meta: Leknes, una piccola cittadina nell'isola di Vestagoy.",
+    "T3_PART_G": "Questo monolocale è nuovissimo e si trova in pieno centro, a buon prezzo: qui i prezzi sono alti! Per le escursioni usiamo i bus Weiss.",
+    "T3_PART_H": "Da questo aeroporto partiamo con un volo Norwegian e arriviamo a quello di Harstad-Narvik-Lofoten. È quasi buio, nevica e tutto è bianco: uno spettacolo.",
+    "T3_PART_I": "La base dei nostri spostamenti è proprio Leknes, la seconda cittadina dopo Svolver. Ha un piccolo aeroporto e tutti i servizi, compreso un grosso centro commerciale.",
+    "T3_PART_J": "Con questi bus visitiamo le varie località delle isole e per raggiungerle ci godiamo sempre uno splendido viaggio.",
+    "T3_PART_K": "Per raggiungere questa meta prendiamo il bus 300: il viaggio dura circa quattro ore, ma è spettacolare e il tempo passa velocemente. Il percorso segue la E10."
+  },
+  "answer_slots": {
+    "ANS_L3_SEQUENCE": "A-D-H-B-F-K-C-I-E-G-J",
+    "ANS_L3_ROWS": "| 1 | A | Inizio dato: lo «sciopero Trenitalia» spiega l'arrivo anticipato; la parte introduce la «visita all'interno del Duomo». |\n| 2 | D | «Questa visita» riprende la visita al Duomo in A; la parte termina con «l'aeroporto di Bergamo». 中文：questa visita 指参观大教堂。 |\n| 3 | H | «Da questo aeroporto» riprende Bergamo in D; il volo conduce al paesaggio definito «uno spettacolo». 中文：出发机场承接上段。 |\n| 4 | B | «Questo spettacolo» riprende la neve descritta in H; seguono l'arrivo in albergo e «ceniamo alla norvegese». |\n| 5 | F | «Questa cena» riprende «ceniamo» in B; dopo la colazione viene presentata «la nostra meta: Leknes». 中文：先晚餐，次日早餐后出发。 |\n| 6 | K | «Questa meta» riprende Leknes in F; il percorso del bus viene identificato come «la E10». |\n| 7 | C | «Questa strada» indica la E10 in K; dopo il percorso si annuncia l'arrivo «alla nostra base». 中文：strada 指 E10，不指机场。 |\n| 8 | I | «La base dei nostri spostamenti» chiarisce «la nostra base» in C; la descrizione introduce «un grosso centro commerciale». |\n| 9 | E | «In questo centro» riprende il centro commerciale in I, come confermano negozi e ristorantini; introduce poi «un monolocale». 中文：centro 此处指购物中心。 |\n| 10 | G | «Questo monolocale» riprende l'alloggio in E; la parte introduce i «bus Weiss» usati per le escursioni. |\n| 11 | J | «Questi bus» riprende i bus Weiss in G e chiude il racconto con le visite alle isole. Non sono ammesse sequenze alternative: ogni richiamo richiede il proprio antecedente. 中文：指观光巴士，不是前面的300路。 |"
+  },
+  "key": {
+    "L3.1": "A-D-H-B-F-K-C-I-E-G-J"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "sciopero",
+      "categoria": "nome maschile",
+      "zh": "罢工",
+      "en": "strike",
+      "esempio": "A causa dello sciopero Trenitalia raggiungiamo Milano con un giorno di anticipo."
+    },
+    {
+      "parola": "di anticipo",
+      "categoria": "locuzione avverbiale",
+      "zh": "提前",
+      "en": "early",
+      "esempio": "raggiungiamo Milano con un giorno di anticipo"
+    },
+    {
+      "parola": "nevicata",
+      "categoria": "nome femminile",
+      "zh": "降雪",
+      "en": "snowfall",
+      "esempio": "A piedi, sotto una leggera nevicata, raggiungiamo l'albergo, dove ceniamo alla norvegese."
+    },
+    {
+      "parola": "meta",
+      "categoria": "nome femminile",
+      "zh": "目的地",
+      "en": "destination",
+      "esempio": "iniziamo il viaggio verso la nostra meta: Leknes"
+    },
+    {
+      "parola": "a buon prezzo",
+      "categoria": "locuzione avverbiale",
+      "zh": "价格实惠",
+      "en": "at a good price",
+      "esempio": "Questo monolocale è nuovissimo e si trova in pieno centro, a buon prezzo"
+    }
+  ]
+}

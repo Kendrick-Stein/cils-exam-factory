@@ -1,0 +1,58 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "IL PRESTITO IN BIBLIOTECA",
+    "T2_TEXT": "Il servizio di prestito della Biblioteca Comunale Angelo Santilli è gratuito e disponibile per tutti. Per usare il servizio, serve la tessera. Devi richiederla di persona in biblioteca.\nGli adulti devono compilare un modulo e presentare un documento di identità valido. Devono anche dare il consenso al trattamento dei dati personali: significa dire sì all'uso delle proprie informazioni personali.\nPer i minori, un genitore o un tutore legale (la persona responsabile del minore per legge) compila e firma il modulo.\nCon la tessera puoi entrare anche nelle sezioni per bambini e ragazzi. Puoi prendere in prestito fino a 5 documenti insieme: libri, DVD, CD, audiolibri, guide turistiche e altro materiale. Puoi tenerli per un massimo di 30 giorni.",
+    "L2_ITEMS": "1. Per usare il servizio di prestito bisogna pagare. Vero ○ Falso ○\n2. Per chiedere la tessera devi andare in biblioteca. Vero ○ Falso ○\n3. Gli adulti devono presentare un documento di identità valido. Vero ○ Falso ○\n4. Gli adulti possono iscriversi senza dare il consenso al trattamento dei dati personali. Vero ○ Falso ○\n5. Per i minori, il modulo deve essere firmato dal minore stesso. Vero ○ Falso ○\n6. La tessera permette di entrare anche nelle sezioni per bambini e ragazzi. Vero ○ Falso ○\n7. Puoi prendere in prestito 6 documenti insieme. Vero ○ Falso ○\n8. Puoi tenere i documenti per 30 giorni. Vero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | F (Falso) | Il servizio «è gratuito»: non bisogna pagare. 中文：免费。 |\n| L2.2 | V (Vero) | Devi richiederla «di persona in biblioteca». 中文：本人到馆。 |\n| L2.3 | V (Vero) | Gli adulti devono «presentare un documento di identità valido». 中文：有效身份证件。 |\n| L2.4 | F (Falso) | Gli adulti «devono anche dare il consenso»: è necessario. 中文：同意是必要条件。 |\n| L2.5 | F (Falso) | «Un genitore o un tutore legale» compila e firma il modulo. 中文：由家长或法定监护人签字。 |\n| L2.6 | V (Vero) | «Con la tessera puoi entrare anche nelle sezioni per bambini e ragazzi». 中文：也可进入少儿区。 |\n| L2.7 | F (Falso) | Puoi prendere «fino a 5 documenti insieme»: 6 supera il limite. 中文：最多五份。 |\n| L2.8 | V (Vero) | Il periodo è «un massimo di 30 giorni»: 30 giorni sono consentiti. 中文：三十天在上限内。 |"
+  },
+  "key": {
+    "L2.1": "F || Falso",
+    "L2.2": "V || Vero",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "F || Falso",
+    "L2.6": "V || Vero",
+    "L2.7": "F || Falso",
+    "L2.8": "V || Vero"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "gratuito",
+      "categoria": "aggettivo",
+      "zh": "免费的",
+      "en": "free of charge",
+      "esempio": "Il servizio di prestito della Biblioteca Comunale Angelo Santilli è gratuito e disponibile per tutti."
+    },
+    {
+      "parola": "di persona",
+      "categoria": "locuzione avverbiale",
+      "zh": "亲自",
+      "en": "in person",
+      "esempio": "Devi richiederla di persona in biblioteca."
+    },
+    {
+      "parola": "compilare",
+      "categoria": "verbo",
+      "zh": "填写",
+      "en": "to fill in",
+      "esempio": "Gli adulti devono compilare un modulo e presentare un documento di identità valido."
+    },
+    {
+      "parola": "tutore legale",
+      "categoria": "locuzione nominale",
+      "zh": "法定监护人",
+      "en": "legal guardian",
+      "esempio": "Per i minori, un genitore o un tutore legale (la persona responsabile del minore per legge) compila e firma il modulo."
+    },
+    {
+      "parola": "un massimo di",
+      "categoria": "locuzione",
+      "zh": "最多",
+      "en": "a maximum of",
+      "esempio": "Puoi tenerli per un massimo di 30 giorni."
+    }
+  ]
+}

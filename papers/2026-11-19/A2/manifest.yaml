@@ -1,0 +1,122 @@
+exam: cils
+level: A2
+session: '2026-11-19'
+title: CILS A2 (adulti) · Esercitazione
+status: published
+sources:
+- id: T1
+  url: https://www.rainews.it/tgr/sicilia/articoli/2026/05/sicilia-scuole-aperte-anche-destate-5110d6cb-8704-481e-b73b-d58c8508eb64.html
+  title: 'Sicilia: scuole aperte anche d''estate'
+  publisher: RaiNews
+  accessed: '2026-08-08'
+  origin: pool/be13d8b452dc.md
+  published: '2026-05-18'
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: Semplificare solo lessico amministrativo e dividere i periodi lunghi;
+    conservare cifre e fatti. Scenario storico estate 2026.
+  words_used: 191
+- id: T2
+  url: https://decentramento.comune.torino.it/circoscrizione5/vivere-circoscrizione/luoghi/giardino-don-gnocchi
+  title: Giardino Don Gnocchi — giochi d’acqua
+  publisher: Città di Torino, Circoscrizione 5
+  accessed: '2026-08-06'
+  origin: pool/7d5720811232.md
+  published: '2026-06-04'
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: 'Avviso informativo di servizio, non regolamento: mantenere orari e
+    disponibilità; semplificare il paragrafo sulla riqualificazione senza aggiungere
+    prescrizioni. Scenario storico estate 2026.'
+  words_used: 166
+- id: T3
+  url: https://www.comune.torino.it/vivere-comune/eventi?f%5B0%5D=argomenti_eventi%3A388&f%5B1%5D=quando%3Anext_seven_days&f%5B2%5D=quando_picker%3A2026-05-16&page=2
+  title: Eventi
+  publisher: Città di Torino
+  accessed: '2026-08-07'
+  origin: pool/8bd1f11f3106.md
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: 'Conservare tutte le sei schede e le date storiche. La scheda Vermeer
+    contiene solo titolo e intervallo: utilizzarla per abbinamento su opera/date,
+    senza inventare descrizioni. Semplificare lessico artistico negli altri annunci.'
+  words_used: 145
+- id: T4
+  url: https://www.trenitalia.com/it/offerte/offerta-viaggia-con-me.html
+  title: Offerta Viaggia con me
+  publisher: Trenitalia
+  accessed: '2026-08-07'
+  origin: pool/64b26d0a8c2c.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Dividere il periodo e semplificare la condizione; mantenere limite di
+    otto viaggi, tratte e condizioni. Offerta storica del giorno di acquisizione.
+  words_used: 100
+- id: T5
+  url: https://www.bimbieviaggi.it/2018/06/11/family-hotel-in-romagna-blu-suite-igea-marina/
+  title: 'Family Hotel in Romagna: la nostra esperienza al Blu Suite Hotel di Bellaria
+    Igea Marina (Rimini)'
+  publisher: Bimbi e Viaggi
+  accessed: '2026-08-07'
+  origin: pool/5fcc79325d4e.md
+  published: '2018-06-11'
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: 'Recensione e testimonianza adattate per il cloze: semplificato il lessico,
+    inseriti riferimenti temporali e integrate nella testimonianza le età indicate
+    in calce; omesso il richiamo promozionale.'
+  words_used: 105
+- id: T6
+  url: https://www.trenitalia.com/it/regionale/nuovo-biglietto-digitale-regionale.html
+  title: Biglietto Digitale Regionale
+  publisher: Trenitalia
+  accessed: '2026-08-07'
+  origin: pool/6aeed0f1da72.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: Dividere la lunga condizionale e facilitare «accreditato» e «circuito
+    bancario» preservando tutte le condizioni. Informazioni storiche alla data di
+    acquisizione.
+  words_used: 114
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/A2.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-11-19'
+  - stage: corpus
+    at: '2026-11-19'
+  - stage: authoring
+    at: '2026-11-19T10:46:58+00:00'
+  - stage: assembly
+    at: '2026-11-19T10:46:58+00:00'
+  - stage: assembly
+    at: '2026-11-19T10:47:42+00:00'
+  - stage: blind_validation
+    at: '2026-11-19T10:49:00+00:00'
+    agreement: 46/46
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-11-19T11:00:00+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-11-19T11:00:00+00:00'
+    result: pass
+    issues: 0
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 46
+  final_agreement: 46
+  agreement: 46/46
+  flags: 0
+  mismatches: 0
+  result: pass

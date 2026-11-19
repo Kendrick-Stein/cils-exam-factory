@@ -1,0 +1,58 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "GIOCHI D'ACQUA NEI PARCHI — ESTATE 2026",
+    "T2_TEXT": "Dal 30 maggio 2026 sono tornati in funzione i giochi d'acqua del parco Di Vittorio, del parco Carrara, del giardino Don Gnocchi e del giardino Madre Teresa di Calcutta. I giochi saranno attivi tutti i giorni, dalle ore 10 alle 19. È quindi possibile giocare con l'acqua sia la mattina sia il pomeriggio.\n\nQueste aree con giochi d'acqua hanno aperto nel 2024. Fanno parte dei lavori per migliorare otto aree verdi della città, realizzati grazie ai fondi PON METRO REACT-EU. Fin dalla loro apertura, i giochi sono piaciuti molto ai bambini e alle famiglie. Durante l'estate offrono occasioni per divertirsi e stare al fresco, soprattutto nelle giornate più calde.\n\nPer i giochi d'acqua del giardino Peppino Impastato bisogna invece aspettare ancora qualche giorno. Una parte dell'impianto è danneggiata e sono in corso i lavori per cambiarla. I giochi torneranno in funzione nei prossimi giorni, quando questi lavori saranno finiti. La riapertura riguarda quindi anche questo giardino, ma avverrà più tardi rispetto agli altri luoghi indicati.",
+    "L2_ITEMS": "1. I giochi del giardino Don Gnocchi funzionano di nuovo dal 30 maggio 2026. Vero ○ Falso ○\n2. Nei quattro luoghi indicati all'inizio, i giochi d'acqua chiudono alle 18. Vero ○ Falso ○\n3. Si può giocare con l'acqua anche nel pomeriggio. Vero ○ Falso ○\n4. Le aree con giochi d'acqua hanno aperto per la prima volta nel 2026. Vero ○ Falso ○\n5. I lavori per migliorare gli spazi verdi hanno riguardato quattro aree della città. Vero ○ Falso ○\n6. I giochi sono piaciuti a bambini e famiglie già dalla loro apertura. Vero ○ Falso ○\n7. Al giardino Peppino Impastato i lavori servono a cambiare una parte danneggiata. Vero ○ Falso ○\n8. Al giardino Peppino Impastato i giochi ripartiranno prima della fine dei lavori. Vero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | V — Vero | Il testo dice «Dal 30 maggio 2026 sono tornati in funzione» e comprende il giardino Don Gnocchi. 中文：恢复开放。 |\n| L2.2 | F — Falso | L'orario indicato è «dalle ore 10 alle 19»: la chiusura è alle 19. 中文：注意结束时间。 |\n| L2.3 | V — Vero | Il testo precisa «sia la mattina sia il pomeriggio». 中文：上午和下午都可以。 |\n| L2.4 | F — Falso | Le aree «hanno aperto nel 2024»; il 2026 è l'anno del ritorno in funzione. 中文：首次开放与恢复开放不同。 |\n| L2.5 | F — Falso | Si parla di lavori «per migliorare otto aree verdi della città», non quattro. 中文：四处开放地点不等于八处改造区域。 |\n| L2.6 | V — Vero | «Fin dalla loro apertura, i giochi sono piaciuti molto ai bambini e alle famiglie». 中文：从开放之初就受欢迎。 |\n| L2.7 | V — Vero | «Una parte dell'impianto è danneggiata» e i lavori servono «per cambiarla». 中文：更换损坏部件。 |\n| L2.8 | F — Falso | Ripartiranno «quando questi lavori saranno finiti», dunque dopo la conclusione dei lavori. 中文：完工后，不是完工前。 |"
+  },
+  "key": {
+    "L2.1": "V || Vero",
+    "L2.2": "F || Falso",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "F || Falso",
+    "L2.6": "V || Vero",
+    "L2.7": "V || Vero",
+    "L2.8": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "in funzione",
+      "categoria": "locuzione",
+      "zh": "运转中",
+      "en": "in operation",
+      "esempio": "Dal 30 maggio 2026 sono tornati in funzione i giochi d'acqua"
+    },
+    {
+      "parola": "aree verdi",
+      "categoria": "nome plurale",
+      "zh": "绿地",
+      "en": "green spaces",
+      "esempio": "Fanno parte dei lavori per migliorare otto aree verdi della città"
+    },
+    {
+      "parola": "stare al fresco",
+      "categoria": "locuzione verbale",
+      "zh": "乘凉",
+      "en": "to stay cool",
+      "esempio": "Durante l'estate offrono occasioni per divertirsi e stare al fresco"
+    },
+    {
+      "parola": "danneggiata",
+      "categoria": "aggettivo",
+      "zh": "损坏的",
+      "en": "damaged",
+      "esempio": "Una parte dell'impianto è danneggiata"
+    },
+    {
+      "parola": "riapertura",
+      "categoria": "nome femminile",
+      "zh": "重新开放",
+      "en": "reopening",
+      "esempio": "La riapertura riguarda quindi anche questo giardino"
+    }
+  ]
+}

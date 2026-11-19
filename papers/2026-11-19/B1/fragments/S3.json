@@ -1,0 +1,69 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "PIÙ LIBRI PER GLI ASILI NIDO",
+    "S3_TEXT_WITH_GAPS": "Dopo quattro anni di sperimentazione, #ioleggoperché __apre (0)__ per la prima volta le __(1)__ a tutti gli asili nido italiani. Dal 1° settembre le strutture __(2)__ per i bambini da zero a tre anni di tutto il Paese potranno __(3)__ all’iniziativa sociale dell’Associazione Italiana Editori (AIE) a favore delle biblioteche __(4)__. Potranno così partecipare alla campagna nazionale di __(5)__ di libri, in __(6)__ dal 7 al 15 novembre 2026.\n\nL’apertura nazionale è resa possibile grazie al __(7)__ di Fondazione Cariplo. Dal 2022 la Fondazione ha accompagnato lo __(8)__ del progetto sperimentale __(9)__ ai nidi, realizzato in Lombardia e nelle province di Novara e Verbano-Cusio-Ossola, territorio di riferimento della Fondazione.\n\nI nidi aderenti potranno __(10)__ alla piattaforma www.ioleggoperche.it dal 1° settembre e, a partire dal 9 settembre, gemellarsi con un massimo di cinque librerie del territorio, cioè __(11)__ un rapporto di collaborazione con questi negozi.\n\nDurante la campagna nazionale, dal 7 al 15 novembre, famiglie e cittadini potranno __(12)__ e donare libri __(13)__ alle biblioteche dei nidi aderenti presso le librerie gemellate. Contribuiranno così a far __(14)__ il patrimonio __(15)__ a disposizione dei più piccoli.",
+    "S3_OPT0_A": "apre",
+    "S3_OPT0_B": "annulla",
+    "S3_OPT0_C": "sospende",
+    "S3_OPT0_D": "chiude",
+    "S3_OPTION_ROWS": "| 1. | prenotazioni | assunzioni | iscrizioni | ordinazioni |\n| 2. | educative | produttive | alberghiere | sanitarie |\n| 3. | rinunciare | opporsi | sfuggire | aderire |\n| 4. | industriali | scolastiche | commerciali | sportive |\n| 5. | traduzione | riparazione | spedizione | donazione |\n| 6. | pericolo | ritardo | programma | silenzio |\n| 7. | sostegno | rifiuto | distacco | fallimento |\n| 8. | scioglimento | sviluppo | smantellamento | blocco |\n| 9. | vietato | sottratto | dedicato | estraneo |\n| 10. | opporsi | sottrarsi | ribellarsi | iscriversi |\n| 11. | interrompere | stabilire | sciogliere | escludere |\n| 12. | acquistare | vendere | restituire | noleggiare |\n| 13. | sottratti | negati | estranei | destinati |\n| 14. | crescere | diminuire | scomparire | crollare |\n| 15. | immobiliare | finanziario | librario | industriale |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | C — iscrizioni | «A tutti gli asili nido» e «iscriversi alla piattaforma» indicano la registrazione dei partecipanti. 中文：报名。 |\n| S3.2 | A — educative | Le strutture sono «asili nido», rivolti ai bambini da zero a tre anni: hanno una funzione educativa. 中文：教育机构。 |\n| S3.3 | D — aderire | «Potranno così partecipare» chiarisce che si tratta di aderire all’iniziativa. Alternativa utile fuori dalle opzioni: prendere parte all’iniziativa. 中文：加入、参与。 |\n| S3.4 | B — scolastiche | Le biblioteche appartengono ai nidi, descritti come strutture educative: sono quindi scolastiche. 中文：学校的。 |\n| S3.5 | D — donazione | «Donare libri» esplicita lo scopo della campagna di donazione. 中文：捐赠。 |\n| S3.6 | C — programma | «Dal 7 al 15 novembre 2026» indica le date previste: la campagna è «in programma». Alternativa utile: prevista. 中文：计划举行。 |\n| S3.7 | A — sostegno | «Resa possibile grazie al» richiede un aiuto; la Fondazione ha accompagnato il progetto. 中文：支持。 |\n| S3.8 | B — sviluppo | Il passaggio dalla sperimentazione all’apertura nazionale rappresenta lo «sviluppo del progetto». 中文：发展。 |\n| S3.9 | C — dedicato | L’iniziativa riguarda gli asili nido: il progetto è «dedicato ai nidi». 中文：面向托儿所。 |\n| S3.10 | D — iscriversi | La piattaforma serve alle iscrizioni, aperte dal 1° settembre. 中文：在平台报名。 |\n| S3.11 | B — stabilire | «Gemellarsi» significa qui creare un rapporto di collaborazione. Alternativa utile: instaurare. 中文：建立合作关系。 |\n| S3.12 | A — acquistare | I cittadini comprano i libri nelle librerie per poi donarli ai nidi; vendere, restituire o noleggiare non descrive questa operazione. Alternativa utile: comprare. 中文：购买后捐赠。 |\n| S3.13 | D — destinati | Le biblioteche dei nidi ricevono i libri donati: sono i destinatari. 中文：供给、送往。 |\n| S3.14 | A — crescere | La donazione aggiunge libri alle biblioteche e ne fa «crescere il patrimonio». 中文：使馆藏增加。 |\n| S3.15 | C — librario | Il patrimonio è formato dai libri delle biblioteche: è quindi «librario». 中文：图书的。 |"
+  },
+  "key": {
+    "S3.1": "C",
+    "S3.2": "A",
+    "S3.3": "D",
+    "S3.4": "B",
+    "S3.5": "D",
+    "S3.6": "C",
+    "S3.7": "A",
+    "S3.8": "B",
+    "S3.9": "C",
+    "S3.10": "D",
+    "S3.11": "B",
+    "S3.12": "A",
+    "S3.13": "D",
+    "S3.14": "A",
+    "S3.15": "C"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "asili nido",
+      "categoria": "locuzione nominale",
+      "zh": "托儿所",
+      "en": "nurseries",
+      "esempio": "«a tutti gli asili nido italiani»"
+    },
+    {
+      "parola": "a favore",
+      "categoria": "locuzione prepositiva",
+      "zh": "为了支持",
+      "en": "in support of",
+      "esempio": "«a favore delle biblioteche»"
+    },
+    {
+      "parola": "gemellarsi",
+      "categoria": "verbo pronominale",
+      "zh": "结成合作伙伴",
+      "en": "to twin / partner",
+      "esempio": "«gemellarsi con un massimo di cinque librerie del territorio»"
+    },
+    {
+      "parola": "aderenti",
+      "categoria": "aggettivo",
+      "zh": "参与的",
+      "en": "participating",
+      "esempio": "«I nidi aderenti potranno»"
+    },
+    {
+      "parola": "a disposizione",
+      "categoria": "locuzione",
+      "zh": "可供使用",
+      "en": "available",
+      "esempio": "«a disposizione dei più piccoli»"
+    }
+  ]
+}

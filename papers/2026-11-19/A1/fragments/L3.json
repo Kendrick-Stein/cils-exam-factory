@@ -1,0 +1,47 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "1. **Vason in festa**\n\nGiovedì la festa comincia alle quattordici e finisce alle ventitré. Da venerdì a domenica comincia alle dieci e finisce alle ventitré.\n\n2. **Storie per orecchie curiose**\n\nDomenica 17 agosto, al Parco Giochi Vason, storie per bambini dai tre anni. Appuntamento alle diciassette. La partecipazione è gratuita per i bambini.\n\n3. **Laboratorio creativo**\n\nLunedì 18 agosto, al Malgone Candriai, appuntamento alle quindici con il laboratorio creativo di attività varie. Questo è l’ottavo appuntamento del laboratorio.\n\n4. **Sagra de la Luganega**\n\nVenerdì 22, sabato 23 e domenica 24 agosto, sagra a Vason, Piazza Padre Cetto. Ingresso gratuito, ma pasti, bevande e prodotti sono a pagamento.",
+    "L3_OPTIONS": "A. Per queste storie, i bambini non pagano: possono partecipare dai tre anni.  \nB. Alla sagra si entra gratis e non si pagano neanche pasti e bevande.  \nC. Per la festa, il giovedì si comincia più tardi degli altri giorni.  \nD. Per queste attività creative, ci vediamo lunedì pomeriggio al Malgone Candriai.  \nE. Alla sagra si entra gratis, ma si paga per mangiare e bere.  \nF. Per la festa, il giovedì si comincia alla stessa ora del venerdì."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | C | Giovedì si comincia «alle quattordici»; da venerdì a domenica «alle dieci». Il giovedì si comincia quindi più tardi. 中文：周四开始得更晚。 |\n| L3.2 | A | Le storie sono «per bambini dai tre anni» e «La partecipazione è gratuita». 中文：三岁及以上；免费参加。 |\n| L3.3 | D | Il laboratorio è «Lunedì 18 agosto, al Malgone Candriai», «alle quindici»: è pomeriggio. 中文：十五点即下午三点。 |\n| L3.4 | E | Il testo distingue «Ingresso gratuito» da «pasti, bevande e prodotti sono a pagamento». 中文：免费入场，餐饮收费。 |",
+    "ANS_L3_UNUSED": "B e F. B è esclusa perché pasti e bevande sono «a pagamento»; F è esclusa perché giovedì si comincia alle quattordici e venerdì alle dieci. 中文：入场免费不等于餐饮免费；注意不同日期的开始时间。 Nessun abbinamento alternativo è corretto."
+  },
+  "key": {
+    "L3.1": "C",
+    "L3.2": "A",
+    "L3.3": "D",
+    "L3.4": "E"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "dai tre anni",
+      "categoria": "espressione",
+      "zh": "从三岁起",
+      "en": "from age three",
+      "esempio": "storie per bambini dai tre anni"
+    },
+    {
+      "parola": "gratuita",
+      "categoria": "aggettivo",
+      "zh": "免费的",
+      "en": "free of charge",
+      "esempio": "La partecipazione è gratuita per i bambini."
+    },
+    {
+      "parola": "appuntamento",
+      "categoria": "nome maschile",
+      "zh": "约定的活动时间",
+      "en": "scheduled meeting",
+      "esempio": "appuntamento alle quindici con il laboratorio creativo di attività varie"
+    },
+    {
+      "parola": "bevande",
+      "categoria": "nome femminile plurale",
+      "zh": "饮料",
+      "en": "drinks",
+      "esempio": "pasti, bevande e prodotti sono a pagamento."
+    }
+  ]
+}

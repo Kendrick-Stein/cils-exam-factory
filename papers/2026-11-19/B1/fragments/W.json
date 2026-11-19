@@ -1,0 +1,18 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Racconta un'esperienza in cui hai preparato qualcosa insieme a una persona della tua famiglia. Descrivi che cosa avete fatto, come vi siete organizzati e che cosa ti è piaciuto di più.",
+    "W2_PROMPT": "Vuoi preparare un video di auguri per il compleanno di un amico. Scrivi un'e-mail a un'amica per coinvolgerla nella preparazione.",
+    "W2_REQ_1": "spiegare la tua idea e invitarla a partecipare;",
+    "W2_REQ_2": "proporre dove e quando incontrarvi;",
+    "W2_REQ_3": "chiederle di portare qualcosa e spiegare a che cosa servirà."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Sabato scorso ho aiutato mia nonna a riordinare le fotografie di famiglia. Volevamo preparare un album per il compleanno di mio padre. Sul tavolo della cucina c'erano tre scatole piene di foto, alcune senza data.\n\nAll'inizio pensavo che fosse un lavoro noioso, ma poi mia nonna ha cominciato a raccontare piccoli episodi della sua giovinezza. Mentre sceglievamo le immagini, ho scoperto che mio padre da bambino aveva paura delle biciclette. Abbiamo riso molto e scritto una breve descrizione sotto ogni fotografia.\n\nAlla fine abbiamo decorato la copertina insieme. Mi è piaciuto soprattutto ascoltare quei ricordi: ora conosco meglio la mia famiglia e vorrei ripetere questa esperienza con mio nonno.",
+    "MODEL_W1_PHRASES": "«riordinare le fotografie»（整理照片）; «ha cominciato a raccontare»（开始讲述）; «Mentre sceglievamo le immagini»（当我们挑选照片时）; «vorrei ripetere questa esperienza»（我想再体验一次）。\n\nIl modello presenta l'attività, la sua organizzazione e il momento preferito. L'imperfetto descrive lo sfondo e le azioni in corso; il passato prossimo racconta gli eventi conclusi（背景与已完成事件的区别）. Alternativa utile: «Mi piacerebbe ripetere questa esperienza».",
+    "MODEL_W2": "Ciao Marta,\n\nsabato vorrei registrare un breve video di auguri per Luca, che compie trent'anni. Ti va di partecipare? Potremmo incontrarci a casa mia alle quattro: in salotto c'è abbastanza spazio e possiamo lavorare tranquilli. Puoi portare la tua chitarra? Sarebbe bello cantare insieme una canzone che gli piace. Fammi sapere se sei libera, così preparo tutto prima del tuo arrivo.\n\nUn abbraccio,\nGiulia",
+    "MODEL_W2_PHRASES": "«Ti va di partecipare?»（你想参加吗？）; «Potremmo incontrarci»（我们可以见面）; «Puoi portare…?»（你能带……吗？）; «Fammi sapere»（告诉我）。\n\nIl modello copre i tre punti: invita alla registrazione, propone luogo e orario e chiede una chitarra per cantare. «Ti va di» introduce un invito informale（后接动词原形）. Alternativa utile: «Hai voglia di partecipare?»."
+  },
+  "key": {},
+  "glossario_candidates": []
+}

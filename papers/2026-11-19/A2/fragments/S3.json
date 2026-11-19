@@ -1,0 +1,61 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "IL BIGLIETTO DIGITALE REGIONALE",
+    "S3_TEXT_WITH_GAPS": "Il Biglietto Digitale Regionale è un __biglietto (0)__ flessibile: puoi __(1)__ facilmente il giorno e l’ora del tuo __(2)__ e ricevere assistenza e informazioni personalizzate.\n\nHai comprato il biglietto con un __(3)__ elettronico? Il tuo viaggio è interamente con Trenitalia? In questo caso puoi ottenere da solo il rimborso del 100% del __(4)__ del biglietto fino alle 23:59 del giorno __(5)__ la partenza. Basta usare la __(6)__ “Gestisci biglietto” nella tua area riservata sul sito o sull’App Trenitalia.\n\nI soldi tornano sullo stesso strumento di pagamento usato per l’__(7)__, secondo i tempi della banca.\n\nFino alle 23:59 del giorno prima del viaggio puoi cambiare data e ora quante volte vuoi: il numero dei cambi è __(8)__.",
+    "S3_OPT0_A": "biglietto",
+    "S3_OPT0_B": "bagaglio",
+    "S3_OPT0_C": "binario",
+    "S3_OPTION_ROWS": "| 1. | stampare | cambiare | piegare |\n| 2. | pasto | lavoro | viaggio |\n| 3. | pagamento | bagaglio | percorso |\n| 4. | peso | prezzo | numero |\n| 5. | precedente | successivo | corrente |\n| 6. | vettura | stazione | funzione |\n| 7. | arrivo | annuncio | acquisto |\n| 8. | illimitato | ridotto | fisso |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B — cambiare | «Cambiare […] il giorno e l’ora» significa scegliere una nuova data o un nuovo orario; non si possono stampare o piegare il giorno e l’ora. 中文：更改日期和时间。 Alternativa utile fuori dalle opzioni: modificare. |\n| S3.2 | C — viaggio | «Il giorno e l’ora del tuo viaggio» si riferisce allo spostamento con il Biglietto Digitale Regionale; il testo parla di viaggiare con Trenitalia. 中文：指乘车行程。 |\n| S3.3 | A — pagamento | «Comprato […] con un pagamento elettronico» indica come hai pagato; bagaglio e percorso non sono modi di pagare. 中文：电子支付是退款条件之一。 |\n| S3.4 | B — prezzo | «Il rimborso del 100% del prezzo» riguarda tutti i soldi pagati per il biglietto, non il suo peso o numero. 中文：退还全部票价。 |\n| S3.5 | A — precedente | «Fino alle 23:59 del giorno precedente la partenza» indica il giorno prima; successivo indica il giorno dopo e corrente il giorno in corso. 中文：precedente＝前一天。 |\n| S3.6 | C — funzione | «La funzione “Gestisci biglietto” […] sul sito o sull’App» è uno strumento digitale, non una vettura o una stazione. 中文：网站或应用内的功能。 |\n| S3.7 | C — acquisto | «Strumento di pagamento usato per l’acquisto» è quello con cui hai comprato il biglietto; arrivo e annuncio non indicano questa operazione. 中文：退款退回原支付工具。 |\n| S3.8 | A — illimitato | «Quante volte vuoi» chiarisce che il numero dei cambi è «illimitato», senza un massimo; non è ridotto né fisso. 中文：次数不限，但须在规定期限内。 Alternativa utile fuori dalle opzioni: senza limiti. |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "C",
+    "S3.3": "A",
+    "S3.4": "B",
+    "S3.5": "A",
+    "S3.6": "C",
+    "S3.7": "C",
+    "S3.8": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "flessibile",
+      "categoria": "aggettivo",
+      "zh": "灵活的",
+      "en": "flexible",
+      "esempio": "Il Biglietto Digitale Regionale è un biglietto flessibile"
+    },
+    {
+      "parola": "assistenza",
+      "categoria": "nome femminile",
+      "zh": "协助，帮助",
+      "en": "assistance",
+      "esempio": "ricevere assistenza e informazioni personalizzate"
+    },
+    {
+      "parola": "rimborso",
+      "categoria": "nome maschile",
+      "zh": "退款",
+      "en": "refund",
+      "esempio": "puoi ottenere da solo il rimborso del 100% del prezzo del biglietto"
+    },
+    {
+      "parola": "area riservata",
+      "categoria": "espressione nominale",
+      "zh": "个人专区",
+      "en": "personal account area",
+      "esempio": "nella tua area riservata sul sito o sull’App Trenitalia"
+    },
+    {
+      "parola": "quante volte vuoi",
+      "categoria": "espressione",
+      "zh": "想多少次就多少次",
+      "en": "as many times as you like",
+      "esempio": "puoi cambiare data e ora quante volte vuoi"
+    }
+  ]
+}

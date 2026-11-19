@@ -1,0 +1,70 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "COME NASCE UN LIBRO DI CUCINA",
+    "S2_TEXT_WITH_GAPS": "Guido Tommasi *(raccontare)* __racconta (0)__ come nasce un libro di cucina.\n\n**Oggi come *(nascere)* __(1)__ un libro da voi?**\nLe idee *(arrivare)* __(2)__ da entrambi i lati. Ogni volta noi *(valutare)* __(3)__ le proposte e, quando occorre, *(chiedere)* __(4)__ modifiche. Oggi *(avere)* __(5)__ anche autori storici con cui *(lavorare)* __(6)__ abitualmente. Da loro possiamo ricevere suggerimenti per nuovi progetti e chiedere delle cose.\n\n**Rispetto al periodo precedente a questa intervista, che cosa *(cambiare)* __(7)__ fino a oggi?**\nPrima *(produrre)* __(8)__ più libri e *(essere)* __(9)__ meno attenti. Fino a oggi la nostra attenzione alla qualità *(aumentare)* __(10)__: adesso produciamo meno. In ogni progetto *(cercare)* __(11)__ storie e autori capaci di raccontarle.\n\n**Che cosa *(rendere)* __(12)__ buona un'idea?**\nSpesso ciò che *(mancare)* __(13)__ non è cosa mangiare, ma perché. Oggi, come sempre, il cibo *(accompagnare)* __(14)__ i momenti importanti delle famiglie. Ogni volta noi *(raccontare)* __(15)__ storie insieme alle ricette.\n\n**Se mancasse una storia, *(essere)* __(16)__ più difficile vendere il libro?**\nSì. Senza una storia la vendita sarebbe più difficile.\n\n**Se dovesse definire questa produzione, come *(chiamarla)* __(17)__?**\nLetteraria.\n\n**Oggi conoscete le proposte attuali; quali storie gli autori *(proporre)* __(18)__ in futuro e quali progetti voi *(scegliere)* __(19)__ allora?**\nNon possiamo saperlo: sul cibo si possono costruire infinite storie.\n\n**Se avesse ancora un momento, Le *(piacere)* __(20)__ spiegare il rapporto tra cibo e vita?**\nIl cibo unisce le esperienze personali, sociali e familiari."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| 1 | nasce | Indicativo presente | 11 | cerchiamo | Indicativo presente |\n| 2 | arrivano | Indicativo presente | 12 | rende | Indicativo presente |\n| 3 | valutiamo | Indicativo presente | 13 | manca | Indicativo presente |\n| 4 | chiediamo | Indicativo presente | 14 | accompagna | Indicativo presente |\n| 5 | abbiamo | Indicativo presente | 15 | raccontiamo | Indicativo presente |\n| 6 | lavoriamo | Indicativo presente | 16 | sarebbe | Condizionale presente |\n| 7 | è cambiato | Indicativo passato prossimo | 17 | la chiamerebbe | Condizionale presente |\n| 8 | producevamo | Indicativo imperfetto | 18 | proporranno | Indicativo futuro semplice |\n| 9 | eravamo | Indicativo imperfetto | 19 | sceglierete | Indicativo futuro semplice |\n| 10 | è aumentata | Indicativo passato prossimo | 20 | piacerebbe | Condizionale presente |",
+    "ANS_S2_NOTES": "1. **nasce** — «Oggi» introduce il processo abituale; soggetto singolare «un libro».\n\n2. **arrivano** — «Le idee» è plurale; la risposta descrive il funzionamento attuale introdotto da «Oggi».\n\n3. **valutiamo** — «Ogni volta noi» indica una procedura abituale attuale.\n\n4. **chiediamo** — «Ogni volta» e «quando occorre» collocano anche la richiesta nelle abitudini attuali.\n\n5. **abbiamo** — «Oggi» e il soggetto «noi» della risposta richiedono la prima persona plurale.\n\n6. **lavoriamo** — «Oggi» e «abitualmente» descrivono una collaborazione attuale ricorrente.\n\n7. **è cambiato** — «Fino a oggi» chiede un bilancio del cambiamento già avvenuto; «che cosa» richiede il singolare. 中文：截至现在的变化，助动词也填入。\n\n8. **producevamo** — «Prima» riprende il periodo precedente all’intervista: produzione abituale contrapposta ad «adesso produciamo meno». 中文：过去的惯常状态。\n\n9. **eravamo** — «Prima» descrive anche lo stato di minore attenzione, contrapposto a quello attuale.\n\n10. **è aumentata** — «Fino a oggi» presenta il risultato attuale dell’aumento; il participio concorda con «attenzione». 中文：attenzione 为阴性，填完整形式。\n\n11. **cerchiamo** — «In ogni progetto» esprime il criterio abituale attuale del soggetto «noi».\n\n12. **rende** — La domanda riguarda una qualità generale attuale; soggetto «che cosa».\n\n13. **manca** — «Spesso» e «non è» collocano la mancanza nel presente abituale.\n\n14. **accompagna** — «Oggi, come sempre» presenta una funzione generale del cibo; soggetto singolare.\n\n15. **raccontiamo** — «Ogni volta noi» indica la pratica editoriale abituale attuale.\n\n16. **sarebbe** — «Se mancasse» introduce l’ipotesi presente; la conseguenza è al condizionale. 中文：se + 未完成虚拟式，主句用条件式。\n\n17. **la chiamerebbe** — «Se dovesse» regge una conseguenza ipotetica; il soggetto è il Lei di cortesia. «La» riprende «questa produzione» e va dentro la risposta. 中文：代词置于变位动词前。\n\n18. **proporranno** — «In futuro» contrasta con «Oggi» e «attuali»: si chiedono proposte ancora sconosciute; soggetto plurale «gli autori». 中文：将来时词干 proporr-。\n\n19. **sceglierete** — «Allora» riprende «in futuro», in contrasto con le proposte attuali; soggetto esplicito «voi». 中文：scegliere 的将来时为 sceglierete。\n\n20. **piacerebbe** — «Se avesse ancora un momento» introduce una richiesta cortese ipotetica; il soggetto grammaticale è «spiegare», quindi terza persona singolare. 中文：Le 是间接宾语，不是主语。\n\nAlternative: nessuna variante prevista nella chiave."
+  },
+  "key": {
+    "S2.1": "nasce",
+    "S2.2": "arrivano",
+    "S2.3": "valutiamo",
+    "S2.4": "chiediamo",
+    "S2.5": "abbiamo",
+    "S2.6": "lavoriamo",
+    "S2.7": "è cambiato",
+    "S2.8": "producevamo",
+    "S2.9": "eravamo",
+    "S2.10": "è aumentata",
+    "S2.11": "cerchiamo",
+    "S2.12": "rende",
+    "S2.13": "manca",
+    "S2.14": "accompagna",
+    "S2.15": "raccontiamo",
+    "S2.16": "sarebbe",
+    "S2.17": "la chiamerebbe",
+    "S2.18": "proporranno",
+    "S2.19": "sceglierete",
+    "S2.20": "piacerebbe"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "proposte",
+      "categoria": "nome femminile plurale",
+      "zh": "提议",
+      "en": "proposals",
+      "esempio": "Oggi conoscete le proposte attuali"
+    },
+    {
+      "parola": "suggerimenti",
+      "categoria": "nome maschile plurale",
+      "zh": "建议",
+      "en": "suggestions",
+      "esempio": "Da loro possiamo ricevere suggerimenti per nuovi progetti e chiedere delle cose."
+    },
+    {
+      "parola": "qualità",
+      "categoria": "nome femminile invariabile",
+      "zh": "质量",
+      "en": "quality",
+      "esempio": "la nostra attenzione alla qualità"
+    },
+    {
+      "parola": "ricette",
+      "categoria": "nome femminile plurale",
+      "zh": "食谱",
+      "en": "recipes",
+      "esempio": "storie insieme alle ricette"
+    },
+    {
+      "parola": "letteraria",
+      "categoria": "aggettivo femminile singolare",
+      "zh": "文学性的",
+      "en": "literary",
+      "esempio": "Letteraria."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "BOLOGNA CON MIO NIPOTE",
+    "S2_TEXT_WITH_GAPS": "Bologna *(essere)* __è (0)__ una delle mie città del cuore. Oggi, come sempre, io *(amare)* __(1)__ questa città e mio nipote *(avere)* __(2)__ cinque anni. La mappa *(essere)* __(3)__ ricca di idee: con questa guida io *(potere)* __(4)__ coinvolgerlo nella visita.\n\nEcco il bilancio della nostra gita, ormai conclusa: fino a oggi, per questa visita io *(acquistare)* __(5)__ una mappa, noi *(dedicare)* __(6)__ una giornata alla città e mio nipote *(guidare)* __(7)__ me!\n\nOra noi *(avere)* __(8)__ altri programmi: Ravenna e Firenze. Io *(volere)* __(9)__ usare ancora queste mappe perché le *(trovare)* __(10)__ utili."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | amo | presente indicativo | S2.6 | abbiamo dedicato | passato prossimo |\n| S2.2 | ha | presente indicativo | S2.7 | ha guidato | passato prossimo |\n| S2.3 | è | presente indicativo | S2.8 | abbiamo | presente indicativo |\n| S2.4 | posso | presente indicativo | S2.9 | voglio | presente indicativo |\n| S2.5 | ho acquistato | passato prossimo | S2.10 | trovo | presente indicativo |",
+    "ANS_S2_NOTES": "S2.1 — «Oggi, come sempre» presenta un sentimento attuale e stabile; con «io», amare diventa «amo». 中文：现在的感情。\n\nS2.2 — «Oggi» indica l’età attuale del nipote: «ha cinque anni». 中文：年龄用 avere。\n\nS2.3 — «La mappa» è singolare; «è ricca di idee» descrive una sua caratteristica attuale. 中文：单数主语。\n\nS2.4 — «Con questa guida» esprime una possibilità presente; con «io» si usa «posso», seguito dall’infinito «coinvolgerlo». 中文：情态动词后接不定式。\n\nS2.5 — «Bilancio», «ormai conclusa» e «fino a oggi» presentano il risultato dell’acquisto: «ho acquistato». 中文：已完成的购买，助动词也填入空格。\n\nS2.6 — Lo stesso bilancio riguarda l’intera giornata già dedicata alla città; «noi» richiede «abbiamo dedicato». 中文：已结束的一整天。\n\nS2.7 — Il bilancio della gita conclusa presenta il risultato: il nipote «ha guidato» la persona che racconta. «Me» è già espresso dopo il verbo. 中文：不要再加 mi。\n\nS2.8 — «Ora» introduce i programmi attuali: con «noi», «abbiamo». 中文：现在已有的计划。\n\nS2.9 — «Ora» continua a valere: «voglio usare» esprime l’intenzione presente, anche se le visite sono future. 中文：当前的意愿。\n\nS2.10 — «Perché» introduce il motivo attuale della scelta: «io le trovo utili». «Le» riprende «queste mappe» ed è esterno alla forma semplice del verbo. 中文：le 指地图。\n\nAlternative utili: «ho comprato» equivale a «ho acquistato» e «abbiamo passato» può sostituire «abbiamo dedicato» nella frase opportunamente riformulata, ma non sono risposte ammesse: qui bisogna coniugare i verbi stampati."
+  },
+  "key": {
+    "S2.1": "amo",
+    "S2.2": "ha",
+    "S2.3": "è",
+    "S2.4": "posso",
+    "S2.5": "ho acquistato",
+    "S2.6": "abbiamo dedicato",
+    "S2.7": "ha guidato",
+    "S2.8": "abbiamo",
+    "S2.9": "voglio",
+    "S2.10": "trovo"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "città del cuore",
+      "categoria": "espressione",
+      "zh": "心爱的城市",
+      "en": "beloved city",
+      "esempio": "«una delle mie città del cuore»"
+    },
+    {
+      "parola": "nipote",
+      "categoria": "nome",
+      "zh": "侄子；外孙或孙子",
+      "en": "nephew or grandson",
+      "esempio": "«mio nipote»"
+    },
+    {
+      "parola": "ricca di",
+      "categoria": "espressione",
+      "zh": "富有；充满",
+      "en": "rich in",
+      "esempio": "«ricca di idee»"
+    },
+    {
+      "parola": "gita",
+      "categoria": "nome",
+      "zh": "短途旅行",
+      "en": "outing",
+      "esempio": "«il bilancio della nostra gita»"
+    },
+    {
+      "parola": "programmi",
+      "categoria": "nome",
+      "zh": "计划",
+      "en": "plans",
+      "esempio": "«altri programmi: Ravenna e Firenze»"
+    }
+  ]
+}

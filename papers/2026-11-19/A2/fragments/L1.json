@@ -1,0 +1,54 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "SCUOLE APERTE NELL'ESTATE 2026",
+    "T1_TEXT": "Nell'estate 2026 le scuole siciliane resteranno aperte con laboratori, giochi all'aperto, escursioni e attività educative. Le attività sono rivolte agli studenti delle elementari e delle medie. La Regione ha messo a disposizione un milione e mezzo di euro per aiutare i ragazzi a continuare gli studi e offrire più occasioni per imparare. Il programma si chiama «Percorsi estivi» e prevede attività nei mesi di giugno, luglio e agosto.\n\nL'obiettivo è continuare il lavoro educativo e aiutare le famiglie anche durante la pausa scolastica. Le iniziative comprendono lavori creativi e manuali, giochi di movimento, musica, teatro e orti dove gli studenti possono imparare a coltivare. Sono previste anche attività nella natura, visite culturali e attività per aiutare gli studenti delle medie a partecipare alla vita del gruppo. Ogni scuola potrà ricevere fino a 15 mila euro. I progetti saranno realizzati insieme alle organizzazioni del Terzo settore, che lavorano per aiutare le persone.\n\nLa Regione ha aumentato anche i soldi per altri progetti scolastici. Per aiutare la comunicazione tra persone di lingue diverse, sono disponibili 623 mila euro: saranno sostenuti 84 progetti. Altri 104 progetti riguardano l'educazione alimentare, cioè imparare a mangiare bene.",
+    "L1_ITEMS": "**1. Le attività estive sono rivolte agli studenti**\n\nA. delle elementari e delle medie.  \nB. delle medie e delle superiori.  \nC. delle superiori e delle università.\n\n**2. Il programma «Percorsi estivi» si svolgerà**\n\nA. da maggio a luglio.  \nB. da luglio a settembre.  \nC. da giugno ad agosto.\n\n**3. Per le attività estive ogni scuola potrà ricevere**\n\nA. fino a 623 mila euro.  \nB. fino a 15 mila euro.  \nC. fino a un milione e mezzo di euro.\n\n**4. I 104 progetti serviranno a insegnare agli studenti a**\n\nA. comunicare in lingue diverse.  \nB. coltivare negli orti scolastici.  \nC. mangiare in modo corretto."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | A | Il testo indica «agli studenti delle elementari e delle medie», non delle superiori o delle università. 中文：注意学校阶段。 |\n| L1.2 | C | Le attività sono previste «nei mesi di giugno, luglio e agosto»: da giugno ad agosto. 中文：包括六月和八月。 |\n| L1.3 | B | «Ogni scuola potrà ricevere fino a 15 mila euro». Le altre cifre riguardano fondi complessivi, non una singola scuola. 中文：每所学校的最高金额。 |\n| L1.4 | C | I 104 progetti riguardano «l'educazione alimentare, cioè imparare a mangiare bene». Parafrasi utile: mangiare in modo corretto. Gli 84 progetti riguardano invece la comunicazione tra lingue diverse; gli orti fanno parte delle attività estive. 中文：区分饮食教育与语言交流。 |"
+  },
+  "key": {
+    "L1.1": "A",
+    "L1.2": "C",
+    "L1.3": "B",
+    "L1.4": "C"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "all'aperto",
+      "categoria": "locuzione avverbiale",
+      "zh": "在户外",
+      "en": "outdoors",
+      "esempio": "giochi all'aperto"
+    },
+    {
+      "parola": "pausa scolastica",
+      "categoria": "locuzione nominale",
+      "zh": "学校假期",
+      "en": "school break",
+      "esempio": "durante la pausa scolastica"
+    },
+    {
+      "parola": "coltivare",
+      "categoria": "verbo",
+      "zh": "种植",
+      "en": "to grow",
+      "esempio": "imparare a coltivare"
+    },
+    {
+      "parola": "fino a",
+      "categoria": "locuzione prepositiva",
+      "zh": "最多；直到",
+      "en": "up to",
+      "esempio": "fino a 15 mila euro"
+    },
+    {
+      "parola": "riguardano",
+      "categoria": "verbo",
+      "zh": "涉及",
+      "en": "concern",
+      "esempio": "Altri 104 progetti riguardano l'educazione alimentare"
+    }
+  ]
+}

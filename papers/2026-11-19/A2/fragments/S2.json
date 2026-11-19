@@ -1,0 +1,53 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "UN WEEKEND IN FAMIGLIA",
+    "S2_TEXT_WITH_GAPS": "Il Blu Suite Hotel *(essere)* __è (0)__ a Bellaria Igea Marina, in provincia di Rimini. In questi ultimi anni, fino a oggi, noi *(provare)* __(1)__ più volte questo hotel. Adesso vi *(raccontare)* __(2)__ la nostra esperienza e vi *(dire)* __(3)__ perché lo consiglio.\n\nEcco le parole di una mamma subito dopo il ritorno: «Ciao Milena, come *(stare)* __(4)__ voi adesso? Noi *(stare)* __(5)__ benissimo! Ora siamo a casa: *(concludere)* __(6)__ appena un bellissimo weekend al mare. Durante quel soggiorno, mentre eravamo in hotel, la prima bambina *(avere)* __(7)__ tre anni e la seconda *(avere)* __(8)__ quattordici giorni. La proprietaria ha coccolato tutta la famiglia!»\n\nAdesso *(essere)* __(9)__ chiaro perché vi *(consigliare)* __(10)__ questo hotel!"
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | abbiamo provato | Passato prossimo | S2.6 | abbiamo concluso | Passato prossimo |\n| S2.2 | racconto | Presente | S2.7 | aveva | Imperfetto |\n| S2.3 | dico | Presente | S2.8 | aveva | Imperfetto |\n| S2.4 | state | Presente | S2.9 | è | Presente |\n| S2.5 | stiamo | Presente | S2.10 | consiglio | Presente |",
+    "ANS_S2_NOTES": "- **S2.1:** «In questi ultimi anni, fino a oggi» e «più volte» indicano esperienze già compiute: abbiamo provato. 中文：截至现在多次完成。\n\n- **S2.2:** «Adesso vi» introduce il racconto che chi scrive sta presentando: racconto, prima persona singolare.\n\n- **S2.3:** «Adesso» vale anche per «vi dico»: dire ha la forma irregolare dico. 中文：dire 的现在时不规则。\n\n- **S2.4:** «Voi adesso» richiede state: la domanda riguarda il benessere attuale degli interlocutori.\n\n- **S2.5:** «Noi» e la risposta alla domanda su «adesso» richiedono stiamo, prima persona plurale.\n\n- **S2.6:** «Ora siamo a casa» e «appena» presentano il weekend come concluso al momento del messaggio: abbiamo concluso. 中文：刚结束，整个助动词结构填入空格。\n\n- **S2.7:** «Durante quel soggiorno, mentre eravamo in hotel» colloca nel passato l’età della prima bambina: aveva. 中文：过去的年龄用未完成过去时。\n\n- **S2.8:** Lo stesso quadro passato riguarda l’età della seconda bambina: aveva, terza persona singolare.\n\n- **S2.9:** «Adesso» introduce la valutazione attuale «è chiaro»: essere alla terza persona singolare.\n\n- **S2.10:** «Adesso» e «vi» introducono la raccomandazione espressa in questo momento da chi scrive: consiglio. Alternative: nessuna variante equivalente richiesta dai verbi e dai riferimenti temporali stampati."
+  },
+  "key": {
+    "S2.1": "abbiamo provato",
+    "S2.2": "racconto",
+    "S2.3": "dico",
+    "S2.4": "state",
+    "S2.5": "stiamo",
+    "S2.6": "abbiamo concluso",
+    "S2.7": "aveva",
+    "S2.8": "aveva",
+    "S2.9": "è",
+    "S2.10": "consiglio"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "soggiorno",
+      "categoria": "nome maschile",
+      "zh": "逗留，住宿",
+      "en": "stay",
+      "esempio": "«Durante quel soggiorno, mentre eravamo in hotel»"
+    },
+    {
+      "parola": "proprietaria",
+      "categoria": "nome femminile",
+      "zh": "女店主",
+      "en": "owner",
+      "esempio": "«La proprietaria ha coccolato tutta la famiglia!»"
+    },
+    {
+      "parola": "appena",
+      "categoria": "avverbio",
+      "zh": "刚刚",
+      "en": "just",
+      "esempio": "«appena un bellissimo weekend al mare»"
+    },
+    {
+      "parola": "ha coccolato",
+      "categoria": "verbo",
+      "zh": "悉心照顾了",
+      "en": "pampered",
+      "esempio": "«La proprietaria ha coccolato tutta la famiglia!»"
+    }
+  ]
+}

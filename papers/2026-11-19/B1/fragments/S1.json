@@ -1,0 +1,70 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "PERCHÉ I GATTI PREFERISCONO LE SCATOLE",
+    "S1_TEXT_WITH_GAPS": "Nonostante una cuccia morbida e confortevole, il gatto insiste *(a)* __ad (0)__ arrotolarsi dentro una scatola *(da)* __(1)__ scarpe: il comportamento è *(di)* __(2)__ tutto normale. Gli scienziati hanno cercato di capire perché questo oggetto piaccia ai gatti e li aiuti a sentirsi più sicuri.\n\nLo spazio ristretto li aiuta infatti *(a)* __(3)__ affrontare i momenti di stress. È quanto emerge da una ricerca *(di)* __(4)__ Università di Utrecht, *(in)* __(5)__ Paesi Bassi.\n\nStudiando i livelli di stress nei gatti ospitati in un rifugio per animali olandese, i ricercatori hanno evidenziato una differenza di comportamento tra i gatti *(a)* __(6)__ cui era stata assegnata una scatola e quelli *(a)* __(7)__ cui non era stata concessa. I primi si sono abituati più presto *(a)* __(8)__ nuovo ambiente: la scatola ha agito *(da)* __(9)__ calmante, aiutandoli a superare lo stress legato al cambiamento.\n\nUn comportamento del tutto normale per i gatti, spiegano i ricercatori: la reazione di quasi tutti __(10)__ esemplari, quando si trovano in una situazione di stress, è quella *(di)* __(11)__ ritirarsi e nascondersi.\n\nRintanarsi è una strategia tipica quando devono affrontare cambiamenti ambientali e fattori di stress, ha spiegato Claudia Vinke, che si è occupata *(di)* __(12)__ questo studio.\n\n*(In)* __(13)__ natura, infatti, i gatti salgono su alberi o entrano in tane e grotte. Dentro le case potrebbero trovare __(14)__ stesso conforto dentro una scatola *(da)* __(15)__ scarpe.\n\nInoltre bisogna ricordare che i gatti non sembrano in grado *(di)* __(16)__ sviluppare strategie di risoluzione dei conflitti come fanno le specie più socievoli. Per questa ragione sono più inclini *(a)* __(17)__ rimanere lontano *(da)* __(18)__ tutti i problemi o evitarli *(di)* __(19)__ tutto, invece *(di)* __(20)__ affrontarli."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | da — «Scatola da scarpe»: da indica la destinazione d’uso. | S1.11 | di — «Quella di ritirarsi»: di introduce l’infinito che precisa la reazione. |\n| S1.2 | del — «Del tutto» è una locuzione fissa: completamente. | S1.12 | di — «Occuparsi di questo studio»: questo è già stampato, senza articolo. |\n| S1.3 | a / ad — «Aiutare a affrontare»: aiutare regge a con l’infinito; è ammesso anche ad. | S1.13 | in — «In natura»: locuzione senza articolo. |\n| S1.4 | dell' — «Dell’Università di Utrecht»: di + l’, davanti a vocale. | S1.14 | lo — «Lo stesso conforto»: lo davanti a stesso, maschile singolare. |\n| S1.5 | nei — «Nei Paesi Bassi»: in + i, nome geografico plurale. | S1.15 | da — «Scatola da scarpe»: da indica la destinazione d’uso. |\n| S1.6 | a — «A cui era stata assegnata»: a indica il destinatario. | S1.16 | di — «In grado di sviluppare»: costruzione fissa con di. |\n| S1.7 | a — «A cui non era stata concessa»: ancora il destinatario. | S1.17 | a — «Inclini a rimanere»: incline regge a con l’infinito. |\n| S1.8 | al — «Al nuovo ambiente»: abituarsi a + il nuovo ambiente già descritto. | S1.18 | da — «Lontano da tutti i problemi»: da precede il gruppo tutti i problemi. |\n| S1.9 | da — «Agire da calmante»: da indica la funzione svolta. | S1.19 | del — «Del tutto»: locuzione fissa che significa completamente. |\n| S1.10 | gli — «Tutti gli esemplari»: articolo plurale davanti a vocale. | S1.20 | di — «Invece di affrontarli»: invece di introduce l’infinito. |",
+    "ANS_S1_NOTES": "- S1.3: sono accettate **a** e **ad** davanti ad «affrontare»; la d eufonica è facoltativa. 中文：两种形式均可。\n- S1.4–5, S1.8: di + l’ → dell’; in + i → nei; a + il → al. In «nuovo ambiente» conta il suono iniziale di nuovo. 中文：介词与冠词合并；看紧接的词。\n- S1.10 e S1.14: «gli esemplari» richiede gli davanti a vocale; «lo stesso» richiede lo davanti a s + consonante. 中文：注意 gli 与 lo 的使用条件。\n- S1.2 e S1.19: «del tutto» mantiene l’articolo; S1.12 e S1.18 conservano la preposizione semplice davanti a «questo» e «tutti i». 中文：固定短语及限定词前不要重复加冠词。"
+  },
+  "key": {
+    "S1.1": "da",
+    "S1.2": "del",
+    "S1.3": "a || ad",
+    "S1.4": "dell'",
+    "S1.5": "nei",
+    "S1.6": "a",
+    "S1.7": "a",
+    "S1.8": "al",
+    "S1.9": "da",
+    "S1.10": "gli",
+    "S1.11": "di",
+    "S1.12": "di",
+    "S1.13": "in",
+    "S1.14": "lo",
+    "S1.15": "da",
+    "S1.16": "di",
+    "S1.17": "a",
+    "S1.18": "da",
+    "S1.19": "del",
+    "S1.20": "di"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "cuccia",
+      "categoria": "nome femminile",
+      "zh": "宠物窝",
+      "en": "pet bed",
+      "esempio": "Nonostante una cuccia morbida e confortevole"
+    },
+    {
+      "parola": "rifugio",
+      "categoria": "nome maschile",
+      "zh": "收容所",
+      "en": "shelter",
+      "esempio": "in un rifugio per animali olandese"
+    },
+    {
+      "parola": "ritirarsi",
+      "categoria": "verbo pronominale",
+      "zh": "退避",
+      "en": "to retreat",
+      "esempio": "ritirarsi e nascondersi"
+    },
+    {
+      "parola": "socievoli",
+      "categoria": "aggettivo",
+      "zh": "合群的",
+      "en": "sociable",
+      "esempio": "le specie più socievoli"
+    },
+    {
+      "parola": "conflitti",
+      "categoria": "nome maschile plurale",
+      "zh": "冲突",
+      "en": "conflicts",
+      "esempio": "strategie di risoluzione dei conflitti"
+    }
+  ]
+}

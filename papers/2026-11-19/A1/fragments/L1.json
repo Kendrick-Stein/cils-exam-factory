@@ -1,0 +1,54 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "L'ORTO DEI BAMBINI",
+    "T1_TEXT": "Ad ogni bambino il suo piccolo orto! A Castello Tesino i bambini entrano in contatto con la terra e imparano a coltivare fiori e piante. L'attività è adatta ai bambini dai 4 ai 12 anni. Possono partecipare al massimo 10 bambini.\n\nL'attività è gratuita e si svolge in italiano. Gli incontri sono il sabato alle ore 10, dall'11 luglio al 29 agosto 2026. Ogni incontro dura circa un'ora e mezza.\n\nPer partecipare è obbligatorio prenotare entro le ore 12 del giorno precedente. Per informazioni e prenotazioni, l'ufficio APT Valsugana Lagorai di Castello Tesino risponde al numero 0461 727730. Il ritrovo è presso il T-LAB Museo Tesino di Castello Tesino, in località Le Parti.",
+    "L1_ITEMS": "**1. Durante l'attività i bambini imparano a**\n\nA. cucinare le verdure.  \nB. coltivare le piante.  \nC. disegnare gli animali.\n\n**2. Il gruppo può avere al massimo**\n\nA. quattro bambini.  \nB. dodici bambini.  \nC. dieci bambini.\n\n**3. Gli incontri iniziano il sabato alle**\n\nA. dieci.  \nB. dodici.  \nC. undici.\n\n**4. Per partecipare bisogna prenotare entro mezzogiorno**\n\nA. del giorno dell'attività.  \nB. del giorno prima dell'attività.  \nC. di due giorni prima dell'attività."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | B | I bambini «imparano a coltivare fiori e piante»: non a cucinare o disegnare. 中文：coltivare 指种植。 |\n| L1.2 | C | «Possono partecipare al massimo 10 bambini»: quattro e dodici indicano i limiti di età, non il numero dei partecipanti. 中文：人数上限与年龄范围不同。 |\n| L1.3 | A | Gli incontri sono «il sabato alle ore 10»: le 12 sono il termine per prenotare e 11 è il giorno di luglio. 中文：区分开始时间、预约截止时间和日期。 |\n| L1.4 | B | Bisogna prenotare «entro le ore 12 del giorno precedente». Espressione equivalente utile: «del giorno prima». Le altre opzioni cambiano la scadenza. 中文：截止时间是活动前一天中午。 |"
+  },
+  "key": {
+    "L1.1": "B",
+    "L1.2": "C",
+    "L1.3": "A",
+    "L1.4": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "coltivare",
+      "categoria": "verbo",
+      "zh": "种植",
+      "en": "to grow",
+      "esempio": "imparano a coltivare fiori e piante"
+    },
+    {
+      "parola": "gratuita",
+      "categoria": "aggettivo",
+      "zh": "免费的",
+      "en": "free of charge",
+      "esempio": "L'attività è gratuita e si svolge in italiano."
+    },
+    {
+      "parola": "al massimo",
+      "categoria": "locuzione avverbiale",
+      "zh": "最多",
+      "en": "at most",
+      "esempio": "Possono partecipare al massimo 10 bambini."
+    },
+    {
+      "parola": "prenotare",
+      "categoria": "verbo",
+      "zh": "预约",
+      "en": "to book",
+      "esempio": "Per partecipare è obbligatorio prenotare entro le ore 12 del giorno precedente."
+    },
+    {
+      "parola": "ritrovo",
+      "categoria": "nome maschile",
+      "zh": "集合地点",
+      "en": "meeting point",
+      "esempio": "Il ritrovo è presso il T-LAB Museo Tesino di Castello Tesino, in località Le Parti."
+    }
+  ]
+}

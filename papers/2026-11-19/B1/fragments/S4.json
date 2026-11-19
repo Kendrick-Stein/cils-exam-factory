@@ -1,0 +1,58 @@
+{
+  "prova": "S4",
+  "slots": {
+    "S4_ITEMS": "1. **Ciao Luca, grazie per avermi invitato a cena sabato. Mi farebbe molto piacere, ma ho già promesso a mia sorella di aiutarla con il trasloco. Sarà per un'altra volta!**\n\nA) È un messaggio per accettare un invito chiedendo di arrivare più tardi.  \nB) È un messaggio per rifiutare gentilmente un invito spiegandone il motivo.  \nC) È un messaggio per invitare un amico ad aiutare durante un trasloco.  \nD) È un messaggio per proporre di spostare una cena a domenica.\n\n2. **Gentile signora, in riferimento alla Sua richiesta, Le confermiamo che abbiamo ricevuto i documenti. La contatteremo quando la pratica sarà completata; per il momento non è necessario inviare altro materiale.**\n\nA) È una comunicazione formale che chiede di completare documenti mancanti.  \nB) È una comunicazione formale che annuncia la conclusione di una pratica.  \nC) È una comunicazione formale che respinge una richiesta già presentata.  \nD) È una comunicazione formale che conferma la ricezione dei documenti.\n\n3. **Ciao Marta, ti dispiacerebbe abbassare un po' la musica? Domani mi alzo presto e sto cercando di dormire. Grazie mille, so che ci sono i tuoi amici e non voglio disturbare.**\n\nA) È una richiesta cortese di ridurre il volume della musica.  \nB) È un invito informale a partecipare a una festa tra amici.  \nC) È una richiesta di interrompere subito la visita degli amici.  \nD) È una scusa per il rumore provocato durante una festa.\n\n4. **Avviso ai clienti: vi ricordiamo che per ritirare gli abiti occorre presentare la ricevuta consegnata al momento del deposito. Vi preghiamo di tenerla a portata di mano prima di arrivare al banco.**\n\nA) È un avviso che propone uno sconto sul prossimo servizio.  \nB) È un avviso che comunica un ritardo nella consegna degli abiti.  \nC) È un avviso che ricorda una condizione per ritirare gli abiti.  \nD) È un avviso che invita a pagare prima di lasciare gli abiti.\n\n5. **Buongiorno, sono Paolo della biblioteca. Il libro che aveva prenotato è disponibile. Se desidera ancora prenderlo in prestito, passi entro venerdì; dopo questa data lo proporremo alla persona successiva in lista.**\n\nA) È un messaggio che sollecita la restituzione di un libro in ritardo.  \nB) È un messaggio che invita a ritirare un libro precedentemente richiesto.  \nC) È un messaggio che chiede di scegliere un altro libro disponibile.  \nD) È un messaggio che conferma il rinnovo di un prestito in corso.\n\n6. **Ciao Elena, ho visto il tuo messaggio soltanto adesso. Mi dispiace averti lasciata ad aspettare davanti al cinema: avevo il telefono spento e non sapevo del cambio di orario. Scusami davvero.**\n\nA) È un messaggio per chiedere a un'amica di aspettare ancora.  \nB) È un messaggio per rimproverare un'amica arrivata troppo tardi.  \nC) È un messaggio per proporre un nuovo orario dello spettacolo.  \nD) È un messaggio per scusarsi di un'attesa causata involontariamente.\n\n7. **Gentile cliente, ci dispiace per l'articolo danneggiato che ha ricevuto. Per rimediare, Le proponiamo una sostituzione gratuita. Ci risponda indicando un giorno in cui il corriere possa passare a ritirarlo.**\n\nA) È una risposta a un problema che offre una soluzione al cliente.  \nB) È una richiesta al cliente di pagare la riparazione del prodotto.  \nC) È una conferma che il prodotto restituito è arrivato in negozio.  \nD) È una proposta commerciale per acquistare un secondo prodotto.\n\n8. **Ciao ragazzi, per il pranzo di domenica pensavo di prenotare una trattoria vicino alla stazione. Che ne dite? Prima di telefonare aspetto le vostre risposte, così scelgo un posto che vada bene a tutti.**\n\nA) È una conferma della prenotazione già effettuata per un gruppo.  \nB) È una richiesta di indicazioni per raggiungere un locale prenotato.  \nC) È una proposta rivolta a un gruppo prima di prendere una decisione.  \nD) È una comunicazione che annulla un pranzo per mancanza di risposte.\n\n9. **Risponde la segreteria dello studio. In questo momento non possiamo rispondere. Lasciate il vostro nome e un numero di telefono dopo il segnale: vi richiameremo appena possibile. Grazie per la collaborazione.**\n\nA) È un messaggio registrato che invita a lasciare i dati per essere ricontattati.  \nB) È un messaggio registrato che invita a telefonare a un numero diverso.  \nC) È un messaggio registrato che comunica la cancellazione di un appuntamento.  \nD) È un messaggio registrato che chiede di attendere in linea un operatore.\n\n10. **Ciao Sara, grazie per esserti offerta di accompagnarmi alla stazione. Non ti preoccupare più: mio padre passa già da quella parte e mi porta lui. Ti ringrazio comunque, sei stata molto gentile.**\n\nA) È un messaggio per chiedere un passaggio già offerto in precedenza.  \nB) È un messaggio per spiegare che un aiuto offerto non serve più.  \nC) È un messaggio per ringraziare di un passaggio già ricevuto.  \nD) È un messaggio per chiedere di accompagnare anche un familiare."
+  },
+  "answer_slots": {
+    "ANS_S4_ROWS": "| S4.1 | B | «Mi farebbe molto piacere, ma» introduce un rifiuto cortese; l'impegno con la sorella impedisce di accettare. 中文：先表达愿望，再婉拒。 Alternativa espressiva utile: «Purtroppo non posso venire». |\n| S4.2 | D | «Abbiamo ricevuto i documenti» conferma la ricezione, mentre «quando la pratica sarà completata» indica una conclusione futura. 中文：收到材料不等于办结。 |\n| S4.3 | A | «Ti dispiacerebbe abbassare» attenua una richiesta: si chiede meno volume, non di mandare via gli ospiti. 中文：疑问形式表达请求。 Alternativa utile: «Potresti abbassare la musica?». |\n| S4.4 | C | «Vi ricordiamo» richiama una regola già prevista: per il ritiro «occorre presentare la ricevuta». Non si parla di sconti, ritardi o pagamento. 中文：提醒既有要求。 |\n| S4.5 | B | «Aveva prenotato» presuppone una richiesta precedente; ora il libro si può ritirare «entro venerdì». Non è ancora un prestito in corso. 中文：此前预约，现在可取。 |\n| S4.6 | D | «Mi dispiace averti lasciata ad aspettare» e «Scusami davvero» esprimono scuse per un fatto già avvenuto. 中文：为已发生的事道歉。 |\n| S4.7 | A | «Per rimediare» presenta la soluzione al danno: una «sostituzione gratuita». Il ritiro deve ancora essere organizzato. 中文：提出补救，并非推销。 |\n| S4.8 | C | «Che ne dite?» chiede un parere; «prima di telefonare» mostra che la prenotazione non è ancora stata fatta. 中文：征求意见，尚未决定。 |\n| S4.9 | A | «Lasciate il vostro nome e un numero» serve a permettere una chiamata successiva: «vi richiameremo». Non si invita ad attendere in linea. 中文：留言后等待回电。 |\n| S4.10 | B | «Grazie per esserti offerta» riconosce un'offerta precedente; «mi porta lui» spiega perché l'aiuto non serve più. Il passaggio non è già avvenuto. 中文：感谢提议，不是感谢已完成的帮助。 |"
+  },
+  "key": {
+    "S4.1": "B",
+    "S4.2": "D",
+    "S4.3": "A",
+    "S4.4": "C",
+    "S4.5": "B",
+    "S4.6": "D",
+    "S4.7": "A",
+    "S4.8": "C",
+    "S4.9": "A",
+    "S4.10": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "trasloco",
+      "categoria": "nome maschile",
+      "zh": "搬家",
+      "en": "move",
+      "esempio": "«ho già promesso a mia sorella di aiutarla con il trasloco»"
+    },
+    {
+      "parola": "a portata di mano",
+      "categoria": "locuzione avverbiale",
+      "zh": "在手边",
+      "en": "within reach",
+      "esempio": "«Vi preghiamo di tenerla a portata di mano prima di arrivare al banco.»"
+    },
+    {
+      "parola": "in prestito",
+      "categoria": "locuzione avverbiale",
+      "zh": "借用",
+      "en": "on loan",
+      "esempio": "«Se desidera ancora prenderlo in prestito, passi entro venerdì»"
+    },
+    {
+      "parola": "rimediare",
+      "categoria": "verbo",
+      "zh": "补救",
+      "en": "to remedy",
+      "esempio": "«Per rimediare, Le proponiamo una sostituzione gratuita.»"
+    },
+    {
+      "parola": "Che ne dite?",
+      "categoria": "espressione interrogativa",
+      "zh": "你们觉得呢？",
+      "en": "What do you think?",
+      "esempio": "«Che ne dite?»"
+    }
+  ]
+}

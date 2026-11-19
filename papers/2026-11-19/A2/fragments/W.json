@@ -1,0 +1,15 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Descrivi un negozio che conosci bene: dove si trova, com’è, che cosa fai quando ci vai e perché ti piace.",
+    "W2_PROMPT": "Devi montare una piccola libreria, ma ti mancano gli attrezzi. Scrivi un messaggio a una tua amica: chiedi un attrezzo in prestito, proponi quando passare a prenderlo e indica quando lo restituisci."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Vicino a casa mia c’è un piccolo negozio di biciclette. Dentro ci sono biciclette di tanti colori e un banco per le riparazioni. Ci vado spesso con mio fratello. Il proprietario è gentile e ci dà consigli utili. Mi piace questo posto perché incontro altre persone che amano andare in bicicletta.",
+    "MODEL_W1_PHRASES": "«Vicino a casa mia»（在我家附近）; «Ci vado spesso»（我经常去那里，ci 指代地点）; «ci dà consigli utili»（给我们有用的建议，这里的 ci 指“我们”）; «Mi piace questo posto perché…»（我喜欢这个地方，因为……）. Il modello descrive il luogo, le attività e il motivo della preferenza. Alternativa utile: «Si trova vicino a casa mia» al posto di «Vicino a casa mia c’è…», adattando la frase.",
+    "MODEL_W2": "Ciao Sara,\n\nsabato devo montare una piccola libreria, ma non ho gli attrezzi. Puoi prestarmi un martello? Posso passare da te venerdì sera? Ti riporto tutto domenica.\n\nGrazie mille!\nLuca",
+    "MODEL_W2_PHRASES": "«Puoi prestarmi…?»（你能借给我……吗？）; «Posso passare da te…?»（我可以去你那里吗？）; «Ti riporto tutto domenica»（我星期日把东西都还给你）; «Grazie mille!»（非常感谢！）. Il messaggio contiene la richiesta, il momento del ritiro e quello della restituzione. Il presente può indicare un programma futuro（现在时也可表示已安排的将来）. Alternativa utile: «Mi puoi prestare un martello?» al posto di «Puoi prestarmi un martello?»."
+  },
+  "key": {},
+  "glossario_candidates": []
+}

@@ -1,0 +1,57 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "ALEX BRITTI: UN MESTIERE CHE CAMBIA",
+    "T1_TEXT": "Trap, rapper, concerti senza strumenti, ma con le basi? «Non c'è niente che mi faccia rimanere perplesso e nulla che mi dia fastidio. Semplicemente perché penso che, anche se ancora ci chiamano cantanti, in realtà oggi facciamo un mestiere diverso. Alla fine non c'è nulla di cui indignarsi, il mondo di oggi è così». Lo dice Alex Britti, intervistato dopo il concerto a Trivento, tappa molisana del suo tour estivo.\n\n«Anche chi fa il grafico o l'avvocato usa la tecnologia per lavorare», aggiunge il cantautore. «Sono cose importanti che segnano il tempo. Noi siamo ancora cantanti, ma rispetto al passato oggi facciamo due mestieri diversi».\n\nSui giovani di oggi, Britti dice: «La generazione nuova è fatta di figli nostri, li abbiamo cresciuti noi. Se ogni tanto qualcosa non va, non dobbiamo incolpare i ragazzi, ma noi stessi». Anche nella musica oggi tutto si misura con i numeri: «È come se i numeri fossero sinonimo di qualità, ma se parliamo di arte non è vero. I numeri sono sinonimo di qualità imprenditoriale. Faccio un esempio: c'è il ristorante che vende hamburger che fattura più di tutti al mondo, ma se vogliamo mangiare bene non andiamo lì. E questo è quello che è successo anche nella musica, nel cinema, nell'arte».\n\nBritti parla poi del suo percorso, prima apprezzato chitarrista nell'ambito blues, poi autore di tante canzoni di successo: «Nel mio essere artista, nel mio cammino non c'è stato un cambiamento improvviso, c'è una evoluzione continua. Quel chitarrista blues le canzoni le ha sempre scritte, solo che prima non mi considerava nessuno! Come nel concerto a Trivento, quello che faccio oggi è l'evoluzione di quel blues che facevo da ragazzo.\n\nIl mio era un blues molto sperimentale, mescolato con altri generi. Cercavo di andare oltre e questo mi ha portato a cantare in italiano. Quando a una canzone togli il vestito pop, quel vestito che serve per fare un certo percorso, per andare in radio e in tv, la canzone rimane nuda, così come è nata e le mie canzoni nascono blues».\n\nTra i progetti per il futuro, rivela, «vorrei far uscire un album nuovo, è un po' di anni che non lo faccio. Intanto sto registrando, poi mi dovrò fermare per fare un piccolo intervento alla spalla. Si vedrà».\n\nSul suo ritorno a Trivento, paese molisano al confine con l'Abruzzo che in passato lo ha ospitato più volte, dice: «Mi sono sentito a casa, mi sono sentito accolto. A cominciare dallo striscione che mi hanno fatto trovare in piazza con la scritta “Bentornato Alex”. Non pensavo di aver lasciato così tanto il segno da queste parti!»",
+    "L1_ITEMS": "**1. Secondo Britti, la tecnologia nella musica…**\n\nA. rende il lavoro dei cantanti simile a quello del passato.  \nB. trasforma il lavoro dei cantanti come accade in altre professioni.  \nC. crea difficoltà ai cantanti più che ai grafici e agli avvocati.  \nD. provoca nel cantante un senso di fastidio durante i concerti.\n\n**2. Quando qualcosa non va nella nuova generazione, Britti invita a riflettere sulle responsabilità…**\n\nA. dei ragazzi che oggi fanno musica.  \nB. degli artisti che usano la tecnologia.  \nC. dei professionisti che lavorano con i giovani.  \nD. degli adulti che hanno cresciuto i ragazzi.\n\n**3. Con l’esempio del ristorante, Britti vuole dire che…**\n\nA. un grande successo commerciale non garantisce la qualità.  \nB. un prodotto di qualità permette di guadagnare di più.  \nC. la qualità della musica dipende da quanti la ascoltano.  \nD. la qualità artistica si misura come quella imprenditoriale.\n\n**4. Parlando del suo percorso artistico, Britti spiega che…**\n\nA. ha iniziato a scrivere canzoni dopo i primi successi.  \nB. ha sostituito il blues con un genere completamente diverso.  \nC. ha sviluppato gradualmente la musica che faceva da giovane.  \nD. ha cambiato improvvisamente il proprio modo di fare musica.\n\n**5. Per Britti, il «vestito pop» di una canzone serve a…**\n\nA. farla tornare al blues delle sue origini.  \nB. favorire il suo passaggio in radio e in televisione.  \nC. mostrarla nella forma in cui è nata.  \nD. renderla più simile al suo blues sperimentale.\n\n**6. A proposito del nuovo album, Britti dice che…**\n\nA. ha finito di registrarlo prima del concerto.  \nB. inizierà a registrarlo dopo il ritorno a Trivento.  \nC. ha smesso di registrarlo già da alcuni anni.  \nD. lo sta registrando, ma dovrà interrompersi per un intervento.\n\n**7. Al suo ritorno a Trivento, Britti è rimasto colpito…**\n\nA. dal ricordo affettuoso che gli abitanti hanno conservato di lui.  \nB. dalla sensazione di essere arrivato in un luogo sconosciuto.  \nC. dal fatto che il paese lo ospitasse per la prima volta.  \nD. dalla scarsa attenzione ricevuta nella piazza del paese."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | B | «Anche chi fa il grafico o l’avvocato usa la tecnologia» e «rispetto al passato oggi facciamo due mestieri diversi»: il cambiamento riguarda diverse professioni. 中文：职业名称相同，工作方式已改变。 |\n| L1.2 | D | «Non dobbiamo incolpare i ragazzi, ma noi stessi»: sono gli adulti ad averli cresciuti. 中文：noi 指养育年轻人的成年人。 |\n| L1.3 | A | Il ristorante «fattura più di tutti», ma «se vogliamo mangiare bene non andiamo lì»: guadagno e qualità sono distinti. 中文：销量或收入高不等于艺术质量高。 |\n| L1.4 | C | «Non c’è stato un cambiamento improvviso» e «è l’evoluzione di quel blues che facevo da ragazzo» indicano continuità e sviluppo. 中文：evoluzione 表示逐步发展。 |\n| L1.5 | B | Il «vestito pop» serve «per andare in radio e in tv»; tolto quel vestito, resta la canzone come è nata. 中文：vestito 是比喻，指歌曲的流行化包装。 |\n| L1.6 | D | «Intanto sto registrando, poi mi dovrò fermare» per «un piccolo intervento alla spalla». 中文：sto registrando 是正在进行，暂停在之后。 |\n| L1.7 | A | «Mi sono sentito accolto», lo striscione «Bentornato Alex» e «Non pensavo di aver lasciato così tanto il segno» mostrano un’accoglienza affettuosa che lo sorprende. 中文：lasciare il segno 指留下深刻印象。 |"
+  },
+  "key": {
+    "L1.1": "B",
+    "L1.2": "D",
+    "L1.3": "A",
+    "L1.4": "C",
+    "L1.5": "B",
+    "L1.6": "D",
+    "L1.7": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "mestiere",
+      "categoria": "nome maschile",
+      "zh": "职业",
+      "en": "job",
+      "esempio": "in realtà oggi facciamo un mestiere diverso"
+    },
+    {
+      "parola": "incolpare",
+      "categoria": "verbo",
+      "zh": "责怪",
+      "en": "to blame",
+      "esempio": "non dobbiamo incolpare i ragazzi, ma noi stessi"
+    },
+    {
+      "parola": "improvviso",
+      "categoria": "aggettivo",
+      "zh": "突然的",
+      "en": "sudden",
+      "esempio": "non c'è stato un cambiamento improvviso"
+    },
+    {
+      "parola": "accolto",
+      "categoria": "participio passato",
+      "zh": "受到欢迎的",
+      "en": "welcomed",
+      "esempio": "mi sono sentito accolto"
+    },
+    {
+      "parola": "il segno",
+      "categoria": "nome maschile",
+      "zh": "印记；影响",
+      "en": "mark; impact",
+      "esempio": "Non pensavo di aver lasciato così tanto il segno da queste parti!"
+    }
+  ]
+}

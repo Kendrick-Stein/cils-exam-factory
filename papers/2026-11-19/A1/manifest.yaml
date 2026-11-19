@@ -1,0 +1,115 @@
+exam: cils
+level: A1
+session: '2026-11-19'
+title: CILS A1 (adulti) · Esercitazione
+status: published
+sources:
+- id: T1
+  url: https://www.visittrentino.info/it/guida/cosa-fare/eventi/vivi-tesino-l-orto-dei-bambini_e_54399709
+  title: 'Vivi Tesino: L''orto dei bambini'
+  publisher: Visit Trentino
+  accessed: '2026-08-06'
+  origin: pool/7ed7bc80cff6.md
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: Accorciato e diviso in frasi brevi; conservati luogo, destinatari, capienza,
+    orari e prenotazione.
+  words_used: 114
+- id: T2
+  url: https://www.bibliotecacomunaleangelosantilli.it/prestito/
+  title: Prestito
+  publisher: Biblioteca Comunale Angelo Santilli
+  accessed: '2026-11-19'
+  origin: live
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: Requisiti per adulti e minori divisi in frasi brevi; conservati gratuità,
+    richiesta in sede e limiti del prestito.
+  words_used: 118
+- id: T3
+  url: https://www.visittrentino.info/it/guida/cosa-fare/eventi/programma-pro-loco-monte-bondone_e_104720571
+  title: Programma Pro Loco - Monte Bondone
+  publisher: Visit Trentino
+  accessed: '2026-08-07'
+  origin: pool/99ec1cdd8d1f.md
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: Mantenuti quattro avvisi distinti; abbreviati i programmi e semplificati
+    orari e condizioni di partecipazione. Scenario storico senza anno aggiunto.
+  words_used: 104
+- id: T4
+  url: https://www.bibliotecasalaborsa.it/objects/bambini-e-ragazzi
+  title: Bambini e ragazzi
+  publisher: Biblioteca Salaborsa
+  accessed: '2026-08-07'
+  origin: pool/45b71f0376c8.md
+  published: '2022-02-04'
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Riorganizzata la descrizione delle sale, degli arredi e dei libri in
+    frasi brevi; articoli trasformati in lacune.
+  words_used: 81
+- id: T5
+  url: https://shop.viaggiapiccoli.com/
+  title: Home — testimonianza su Bologna
+  publisher: Viaggiapiccoli
+  accessed: '2026-11-19'
+  origin: live
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: Racconto della gita riformulato in prima persona con indicatori temporali
+    per il cloze; conservati la mappa, il nipote e i programmi per Ravenna e Firenze.
+  words_used: 85
+- id: T6
+  url: https://www.bibliotecasalaborsa.it/events/spazio-mamma-2026
+  title: Spazio mamma
+  publisher: Biblioteca Salaborsa
+  accessed: '2026-08-07'
+  origin: pool/a57e7cd52764.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: Avviso abbreviato e lessico del servizio semplificato; mantenuti luogo,
+    orari, destinatari e ruolo delle figure sanitarie.
+  words_used: 89
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/A1.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-11-19'
+  - stage: corpus
+    at: '2026-11-19'
+  - stage: authoring
+    at: '2026-11-19T10:46:57+00:00'
+  - stage: assembly
+    at: '2026-11-19T10:46:57+00:00'
+  - stage: assembly
+    at: '2026-11-19T10:47:42+00:00'
+  - stage: blind_validation
+    at: '2026-11-19T10:49:00+00:00'
+    agreement: 44/44
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-11-19T11:00:00+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-11-19T11:00:00+00:00'
+    result: pass
+    issues: 0
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 44
+  final_agreement: 44
+  agreement: 44/44
+  flags: 0
+  mismatches: 0
+  result: pass

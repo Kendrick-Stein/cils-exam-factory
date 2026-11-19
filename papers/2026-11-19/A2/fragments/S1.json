@@ -1,0 +1,60 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "VIAGGIA CON ME",
+    "S1_TEXT_WITH_GAPS": "__La (0)__ promozione «Viaggia con me» è per chi ha un abbonamento del Regionale o un abbonamento integrato. Sei titolare __(1)__ uno di questi abbonamenti? Puoi viaggiare gratis __(2)__ compagnia __(3)__ chi vuoi tu su tutti __(4)__ treni del Regionale, tutti __(5)__ giorni della settimana. Il tuo accompagnatore deve acquistare un biglietto singolo associato alla promozione. Hai così la possibilità __(6)__ viaggiare gratuitamente su tratte diverse da quella del tuo abbonamento, fino __(7)__ un massimo __(8)__ otto viaggi singoli al mese. Non è consentito cambiare il biglietto. Inoltre, in caso __(9)__ rinuncia al viaggio, non puoi ottenere un rimborso: se decidi __(10)__ non partire, il biglietto non viene rimborsato."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | di | S1.6 | di |\n| S1.2 | in | S1.7 | a |\n| S1.3 | di | S1.8 | di |\n| S1.4 | i | S1.9 | di |\n| S1.5 | i | S1.10 | di |",
+    "ANS_S1_NOTES": "S1.1 — «titolare di uno di questi abbonamenti»: il nome «titolare» introduce con «di» ciò che si possiede. 中文：持有某物用 di。\n\nS1.2 — «in compagnia»: la locuzione richiede «in». 中文：固定搭配，表示结伴。\n\nS1.3 — «in compagnia di chi vuoi tu»: «di» introduce la persona che viaggia con te. 中文：in compagnia di qualcuno。\n\nS1.4 — «tutti i treni»: dopo «tutti» serve l’articolo determinativo maschile plurale «i», perché «treni» inizia con una consonante semplice. 中文：tutti 后接定冠词。\n\nS1.5 — «tutti i giorni»: «giorni» è maschile plurale e richiede «i» dopo «tutti». 中文：表示每天。\n\nS1.6 — «la possibilità di viaggiare»: prima dell’infinito, «possibilità» richiede «di». 中文：possibilità di + 动词原形。\n\nS1.7 — «fino a un massimo»: «fino a» indica il limite. 中文：上限用 fino a。\n\nS1.8 — «un massimo di otto viaggi»: «di» collega il limite alla quantità. 中文：最大数量用 un massimo di。\n\nS1.9 — «in caso di rinuncia»: la locuzione «in caso di» introduce la situazione prevista. 中文：在……情况下。\n\nS1.10 — «decidi di non partire»: «decidere di» introduce l’infinito; «non» resta davanti a «partire». 中文：决定不做某事。\n\nAlternative: nessuna altra forma della categoria richiesta è equivalente in queste costruzioni."
+  },
+  "key": {
+    "S1.1": "di",
+    "S1.2": "in",
+    "S1.3": "di",
+    "S1.4": "i",
+    "S1.5": "i",
+    "S1.6": "di",
+    "S1.7": "a",
+    "S1.8": "di",
+    "S1.9": "di",
+    "S1.10": "di"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "abbonamento",
+      "categoria": "nome maschile",
+      "zh": "定期票；通票",
+      "en": "travel pass",
+      "esempio": "«un abbonamento del Regionale o un abbonamento integrato»"
+    },
+    {
+      "parola": "accompagnatore",
+      "categoria": "nome maschile",
+      "zh": "同行者",
+      "en": "companion",
+      "esempio": "«Il tuo accompagnatore deve acquistare un biglietto singolo associato alla promozione.»"
+    },
+    {
+      "parola": "gratuitamente",
+      "categoria": "avverbio",
+      "zh": "免费地",
+      "en": "free of charge",
+      "esempio": "«viaggiare gratuitamente su tratte diverse da quella del tuo abbonamento»"
+    },
+    {
+      "parola": "consentito",
+      "categoria": "participio passato",
+      "zh": "被允许的",
+      "en": "allowed",
+      "esempio": "«Non è consentito cambiare il biglietto.»"
+    },
+    {
+      "parola": "rimborso",
+      "categoria": "nome maschile",
+      "zh": "退款",
+      "en": "refund",
+      "esempio": "«non puoi ottenere un rimborso»"
+    }
+  ]
+}

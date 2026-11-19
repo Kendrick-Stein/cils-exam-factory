@@ -1,0 +1,61 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "COCCOLE E LIBRI",
+    "S3_TEXT_WITH_GAPS": "Lo Spazio mamma – Coccole e libri è un __servizio (0)__ per le mamme e i loro __(1)__, dalla nascita ai 6 mesi. Gli incontri sono il mercoledì, dalle 10 alle 13, quindi la __(2)__, nella Sala Bebè di Biblioteca Salaborsa Ragazzi. Le mamme possono __(3)__ con ostetriche e assistenti sanitarie: insieme parlano della __(4)__ del bambino, di come dare il latte e dei vaccini. Le bibliotecarie danno __(5)__ sui servizi per i più piccoli e sulla __(6)__, cioè sull'attività di leggere. Per le mamme è anche un'occasione per __(7)__ altre mamme e scambiare le proprie __(8)__.",
+    "S3_OPT0_A": "servizio",
+    "S3_OPT0_B": "negozio",
+    "S3_OPT0_C": "ristorante",
+    "S3_OPTION_ROWS": "| 1. | genitori | bambini | fratelli |\n| 2. | sera | notte | mattina |\n| 3. | parlare | partire | abitare |\n| 4. | vendita | cura | ricerca |\n| 5. | informazioni | ordinazioni | prenotazioni |\n| 6. | pittura | scrittura | lettura |\n| 7. | incontrare | assumere | interrogare |\n| 8. | valigie | esperienze | scarpe |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B — bambini | «Dalla nascita ai 6 mesi» indica i figli molto piccoli delle mamme: bambini. 中文：指婴儿，不是其他成年家人。 |\n| S3.2 | C — mattina | «Dalle 10 alle 13» indica un incontro che comincia la mattina, non la sera o la notte. 中文：根据时间判断。 |\n| S3.3 | A — parlare | «Insieme parlano» chiarisce che le mamme possono parlare con queste professioniste. Alternativa utile fuori dalle opzioni: conversare. 中文：parlare con 与某人交谈。 |\n| S3.4 | B — cura | «Dare il latte» e «vaccini» riguardano la cura del bambino. 中文：cura 指照料。 |\n| S3.5 | A — informazioni | Le bibliotecarie «danno» notizie «sui servizi»: danno informazioni. 中文：dare informazioni 提供信息。 |\n| S3.6 | C — lettura | «Cioè sull’attività di leggere» spiega direttamente il significato di lettura. 中文：lettura 是阅读。 |\n| S3.7 | A — incontrare | «Un’occasione» per stare con «altre mamme» e scambiare esperienze permette di incontrare altre persone. 中文：incontrare 见面。 |\n| S3.8 | B — esperienze | Le mamme parlano della cura dei bambini e possono «scambiare le proprie esperienze», cioè raccontare quello che vivono. 中文：交流经历，不是交换物品。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "C",
+    "S3.3": "A",
+    "S3.4": "B",
+    "S3.5": "A",
+    "S3.6": "C",
+    "S3.7": "A",
+    "S3.8": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "servizio",
+      "categoria": "nome maschile",
+      "zh": "服务",
+      "en": "service",
+      "esempio": "è un servizio per le mamme"
+    },
+    {
+      "parola": "nascita",
+      "categoria": "nome femminile",
+      "zh": "出生",
+      "en": "birth",
+      "esempio": "dalla nascita ai 6 mesi"
+    },
+    {
+      "parola": "ostetriche",
+      "categoria": "nome femminile plurale",
+      "zh": "助产士",
+      "en": "midwives",
+      "esempio": "con ostetriche e assistenti sanitarie"
+    },
+    {
+      "parola": "vaccini",
+      "categoria": "nome maschile plurale",
+      "zh": "疫苗",
+      "en": "vaccines",
+      "esempio": "di come dare il latte e dei vaccini"
+    },
+    {
+      "parola": "occasione",
+      "categoria": "nome femminile",
+      "zh": "机会",
+      "en": "opportunity",
+      "esempio": "è anche un'occasione"
+    }
+  ]
+}

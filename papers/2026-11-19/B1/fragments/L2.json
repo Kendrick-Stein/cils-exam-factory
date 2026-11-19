@@ -1,0 +1,64 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "MOTORE DI RICERCA - COMUNITÀ ATTIVA",
+    "T2_TEXT": "Fanno parte della rete «Motore di Ricerca - Comunità attiva» associazioni di volontariato iscritte al registro regionale, organizzazioni senza scopo di lucro, Onlus e associazioni per la tutela della natura e dell'ambiente. Partecipano anche associazioni culturali, sportive, ricreative e di promozione sociale, Centri Servizio per il Volontariato, istituzioni scolastiche, enti di formazione e associazioni di categoria.\n\nL'obiettivo del progetto è continuare a rafforzare la collaborazione con le realtà sociali della città, accogliendo nuove proposte di partecipazione. Il progetto contribuisce al miglioramento dei servizi in cui la Città è impegnata, con particolare attenzione all'efficacia degli interventi e alla valutazione dei risultati.\n\nL'iniziativa promuove la cittadinanza attiva e la collaborazione dei cittadini alla gestione sociale di strutture comunali. L'Amministrazione può attivare collaborazioni che prevedono sostegni di varia natura, nella forma del contributo economico, secondo il Regolamento n. 373 della Città.\n\nIl progetto si basa sull'idea di una comunità attiva e solidale. Intende sperimentare e rafforzare forme di collaborazione con le diverse realtà del territorio. Gli obiettivi principali sono:\n\n- favorire la partecipazione attiva delle persone con disabilità alla vita sociale e culturale;\n- favorire lo scambio di esperienze e lo sviluppo di progetti comuni tra servizi pubblici e organizzazioni private che operano nel sociale;\n- far conoscere alla comunità locale i bisogni e le capacità delle persone con disabilità e delle loro famiglie;\n- favorire la condivisione delle competenze acquisite dalle persone con disabilità con gruppi che si riuniscono per attività artigianali, artistiche e di tempo libero;\n- collaborare con gruppi di persone con disabilità motoria per organizzare momenti ricreativi e di tempo libero;\n- offrire opportunità di partecipazione anche a singole persone con disabilità nelle attività dell'organizzazione che presenta la proposta;\n- facilitare collaborazioni, anche attraverso sponsorizzazioni, con realtà private.\n\nPer partecipare al progetto le associazioni devono attendere la pubblicazione del Bando annuale sul sito del Comune di Torino. Questo segue il Bando di Linee guida dei Servizi Sociali. Le associazioni devono utilizzare gli appositi moduli presenti sul sito.",
+    "L2_ITEMS": "1. Le istituzioni scolastiche fanno parte della rete insieme alle associazioni. Vero ○ Falso ○\n2. Le associazioni che si occupano dell'ambiente sono escluse dalla rete. Vero ○ Falso ○\n3. Il progetto accoglie nuove proposte per rafforzare la collaborazione in città. Vero ○ Falso ○\n4. L'efficacia degli interventi e i risultati ricevono particolare attenzione. Vero ○ Falso ○\n5. I cittadini sono esclusi dalla gestione sociale delle strutture comunali. Vero ○ Falso ○\n6. Il regolamento citato impedisce di offrire contributi economici per queste collaborazioni. Vero ○ Falso ○\n7. La partecipazione delle persone con disabilità alla vita culturale è uno degli obiettivi. Vero ○ Falso ○\n8. Il progetto punta a tenere separati i progetti dei servizi pubblici da quelli delle organizzazioni private del sociale. Vero ○ Falso ○\n9. Il progetto vuole far conoscere anche le capacità delle famiglie delle persone con disabilità. Vero ○ Falso ○\n10. Le persone con disabilità possono mettere le proprie competenze a disposizione di gruppi artistici. Vero ○ Falso ○\n11. Per organizzare attività ricreative, il progetto esclude la collaborazione con gruppi di persone con disabilità motoria. Vero ○ Falso ○\n12. Le opportunità nelle attività delle organizzazioni sono riservate ai gruppi, escludendo le singole persone con disabilità. Vero ○ Falso ○\n13. Le sponsorizzazioni sono una delle forme di collaborazione previste con realtà private. Vero ○ Falso ○\n14. Per partecipare, le associazioni possono presentare la proposta prima della pubblicazione del Bando annuale. Vero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | V (Vero) | La rete comprende «istituzioni scolastiche» e varie associazioni. 学校也参与。 |\n| L2.2 | F (Falso) | La rete comprende «associazioni per la tutela della natura e dell'ambiente». 环保协会在内。 |\n| L2.3 | V (Vero) | Si vuole rafforzare la collaborazione «accogliendo nuove proposte di partecipazione». 接纳新提案。 |\n| L2.4 | V (Vero) | Il testo indica «particolare attenzione all'efficacia degli interventi e alla valutazione dei risultati». 关注成效。 |\n| L2.5 | F (Falso) | Si promuove «la collaborazione dei cittadini alla gestione sociale di strutture comunali». 鼓励市民参与。 |\n| L2.6 | F (Falso) | Sono possibili sostegni «nella forma del contributo economico, secondo il Regolamento n. 373». 可以提供经济支持。 |\n| L2.7 | V (Vero) | Si vuole «favorire la partecipazione attiva» alla «vita sociale e culturale». 包括文化生活。 |\n| L2.8 | F (Falso) | Si favorisce «lo sviluppo di progetti comuni» tra queste realtà. 目标是共同开展项目。 |\n| L2.9 | V (Vero) | Il testo cita «i bisogni e le capacità delle persone con disabilità e delle loro famiglie». 也涉及家属。 |\n| L2.10 | V (Vero) | È prevista «la condivisione delle competenze acquisite» con gruppi impegnati in «attività artigianali, artistiche e di tempo libero». 分享已有技能。 |\n| L2.11 | F (Falso) | Un obiettivo è «collaborare con gruppi di persone con disabilità motoria» per questi momenti. 明确提出合作。 |\n| L2.12 | F (Falso) | Le opportunità sono offerte «anche a singole persone con disabilità». 个人也能参加。 |\n| L2.13 | V (Vero) | Si vogliono facilitare collaborazioni «anche attraverso sponsorizzazioni, con realtà private». 赞助也是合作形式。 |\n| L2.14 | F (Falso) | Le associazioni «devono attendere la pubblicazione del Bando annuale». 必须等待公告发布。 |"
+  },
+  "key": {
+    "L2.1": "V || Vero",
+    "L2.2": "F || Falso",
+    "L2.3": "V || Vero",
+    "L2.4": "V || Vero",
+    "L2.5": "F || Falso",
+    "L2.6": "F || Falso",
+    "L2.7": "V || Vero",
+    "L2.8": "F || Falso",
+    "L2.9": "V || Vero",
+    "L2.10": "V || Vero",
+    "L2.11": "F || Falso",
+    "L2.12": "F || Falso",
+    "L2.13": "V || Vero",
+    "L2.14": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "senza scopo di lucro",
+      "categoria": "locuzione",
+      "zh": "非营利的",
+      "en": "non-profit",
+      "esempio": "organizzazioni senza scopo di lucro"
+    },
+    {
+      "parola": "rafforzare",
+      "categoria": "verbo",
+      "zh": "加强",
+      "en": "to strengthen",
+      "esempio": "rafforzare la collaborazione con le realtà sociali della città"
+    },
+    {
+      "parola": "competenze",
+      "categoria": "nome femminile plurale",
+      "zh": "技能",
+      "en": "skills",
+      "esempio": "favorire la condivisione delle competenze acquisite"
+    },
+    {
+      "parola": "solidale",
+      "categoria": "aggettivo",
+      "zh": "互助的",
+      "en": "supportive",
+      "esempio": "una comunità attiva e solidale"
+    },
+    {
+      "parola": "appositi",
+      "categoria": "aggettivo",
+      "zh": "专用的",
+      "en": "designated",
+      "esempio": "gli appositi moduli presenti sul sito"
+    }
+  ]
+}

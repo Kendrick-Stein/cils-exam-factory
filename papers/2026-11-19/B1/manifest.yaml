@@ -1,0 +1,123 @@
+exam: cils
+level: B1
+session: '2026-11-19'
+title: CILS UNO — B1 · Esercitazione
+status: published
+sources:
+- id: T1
+  url: https://www.ansa.it/molise/notizie/2026/07/29/alex-britti-siamo-ancora-cantanti-ma-la-tecnologia-ha-cambiato-il-mestiere_e9eb61b2-e601-4913-b910-fc750f465a25.html
+  title: Alex Britti, 'siamo ancora cantanti, ma la tecnologia ha cambiato il mestiere'
+  publisher: ANSA
+  accessed: '2026-08-07'
+  origin: pool/9e11dce59e08.md
+  published: '2026-07-29'
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: Intervista abbreviata, con punteggiatura uniformata e semplificazioni
+    lessicali anche nel discorso riportato; mantenuti i temi e i fatti principali.
+  words_used: 434
+- id: T2
+  url: https://www.comune.torino.it/schede-informative/motore-ricerca-comunita-attiva
+  title: Motore di Ricerca - Comunità attiva
+  publisher: Città di Torino
+  accessed: '2026-08-07'
+  origin: pool/0cdae92ae5f4.md
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: Estratto regolativo abbreviato; semplificati periodi ed elenchi, mantenuti
+    gli obiettivi principali e la procedura di partecipazione.
+  words_used: 320
+- id: T3
+  url: https://turistipercaso.it/diari-di-viaggio/sembra-un-altro-pianeta-ma-e-in-cima-alleuropa-il-mio-diario-di-viaggio-estremo-tra-i-ghiacci-eterni.html
+  title: 'Sembra un altro pianeta ma è in cima all’Europa: il mio diario di viaggio
+    estremo tra i ghiacci eterni'
+  publisher: Turisti per Caso
+  accessed: '2026-08-08'
+  origin: pool/35e101bc7177.md
+  published: '2026-04-21'
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: Estratto del diario suddiviso in segmenti e riordinato sulla pagina
+    per la ricostruzione della sequenza.
+  words_used: 269
+- id: T4
+  url: https://www.ansa.it/canale_ambiente/notizie/natura/2015/02/12/svelato-il-perche-i-gatti-preferiscono-le-scatole_1ece0c77-73db-11e5-9836-00505695d1bc.html
+  title: Svelato il perchè i gatti preferiscono le scatole
+  publisher: ANSA
+  accessed: '2026-11-19'
+  origin: live
+  published: '2015-02-12'
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Estratto del 2015 accorciato e riformulato localmente per il cloze;
+    mantenuti il riferimento allo studio di Utrecht e il confronto tra i gatti del
+    rifugio.
+  words_used: 258
+- id: T5
+  url: https://www.gamberorosso.it/notizie/rubriche/interviste/come-si-scrive-un-libro-di-cucina-guido-tommasi
+  title: 'Come si scrive un libro di cucina: lo abbiamo chiesto a Guido Tommasi, editore
+    che ha dato forma all’appetito culturale degli italiani'
+  publisher: Gambero Rosso
+  accessed: '2026-08-07'
+  origin: pool/0177de7ea919.md
+  published: '2025-11-06'
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: Intervista abbreviata e riformulata; aggiunti scambi e riferimenti temporali
+    per contestualizzare le forme verbali del cloze. Non è una trascrizione letterale.
+  words_used: 213
+- id: T6
+  url: https://centroperillibro.cultura.gov.it/ioleggoperche-apre-a-tutti-i-nidi-ditalia-dal-1-settembre-al-via-le-iscrizioni/
+  title: '#ioleggoperché apre a tutti i nidi d’Italia. Dal 1° settembre al via le
+    iscrizioni'
+  publisher: Centro per il libro e la lettura
+  accessed: '2026-08-07'
+  origin: pool/6003eb1d7037.md
+  published: '2026-07-29'
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: Annuncio abbreviato e diviso in periodi più brevi per il cloze; esplicitato
+    il significato di gemellarsi e conservate le date e le condizioni della campagna.
+  words_used: 177
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/B1.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-11-19'
+  - stage: corpus
+    at: '2026-11-19'
+  - stage: authoring
+    at: '2026-11-19T10:46:58+00:00'
+  - stage: assembly
+    at: '2026-11-19T10:46:58+00:00'
+  - stage: assembly
+    at: '2026-11-19T10:47:42+00:00'
+  - stage: blind_validation
+    at: '2026-11-19T10:49:00+00:00'
+    agreement: 87/87
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-11-19T11:00:00+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-11-19T11:00:00+00:00'
+    result: pass
+    issues: 0
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 87
+  final_agreement: 87
+  agreement: 87/87
+  flags: 0
+  mismatches: 0
+  result: pass

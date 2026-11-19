@@ -1,0 +1,15 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Descrivi il tuo sabato mattina: che cosa fai, dove vai e con chi passi il tempo.",
+    "W2_PROMPT": "Vuoi frequentare un corso di nuoto. Scrivi una breve e-mail alla piscina per chiedere il prezzo del corso e gli orari delle lezioni."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Il sabato mattina faccio colazione con mia sorella. Mangiamo pane e beviamo latte. Poi andiamo al parco vicino a casa. Mi piace camminare e parlare con lei.",
+    "MODEL_W1_PHRASES": "«Il sabato mattina»（每周六早上）; «faccio colazione»（我吃早餐）; «vicino a casa»（在家附近）; «Mi piace camminare»（我喜欢散步）.\n\nIl modello indica attività, luogo e compagnia. «Il sabato» esprime un’abitudine（表示每周六）. Alternativa utile: «Ogni sabato mattina». Sono possibili altre attività personali.",
+    "MODEL_W2": "Buongiorno,\n\nvoglio frequentare un corso di nuoto. Quanto costa il corso? Quali sono gli orari delle lezioni?\n\nGrazie e cordiali saluti,\nAnna",
+    "MODEL_W2_PHRASES": "«voglio frequentare un corso»（我想参加课程）; «Quanto costa il corso?»（课程多少钱？）; «Quali sono gli orari?»（时间安排是什么？）; «cordiali saluti»（诚挚问候）.\n\nIl modello chiede prezzo e orari, con un saluto iniziale e finale. «Quanto costa» chiede il prezzo（询问价格）. Alternativa utile: «Quanto costa il corso di nuoto?»."
+  },
+  "key": {},
+  "glossario_candidates": []
+}
