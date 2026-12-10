@@ -1,0 +1,64 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "I Luoghi del Cuore",
+    "T2_TEXT": "Partecipa alla tredicesima edizione dei Luoghi del Cuore. Il censimento invita a votare i luoghi italiani che si vogliono far conoscere e proteggere. Sul sito trovi la classifica aggiornata al 10 novembre. Puoi ancora sostenere i luoghi che ami e invitare altre persone a votarli. La votazione si chiude alle 23:59 del 15 dicembre 2026. Segui il sito e gli altri canali dell’iniziativa per sapere quando saranno annunciati i vincitori.\n\nPartecipare è gratuito e il censimento è aperto a tutti. Cerca sul sito il luogo che vuoi votare. Se non lo trovi, puoi aggiungerlo tu. Puoi scegliere più luoghi, con un solo voto per ciascuno. Per votare puoi usare il sito oppure un modulo cartaceo, che si scarica dalla pagina dedicata al luogo.\n\nVuoi far conoscere il tuo luogo del cuore e raccogliere voti? Forma un gruppo con gli amici e mettiti in contatto con le associazioni della zona. Scegliete un nome per il gruppo e registratelo sul sito. Da lì potete scaricare materiali personalizzati per invitare le persone a votare. Potete organizzare un banchetto per raccogliere voti o partecipare a eventi come feste di paese e concerti. Anche i negozi possono aiutarvi come punti di raccolta dei voti. Per la promozione online, condividete sui social o su WhatsApp il link alla pagina del luogo.\n\nPer i primi tre luoghi della classifica nazionale sono previsti contributi diversi. Il luogo che arriva primo può ricevere 70.000 euro, il secondo 60.000 euro e il terzo 50.000 euro. Per ottenere questi contributi occorre presentare un progetto per il luogo che si vuole sostenere. A febbraio 2027 partirà il bando I Luoghi del Cuore. Possono partecipare i luoghi che hanno raggiunto almeno 3.000 voti. Anche in questo caso bisogna presentare un progetto per chiedere un contributo, che può arrivare fino a 50.000 euro.",
+    "L2_ITEMS": "1. Il testo invita a partecipare alla dodicesima edizione dei Luoghi del Cuore. — Vero ○ Falso ○\n2. Sul sito si può consultare la classifica aggiornata al 10 novembre. — Vero ○ Falso ○\n3. L’ultimo giorno per votare è il 14 dicembre 2026. — Vero ○ Falso ○\n4. Si può partecipare al censimento senza pagare. — Vero ○ Falso ○\n5. Per inserire un luogo che manca sul sito devi rivolgerti agli organizzatori. — Vero ○ Falso ○\n6. Una persona può dare due voti allo stesso luogo. — Vero ○ Falso ○\n7. Chi vuole votare su carta può scaricare il modulo dalla pagina del luogo. — Vero ○ Falso ○\n8. Il sito permette di registrare un gruppo creato per promuovere un luogo. — Vero ○ Falso ○\n9. I materiali da scaricare per promuovere un luogo sono uguali per tutti i gruppi. — Vero ○ Falso ○\n10. Un negozio può fare da punto di raccolta dei voti. — Vero ○ Falso ○\n11. Il contributo previsto per il secondo posto nella classifica nazionale è di 50.000 euro. — Vero ○ Falso ○\n12. Per ottenere i contributi previsti per i primi tre posti della classifica nazionale, occorre presentare un progetto. — Vero ○ Falso ○\n13. Il bando I Luoghi del Cuore partirà a febbraio 2027. — Vero ○ Falso ○\n14. Per partecipare al bando servono almeno 5.000 voti. — Vero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Falso | «tredicesima edizione». 指第十三届。 |\n| L2.2 | Vero | «Sul sito trovi la classifica aggiornata al 10 novembre». 排名更新至 11 月 10 日。 |\n| L2.3 | Falso | «La votazione si chiude alle 23:59 del 15 dicembre 2026». 截止日期是 12 月 15 日。 |\n| L2.4 | Vero | «Partecipare è gratuito». 参加无需付费。 |\n| L2.5 | Falso | «Se non lo trovi, puoi aggiungerlo tu». 投票者可以自己添加。 |\n| L2.6 | Falso | «Puoi scegliere più luoghi, con un solo voto per ciascuno». 可以投给多个地点，每个地点限投一票。 |\n| L2.7 | Vero | «un modulo cartaceo, che si scarica dalla pagina dedicata al luogo». 纸质投票表可从该地点的页面下载。 |\n| L2.8 | Vero | «Scegliete un nome per il gruppo e registratelo sul sito». 给小组取名后可以在网站上登记。 |\n| L2.9 | Falso | «potete scaricare materiali personalizzati». 可下载的是个性化宣传材料。 |\n| L2.10 | Vero | «Anche i negozi possono aiutarvi come punti di raccolta dei voti». 商店也可以作为投票收集点。 |\n| L2.11 | Falso | «il secondo 60.000 euro e il terzo 50.000 euro». 全国排名第二的地点可获六万欧元，第三的地点可获五万欧元。 |\n| L2.12 | Vero | «Per ottenere questi contributi occorre presentare un progetto». 要获得为全国排名前三的地点提供的资助，须提交项目方案。 |\n| L2.13 | Vero | «A febbraio 2027 partirà il bando I Luoghi del Cuore». 资助申报将于 2027 年 2 月启动。 |\n| L2.14 | Falso | «Possono partecipare i luoghi che hanno raggiunto almeno 3.000 voti». 至少三千票即可达到申报的票数要求。 |"
+  },
+  "key": {
+    "L2.1": "F || Falso",
+    "L2.2": "V || Vero",
+    "L2.3": "F || Falso",
+    "L2.4": "V || Vero",
+    "L2.5": "F || Falso",
+    "L2.6": "F || Falso",
+    "L2.7": "V || Vero",
+    "L2.8": "V || Vero",
+    "L2.9": "F || Falso",
+    "L2.10": "V || Vero",
+    "L2.11": "F || Falso",
+    "L2.12": "V || Vero",
+    "L2.13": "V || Vero",
+    "L2.14": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "censimento",
+      "categoria": "sostantivo maschile",
+      "zh": "普查",
+      "en": "census",
+      "esempio": "Il censimento invita a votare i luoghi italiani che si vogliono far conoscere e proteggere."
+    },
+    {
+      "parola": "classifica",
+      "categoria": "sostantivo femminile",
+      "zh": "排名",
+      "en": "ranking",
+      "esempio": "Sul sito trovi la classifica aggiornata al 10 novembre."
+    },
+    {
+      "parola": "modulo cartaceo",
+      "categoria": "locuzione nominale",
+      "zh": "纸质表格",
+      "en": "paper form",
+      "esempio": "Per votare puoi usare il sito oppure un modulo cartaceo, che si scarica dalla pagina dedicata al luogo."
+    },
+    {
+      "parola": "banchetto",
+      "categoria": "sostantivo maschile",
+      "zh": "临时摊位",
+      "en": "booth",
+      "esempio": "Potete organizzare un banchetto per raccogliere voti o partecipare a eventi come feste di paese e concerti."
+    },
+    {
+      "parola": "bando",
+      "categoria": "sostantivo maschile",
+      "zh": "申报公告",
+      "en": "call for applications",
+      "esempio": "A febbraio 2027 partirà il bando I Luoghi del Cuore."
+    }
+  ]
+}

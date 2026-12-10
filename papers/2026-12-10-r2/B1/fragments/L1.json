@@ -1,0 +1,50 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "Wikipedia vista da un paleontologo",
+    "T1_TEXT": "Per i vent'anni di Wikipedia, il paleontologo e divulgatore scientifico Cristiano Dal Sasso racconta come usa questa enciclopedia, quali vantaggi trova e quali aspetti considera più delicati nel suo lavoro.\n\n**Quando ha incontrato Wikipedia per la prima volta?**\nAnni fa, durante una ricerca per lavoro. Avevo bisogno di trovare nomi di dinosauri e informazioni aggiornate sulla loro classificazione. La prima impressione è stata positiva: potevo trovare rapidamente un punto da cui partire, senza dover cercare subito tra tanti siti diversi.\n\n**Come è cambiato il suo rapporto con questa enciclopedia?**\nCon il tempo ho cominciato a consultarla spesso. Ho potuto verificare che le informazioni sono aggiornate e abbastanza sicure. Per questo è diventata una risorsa che uso regolarmente, anche se nel mio lavoro consulto diverse fonti e non mi fermo a Wikipedia.\n\n**Ha anche modificato qualche pagina?**\nSì, ho provato a farlo e non ho incontrato grandi difficoltà. Modificare un testo mi è sembrato abbastanza semplice. Spero però che chi interviene sulle pagine lo faccia con sincerità e senso di responsabilità.\n\n**Quanto conta Wikipedia nella sua attività scientifica?**\nHa un ruolo, ma limitato. Per le mie ricerche uso soprattutto articoli pubblicati su riviste molto specializzate. Prima della pubblicazione, questi lavori vengono controllati con attenzione da altri esperti. Le informazioni dell'enciclopedia, quindi, sono soltanto una parte delle fonti che utilizzo.\n\n**Che cosa pensa della possibilità di partecipare liberamente?**\nMi sembra molto bello che tutti possano leggere Wikipedia e contribuire alla sua crescita. È un modo giusto di condividere il sapere. Servono però controlli accurati. Verificare certe informazioni molto particolari, oppure le osservazioni personali di chi scrive, a volte è difficile.\n\n**Ha letto la pagina dedicata a lei?**\nSì. Mi ha fatto piacere riconoscere informazioni prese da presentazioni che avevo scritto personalmente su altre piattaforme, come ResearchGate. Ho invece qualche dubbio sul possibile uso commerciale della biografia: vorrei poter decidere se autorizzare l'uso del mio nome e della mia attività professionale per guadagnare denaro.\n\n**Immagina un futuro con soli testi digitali?**\nSono affezionato ai libri di carta. Inoltre, un libro può accompagnarti anche nel deserto o in un posto senza elettricità. Per me la carta mantiene quindi un valore anche pratico, oltre che personale.\n\n**Come giudica gli altri progetti?**\nApprezzo Wikisource, che raccoglie e conserva testi diventati di pubblico dominio. Wikinotizie mi convince meno: mi sembra un progetto meno originale e temo che possa confondersi tra le tantissime notizie già presenti in rete.",
+    "L1_ITEMS": "**1. Dal Sasso ha iniziato a usare Wikipedia per**  \nA) preparare una presentazione sulla propria carriera.  \nB) cercare informazioni sui dinosauri per lavoro.  \nC) leggere notizie sulle riviste scientifiche.  \nD) scoprire come modificare una biografia.  \n\n**2. Con il passare del tempo, Dal Sasso ha**  \nA) sostituito le riviste scientifiche con Wikipedia.  \nB) ridotto le visite perché trovava informazioni vecchie.  \nC) usato Wikipedia soprattutto per conoscere altri esperti.  \nD) usato Wikipedia regolarmente perché ha verificato che le informazioni sono aggiornate e abbastanza sicure.  \n\n**3. Quando ha modificato delle pagine, Dal Sasso ha trovato l'attività**  \nA) piuttosto facile da svolgere.  \nB) poco utile per i lettori.  \nC) possibile con l'aiuto di altri esperti.  \nD) difficile per chi lavora nella ricerca.  \n\n**4. Per le sue ricerche scientifiche, Dal Sasso usa principalmente**  \nA) osservazioni personali pubblicate sulle pagine di Wikipedia.  \nB) presentazioni scritte dagli scienziati su altre piattaforme.  \nC) articoli di riviste specializzate controllati da esperti.  \nD) notizie disponibili sui diversi siti di informazione.  \n\n**5. Secondo Dal Sasso, un problema dei controlli su Wikipedia riguarda**  \nA) la difficoltà di permettere a tutti di leggere i testi.  \nB) la verifica di informazioni particolari e osservazioni personali.  \nC) la scelta delle persone autorizzate a consultare le pagine.  \nD) la possibilità di trovare articoli sulle riviste specializzate.  \n\n**6. Riguardo all'uso commerciale della sua biografia, Dal Sasso desidera**  \nA) poter dare o rifiutare il proprio consenso.  \nB) ricevere una parte dei guadagni di Wikipedia.  \nC) trasferire la biografia su una piattaforma diversa.  \nD) aggiungere informazioni sulla propria professione.  \n\n**7. Dal Sasso esprime un dubbio su Wikinotizie perché**  \nA) raccoglie testi che preferirebbe leggere su carta.  \nB) presenta informazioni scientifiche troppo specializzate.  \nC) conserva poche opere diventate di pubblico dominio.  \nD) rischia di confondersi tra le molte notizie in rete."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | B | «durante una ricerca per lavoro» e «trovare nomi di dinosauri». 首次使用是出于工作需要，查找恐龙资料。 |\n| L1.2 | D | «Ho potuto verificare che le informazioni sono aggiornate e abbastanza sicure. Per questo è diventata una risorsa che uso regolarmente». 他确认信息及时更新且较为可靠，因此把维基百科作为日常查阅的资料来源。 |\n| L1.3 | A | «Modificare un testo mi è sembrato abbastanza semplice». abbastanza semplice 表示“比较容易”。 |\n| L1.4 | C | «uso soprattutto articoli pubblicati su riviste molto specializzate»; «vengono controllati con attenzione da altri esperti». 主要来源是经过专家审核的专业期刊文章。 |\n| L1.5 | B | «Verificare certe informazioni molto particolari, oppure le osservazioni personali di chi scrive, a volte è difficile». 难点是核实特殊信息和个人观察。 |\n| L1.6 | A | «vorrei poter decidere se autorizzare l'uso del mio nome e della mia attività professionale per guadagnare denaro». 他希望有权决定是否同意商业使用，并未要求分成。 |\n| L1.7 | D | «temo che possa confondersi tra le tantissime notizie già presenti in rete». 他担心该项目淹没在网络的大量新闻中。 |"
+  },
+  "key": {
+    "L1.1": "B",
+    "L1.2": "D",
+    "L1.3": "A",
+    "L1.4": "C",
+    "L1.5": "B",
+    "L1.6": "A",
+    "L1.7": "D"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "fonti",
+      "categoria": "sostantivo femminile plurale",
+      "zh": "资料来源",
+      "en": "sources",
+      "esempio": "Le informazioni dell'enciclopedia, quindi, sono soltanto una parte delle fonti che utilizzo."
+    },
+    {
+      "parola": "responsabilità",
+      "categoria": "sostantivo femminile singolare",
+      "zh": "责任",
+      "en": "responsibility",
+      "esempio": "Spero però che chi interviene sulle pagine lo faccia con sincerità e senso di responsabilità."
+    },
+    {
+      "parola": "accurati",
+      "categoria": "aggettivo maschile plurale",
+      "zh": "仔细的；严谨的",
+      "en": "thorough",
+      "esempio": "Servono però controlli accurati."
+    },
+    {
+      "parola": "affezionato",
+      "categoria": "aggettivo maschile singolare",
+      "zh": "喜爱的；有感情的",
+      "en": "fond",
+      "esempio": "Sono affezionato ai libri di carta."
+    }
+  ]
+}

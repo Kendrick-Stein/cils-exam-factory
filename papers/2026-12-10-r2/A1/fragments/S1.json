@@ -1,0 +1,60 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Appartamento Melissa",
+    "S1_TEXT_WITH_GAPS": "__La (0)__ zona giorno è luminosa e comprende soggiorno e cucina. __(1)__ ingresso è grande e porta alla zona giorno. __(2)__ soggiorno e __(3)__ cucina fanno parte della stessa zona. In cucina c’è tutto __(4)__ necessario. __(5)__ zona notte ha due camere. Una è matrimoniale e __(6)__ altra ha un letto alla francese. __(7)__ bagno è grande, con vasca e doccia. __(8)__ doccia è in un box. Dal balcone si vedono __(9)__ colli. L’appartamento è in una strada chiusa al traffico. Puoi parcheggiare __(10)__ tua macchina in strada. L’appartamento può ospitare fino a quattro persone."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | L’ | S1.6 | l’ |\n| S1.2 | Il | S1.7 | Il |\n| S1.3 | la | S1.8 | La |\n| S1.4 | il | S1.9 | i |\n| S1.5 | La | S1.10 | la |",
+    "ANS_S1_NOTES": "- **S1.1** «ingresso» 是以元音开头的阳性单数名词，定冠词用 **L’**。\n- **S1.2** «soggiorno» 已在上文提到，是以普通辅音开头的阳性单数名词，用 **Il**。\n- **S1.3** «cucina» 已在上文提到，是以辅音开头的阴性单数名词，用 **la**。\n- **S1.4** «tutto il necessario» 表示“所有必需的东西”，这里用阳性单数定冠词 **il**。\n- **S1.5** «zona notte» 指公寓的睡眠区，中心名词 «zona» 是阴性单数，用 **La**。\n- **S1.6** «due camere» 明确只有两间房，«una … e l’altra» 表示“一间……另一间”，**l’** 要和 «altra» 连写。\n- **S1.7** «bagno» 指公寓的浴室，是以普通辅音开头的阳性单数名词，用 **Il**。\n- **S1.8** «doccia» 指刚提到的淋浴设施，是阴性单数，用 **La**。\n- **S1.9** «colli» 指从阳台看到的山丘，是以普通辅音开头的阳性复数名词，用 **i**。\n- **S1.10** «tua macchina» 中，物主形容词 «tua» 前用阴性单数定冠词 **la**。"
+  },
+  "key": {
+    "S1.1": "L’",
+    "S1.2": "Il",
+    "S1.3": "la",
+    "S1.4": "il",
+    "S1.5": "La",
+    "S1.6": "l’",
+    "S1.7": "Il",
+    "S1.8": "La",
+    "S1.9": "i",
+    "S1.10": "la"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "luminosa",
+      "categoria": "aggettivo",
+      "zh": "明亮的",
+      "en": "bright",
+      "esempio": "zona giorno è luminosa"
+    },
+    {
+      "parola": "letto alla francese",
+      "categoria": "locuzione nominale",
+      "zh": "法式小双人床",
+      "en": "small double bed",
+      "esempio": "ha un letto alla francese"
+    },
+    {
+      "parola": "vasca",
+      "categoria": "nome femminile",
+      "zh": "浴缸",
+      "en": "bathtub",
+      "esempio": "con vasca e doccia"
+    },
+    {
+      "parola": "traffico",
+      "categoria": "nome maschile",
+      "zh": "车辆通行",
+      "en": "traffic",
+      "esempio": "in una strada chiusa al traffico"
+    },
+    {
+      "parola": "ospitare",
+      "categoria": "verbo",
+      "zh": "容纳",
+      "en": "accommodate",
+      "esempio": "può ospitare fino a quattro persone"
+    }
+  ]
+}

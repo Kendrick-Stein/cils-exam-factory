@@ -1,0 +1,61 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "Parco del Laghetto Mariver",
+    "S3_TEXT_WITH_GAPS": "Il parco del laghetto Mariver è a Osteria Grande e si vede dalla via Emilia. Si entra da via Calabria, dove c’è l’ingresso (0). Il laghetto è aperto a tutti dal 1992. L’accesso è __(1)__ e non si paga. Il laghetto è del Comune e lo gestisce la __(2)__ nautica Scarani, che insegna a guidare le barche. Ci sono __(3)__ per sedersi e __(4)__ per far giocare i bambini. Un chiosco vende __(5)__, dolci freddi, e l’altro vende __(6)__ da mangiare. Durante l’anno ci sono feste e __(7)__ di musica, nel parco e nel __(8)__ accanto, dove si lasciano le auto.",
+    "S3_OPT0_A": "ingresso",
+    "S3_OPT0_B": "chiosco",
+    "S3_OPT0_C": "laghetto",
+    "S3_OPTION_ROWS": "| 1. | caro | libero | vietato |\n| 2. | scuola | farmacia | fabbrica |\n| 3. | lampade | fontane | panchine |\n| 4. | uffici | giochi | documenti |\n| 5. | gelati | panini | caffè |\n| 6. | bibite | succhi | piadine |\n| 7. | concerti | cene | partite |\n| 8. | giardino | parcheggio | teatro |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | «Non si paga» indica che l’accesso è libero. 语法：libero 是阳性单数形容词，与 l’accesso 一致。 |\n| S3.2 | A | «Insegna a guidare le barche» descrive una scuola nautica. 语法：scuola 是阴性单数名词，与 la 和 nautica 搭配。 |\n| S3.3 | C | «Per sedersi» indica a cosa servono le panchine. 语法：panchine 是阴性复数名词，per 后接动词原形表示用途。 |\n| S3.4 | B | «Per far giocare i bambini» indica che ci sono giochi. 语法：giochi 是阳性复数名词，单数是 gioco。 |\n| S3.5 | A | «Dolci freddi» descrive i gelati. 语法：gelati 是阳性复数名词，后面的 dolci freddi 对它作补充说明。 |\n| S3.6 | C | «Da mangiare» indica che il chiosco vende piadine. 语法：piadine 是阴性复数名词，da mangiare 意为“供食用的”。 |\n| S3.7 | A | Ai concerti si ascolta musica dal vivo. 语法：concerti 是阳性复数名词，di musica 说明活动的内容。 |\n| S3.8 | B | «Dove si lasciano le auto» descrive il parcheggio. 语法：nel 由 in 和 il 合成，后接阳性单数名词 parcheggio。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "A",
+    "S3.3": "C",
+    "S3.4": "B",
+    "S3.5": "A",
+    "S3.6": "C",
+    "S3.7": "A",
+    "S3.8": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "laghetto",
+      "categoria": "nome maschile",
+      "zh": "小湖",
+      "en": "small lake",
+      "esempio": "Il laghetto è aperto a tutti dal 1992."
+    },
+    {
+      "parola": "ingresso",
+      "categoria": "nome maschile",
+      "zh": "入口",
+      "en": "entrance",
+      "esempio": "Si entra da via Calabria, dove c’è l’ingresso"
+    },
+    {
+      "parola": "sedersi",
+      "categoria": "verbo",
+      "zh": "坐下",
+      "en": "to sit down",
+      "esempio": "per sedersi"
+    },
+    {
+      "parola": "chiosco",
+      "categoria": "nome maschile",
+      "zh": "售货亭",
+      "en": "kiosk",
+      "esempio": "Un chiosco vende"
+    },
+    {
+      "parola": "feste",
+      "categoria": "nome femminile plurale",
+      "zh": "庆祝活动",
+      "en": "celebrations",
+      "esempio": "Durante l’anno ci sono feste"
+    }
+  ]
+}

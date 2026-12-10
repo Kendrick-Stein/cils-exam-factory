@@ -1,0 +1,62 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "Una ciclofficina per imparare insieme",
+    "S3_TEXT_WITH_GAPS": "Tutti i __giovedì (0)__, dalle ore 15, la Fattoria dei Ragazzi apre le porte alla Ciclofficina. La sede è in via dei Bassi 12 a Firenze. È un appuntamento per chi vuole imparare a __(1)__ la propria bicicletta e favorire una mobilità __(2)__.\n\nL’incontro si __(3)__ ogni settimana con Andy e Salvatore, che guidano le attività. Possono partecipare cittadini di tutte le __(4)__, giovani e anziani, interessati a conoscere le basi della manutenzione e della __(5)__ delle bici. Le attività si svolgono in un ambiente informale, dove si impara insieme.\n\nPer partecipare è necessario __(6)__ un appuntamento. Si può __(7)__ nel gruppo WhatsApp dedicato attraverso il __(8)__ QR presente sulla locandina, oppure __(9)__ Andy per telefono o scrivere un messaggio di posta __(10)__.\n\nLa Ciclofficina fa parte delle attività di RicciOrto, un gruppo di giovani volontari di Legambiente Firenze APS. Il gruppo lavora per __(11)__ i cittadini e __(12)__ buone pratiche di agroecologia e sostenibilità __(13)__. Collabora con il Comune di Firenze e il Quartiere 4 Isolotto Legnaia.\n\nL'iniziativa offre quindi l'occasione di imparare a prendersi cura della bici, di __(14)__ le proprie competenze e di __(15)__ una forma di trasporto più sostenibile per muoversi in città.",
+    "S3_OPT0_A": "giovedì",
+    "S3_OPT0_B": "martedì",
+    "S3_OPT0_C": "sabati",
+    "S3_OPT0_D": "lunedì",
+    "S3_OPTION_ROWS": "| 1. | piegare | curare | parcheggiare | verniciare |\n| 2. | privata | sportiva | sostenibile | turistica |\n| 3. | assenta | trasferisce | scioglie | svolge |\n| 4. | età | classi | categorie | squadre |\n| 5. | vendita | consegna | riparazione | produzione |\n| 6. | annullare | prenotare | spostare | disdire |\n| 7. | riuscire | telefonare | partire | entrare |\n| 8. | codice | modulo | indirizzo | numero |\n| 9. | aspettare | ringraziare | contattare | presentare |\n| 10. | ordinaria | elettronica | raccomandata | interna |\n| 11. | sostituire | escludere | selezionare | coinvolgere |\n| 12. | diffondere | sospendere | evitare | limitare |\n| 13. | industriale | commerciale | ambientale | finanziaria |\n| 14. | perdere | condividere | negare | nascondere |\n| 15. | rimandare | rifiutare | interrompere | scegliere |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | «Le basi della manutenzione e della riparazione delle bici»: si impara a curare la bicicletta. curare 在这里指保养。 |\n| S3.2 | C | «Spostamenti più sostenibili in città»: l'obiettivo è una mobilità sostenibile. 指更环保的出行方式。 |\n| S3.3 | D | «L’incontro si svolge ogni settimana» indica la frequenza regolare dell’attività. svolgersi 指活动举行。 |\n| S3.4 | A | «Cittadini di tutte le età»: la partecipazione è aperta a persone giovani e anziane. età 指年龄。 |\n| S3.5 | C | «Manutenzione» e «prendersi cura della bici» richiamano la riparazione. 自行车维修与保养相呼应。 |\n| S3.6 | B | «Per partecipare è necessario» e i successivi contatti indicano che bisogna prenotare un appuntamento. 参加前需要预约。 |\n| S3.7 | D | «Nel gruppo WhatsApp»: entrare significa diventare parte del gruppo. entrare nel gruppo 表示加入群组。 |\n| S3.8 | A | «QR presente sulla locandina»: si tratta di un codice QR. codice QR 是二维码。 |\n| S3.9 | C | «Andy per telefono»: il telefono serve a contattare Andy per l'appuntamento. contattare 表示联系。 |\n| S3.10 | B | «Scrivere un messaggio di posta elettronica»: si parla di un'e-mail. posta elettronica 是电子邮件。 |\n| S3.11 | D | «Un contesto informale, dove si impara insieme» e «condividere le proprie competenze» indicano lo scopo di coinvolgere i cittadini. coinvolgere 指让市民参与。 |\n| S3.12 | A | «Buone pratiche di agroecologia e sostenibilità ambientale»: il gruppo vuole diffondere queste pratiche positive. diffondere 指推广。 |\n| S3.13 | C | «Agroecologia» e «spostamenti più sostenibili» richiamano la sostenibilità ambientale. ambientale 表示与环境有关的。 |\n| S3.14 | B | «Si impara insieme»: i partecipanti possono condividere le proprie competenze. condividere competenze 指分享技能。 |\n| S3.15 | D | L’obiettivo è «favorire una mobilità sostenibile»: la bici diventa una forma di trasporto da scegliere. scegliere 表示主动选择。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "C",
+    "S3.3": "D",
+    "S3.4": "A",
+    "S3.5": "C",
+    "S3.6": "B",
+    "S3.7": "D",
+    "S3.8": "A",
+    "S3.9": "C",
+    "S3.10": "B",
+    "S3.11": "D",
+    "S3.12": "A",
+    "S3.13": "C",
+    "S3.14": "B",
+    "S3.15": "D"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "informale",
+      "categoria": "aggettivo",
+      "zh": "非正式的；轻松随意的",
+      "en": "informal",
+      "esempio": "Le attività si svolgono in un ambiente informale, dove si impara insieme."
+    },
+    {
+      "parola": "prenotare",
+      "categoria": "verbo",
+      "zh": "预约",
+      "en": "to book",
+      "esempio": "Per partecipare è necessario prenotare un appuntamento."
+    },
+    {
+      "parola": "volontari",
+      "categoria": "nome",
+      "zh": "志愿者",
+      "en": "volunteers",
+      "esempio": "La Ciclofficina fa parte delle attività di RicciOrto, un gruppo di giovani volontari di Legambiente Firenze APS."
+    },
+    {
+      "parola": "diffondere",
+      "categoria": "verbo",
+      "zh": "传播；推广",
+      "en": "to spread",
+      "esempio": "Il gruppo lavora per coinvolgere i cittadini e diffondere buone pratiche di agroecologia e sostenibilità ambientale."
+    }
+  ]
+}

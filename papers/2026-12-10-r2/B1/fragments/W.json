@@ -1,0 +1,47 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Racconta una volta in cui hai organizzato una festa nel tuo quartiere o hai aiutato a prepararla. Spiega che cosa hai fatto, come è andata la festa e come ti sei sentito.",
+    "W2_PROMPT": "Scrivi un’email a un’amica per invitarla a uno scambio di vestiti nel tuo quartiere.",
+    "W2_REQ_1": "indicare quando e dove si tiene lo scambio",
+    "W2_REQ_2": "spiegare come funziona lo scambio",
+    "W2_REQ_3": "proporre di andarci insieme"
+  },
+  "answer_slots": {
+    "MODEL_W1": "Sabato scorso ho aiutato a preparare la festa del mio quartiere. La mattina ho portato dei tavoli in piazza con la mia vicina. Dovevamo sistemarli vicino al palco, ma ha cominciato a piovere. Per fortuna il bar della piazza aveva uno spazio coperto. Il proprietario ci ha lasciato mettere i tavoli lì. Nel pomeriggio è tornato il sole e abbiamo portato tutto fuori. Mentre i bambini giocavano, io distribuivo le fette di torta. Alla fine una signora mi ha ringraziato per la festa. Abito qui da pochi mesi e conoscevo ancora poche persone. Quel giorno ho fatto amicizia con due vicini e mi sono finalmente sentito a casa.",
+    "MODEL_W1_PHRASES": "- **ha cominciato a piovere** — 开始下雨了。*Cominciare a* 后接动词原形。\n- **ci ha lasciato mettere i tavoli lì** — 他让我们把桌子放在那里。这里的 *ci* 指“我们”。\n- **ho fatto amicizia con due vicini** — 我和两位邻居交上了朋友。\n- **mi sono finalmente sentito a casa** — 我终于有了家的感觉。",
+    "MODEL_W2": "Ciao Sara,\n\nti va di venire a uno scambio di vestiti? Si tiene sabato alle quattro al centro del quartiere, vicino alla biblioteca. Puoi portare due o tre capi che non usi più e scegliere qualcosa tra quelli che portano gli altri. Possiamo andarci insieme. Se vuoi, passo da casa tua alle tre e mezza.\n\nA presto,\nMarta",
+    "MODEL_W2_PHRASES": "- **ti va di venire** — 你想来吗？适合用来邀请朋友。\n- **si tiene sabato alle quattro** — 活动在周六四点举行。\n- **due o tre capi che non usi più** — 两三件你不再穿的衣服。这里的 *capi* 指单件衣物。\n- **possiamo andarci insieme** — 我们可以一起去。这里的 *ci* 指衣物交换活动的地点。"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "sistemare",
+      "categoria": "verbo",
+      "zh": "摆放",
+      "en": "to set up",
+      "esempio": "Dovevamo sistemarli vicino al palco, ma ha cominciato a piovere."
+    },
+    {
+      "parola": "coperto",
+      "categoria": "aggettivo",
+      "zh": "有顶棚的",
+      "en": "covered",
+      "esempio": "Per fortuna il bar della piazza aveva uno spazio coperto."
+    },
+    {
+      "parola": "fare amicizia",
+      "categoria": "locuzione verbale",
+      "zh": "交朋友",
+      "en": "to make friends",
+      "esempio": "Quel giorno ho fatto amicizia con due vicini e mi sono finalmente sentito a casa."
+    },
+    {
+      "parola": "capo",
+      "categoria": "nome maschile",
+      "zh": "一件衣物",
+      "en": "item of clothing",
+      "esempio": "Puoi portare due o tre capi che non usi più e scegliere qualcosa tra quelli che portano gli altri."
+    }
+  ]
+}

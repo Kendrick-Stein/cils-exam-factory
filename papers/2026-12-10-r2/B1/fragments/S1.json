@@ -1,0 +1,70 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "I camosci appenninici nel 2025",
+    "S1_TEXT_WITH_GAPS": "*Usa articoli determinativi, uniti alle preposizioni indicate.*\n\nAnche *(in)* **nel** (0) 2025 il conteggio *(di)* __(1)__ popolazione di camoscio appenninico *(in)* __(2)__ Parco Nazionale d'Abruzzo, Lazio e Molise si è svolto in otto giornate. *(a)* __(3)__ lavoro di conteggio hanno partecipato __(4)__ operatori del Servizio Scientifico, i guardiaparco, i Carabinieri *(di)* __(5)__ Parco e __(6)__ volontari del Servizio Civile.\n\nIl camoscio appenninico vive soltanto *(in)* __(7)__ Appennino centrale e ha rischiato di scomparire *(in)* __(8)__ secolo scorso. Il Parco lo conta ogni anno per stabilire il numero minimo di animali presenti e raccogliere informazioni *(su)* __(9)__ loro popolazione. Le otto giornate sono state divise in due sessioni, una in estate e una in autunno. I conteggi sono stati fatti separatamente *(in)* __(10)__ area storica *(di)* __(11)__ camoscio e *(in)* __(12)__ zona *(di)* __(13)__ Monte Marsicano, dove la specie si è diffusa più di recente.\n\nIn tutto sono stati contati 703 camosci e 195 nuovi nati. Dopo il conteggio, __(14)__ Servizio Scientifico del Parco ha analizzato i dati. Nel complesso, la popolazione è stabile e mostra una lieve crescita. *(in)* __(15)__ settore *(di)* __(16)__ Marsicano il numero di camosci continua a crescere, mentre *(in)* __(17)__ zona storica i gruppi seguono tendenze diverse e il totale non cambia in modo evidente. La percentuale di piccoli *(di)* __(18)__ anno precedente che sono sopravvissuti è del 49% nella zona storica e del 70% nel Marsicano. In quest'ultima zona, il dato *(di)* __(19)__ 2025 è molto più alto di quello *(di)* __(20)__ 2024. Negli ultimi dieci anni, nel settore del Marsicano, la media di questa percentuale è stata del 77%."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| 1 | della | 11 | del |\n| 2 | nel | 12 | nella |\n| 3 | Al | 13 | del |\n| 4 | gli | 14 | il |\n| 5 | del | 15 | Nel |\n| 6 | i | 16 | del |\n| 7 | nell' | 17 | nella |\n| 8 | nel | 18 | dell' |\n| 9 | sulla | 19 | del |\n| 10 | nell' | 20 | del |",
+    "ANS_S1_NOTES": "- «Gli operatori», «i volontari»: l’articolo dipende dal suono iniziale del nome. 阳性复数在元音前用 gli，在 v 前用 i。\n- «Nell’Appennino», «nell’area storica»: davanti a vocale la preposizione articolata si elide. 单数名词以元音开头，这两处都写 nell’。\n- «Sulla loro popolazione»: con il possessivo loro l’articolo si accorda con popolazione. loro 不变，介词需与阴性单数定冠词合并。\n- «Dell’anno precedente»: si parla dei piccoli nati un anno prima del conteggio. anno 前的定冠词省音，di + l’ 合成 dell’。"
+  },
+  "key": {
+    "S1.1": "della",
+    "S1.2": "nel",
+    "S1.3": "Al",
+    "S1.4": "gli",
+    "S1.5": "del",
+    "S1.6": "i",
+    "S1.7": "nell'",
+    "S1.8": "nel",
+    "S1.9": "sulla",
+    "S1.10": "nell'",
+    "S1.11": "del",
+    "S1.12": "nella",
+    "S1.13": "del",
+    "S1.14": "il",
+    "S1.15": "Nel",
+    "S1.16": "del",
+    "S1.17": "nella",
+    "S1.18": "dell'",
+    "S1.19": "del",
+    "S1.20": "del"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "camoscio",
+      "categoria": "sostantivo maschile",
+      "zh": "岩羚羊",
+      "en": "chamois",
+      "esempio": "Il camoscio appenninico vive soltanto nell'Appennino centrale e ha rischiato di scomparire nel secolo scorso."
+    },
+    {
+      "parola": "conteggio",
+      "categoria": "sostantivo maschile",
+      "zh": "计数，清点",
+      "en": "count, counting",
+      "esempio": "Dopo il conteggio, il Servizio Scientifico del Parco ha analizzato i dati."
+    },
+    {
+      "parola": "sessione",
+      "categoria": "sostantivo femminile",
+      "zh": "一轮活动",
+      "en": "session, round",
+      "esempio": "Le otto giornate sono state divise in due sessioni, una in estate e una in autunno."
+    },
+    {
+      "parola": "lieve",
+      "categoria": "aggettivo",
+      "zh": "轻微的，小幅的",
+      "en": "slight",
+      "esempio": "Nel complesso, la popolazione è stabile e mostra una lieve crescita."
+    },
+    {
+      "parola": "sopravvivere",
+      "categoria": "verbo",
+      "zh": "存活",
+      "en": "to survive",
+      "esempio": "La percentuale di piccoli dell'anno precedente che sono sopravvissuti è del 49% nella zona storica e del 70% nel Marsicano."
+    }
+  ]
+}

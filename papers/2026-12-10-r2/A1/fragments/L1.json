@@ -1,0 +1,54 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "Il Mercato di Mezzo",
+    "T1_TEXT": "Il Mercato di Mezzo si trova a Bologna, in via Clavature 12. È un luogo dove le persone si incontrano e comprano cibo fin dal Medioevo. Dopo l’Unità d’Italia è diventato il primo mercato coperto di Bologna. Nel 2014 ci sono stati dei lavori al mercato.\n\nOggi al mercato puoi comprare prodotti da portare a casa oppure mangiare sul posto. Ci sono spesso incontri per parlare di cibo e occasioni per assaggiare i prodotti. Il mercato apre alle dieci del mattino e chiude a mezzanotte dal lunedì al venerdì. Anche il sabato puoi andare al mercato negli stessi orari.",
+    "L1_ITEMS": "**1. Il Mercato di Mezzo si trova in**  \nA) via Roma.  \nB) via Garibaldi.  \nC) via Clavature.\n\n**2. Dopo l’Unità d’Italia, il Mercato di Mezzo è diventato**  \nA) il primo mercato coperto di Bologna.  \nB) una scuola di cucina.  \nC) un museo della città.\n\n**3. Il mercato organizza spesso incontri per parlare di**  \nA) sport.  \nB) cibo.  \nC) musica.\n\n**4. Il sabato il mercato chiude**  \nA) alle dieci del mattino.  \nB) a mezzogiorno.  \nC) a mezzanotte."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | C | «in via Clavature 12». 语法提示：介词 in 后接街道名称，表示地点。 |\n| L1.2 | A | «è diventato il primo mercato coperto di Bologna». 语法提示：è diventato 是 diventare 的近过去时，表示“变成了”。 |\n| L1.3 | B | «incontri per parlare di cibo». 语法提示：parlare di 后接谈论的话题。 |\n| L1.4 | C | «chiude a mezzanotte»；«Anche il sabato puoi andare al mercato negli stessi orari». 语法提示：anche 表示“也”，negli stessi orari 表示“在相同的营业时段”。 |"
+  },
+  "key": {
+    "L1.1": "C",
+    "L1.2": "A",
+    "L1.3": "B",
+    "L1.4": "C"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "si trova",
+      "categoria": "verbo",
+      "zh": "位于",
+      "en": "is located",
+      "esempio": "Il Mercato di Mezzo si trova a Bologna, in via Clavature 12."
+    },
+    {
+      "parola": "coperto",
+      "categoria": "aggettivo",
+      "zh": "有顶棚的",
+      "en": "covered",
+      "esempio": "Dopo l’Unità d’Italia è diventato il primo mercato coperto di Bologna."
+    },
+    {
+      "parola": "sul posto",
+      "categoria": "locuzione avverbiale",
+      "zh": "在现场",
+      "en": "on site",
+      "esempio": "Oggi al mercato puoi comprare prodotti da portare a casa oppure mangiare sul posto."
+    },
+    {
+      "parola": "assaggiare",
+      "categoria": "verbo",
+      "zh": "品尝",
+      "en": "to taste",
+      "esempio": "Ci sono spesso incontri per parlare di cibo e occasioni per assaggiare i prodotti."
+    },
+    {
+      "parola": "mezzanotte",
+      "categoria": "nome femminile",
+      "zh": "午夜",
+      "en": "midnight",
+      "esempio": "Il mercato apre alle dieci del mattino e chiude a mezzanotte dal lunedì al venerdì."
+    }
+  ]
+}

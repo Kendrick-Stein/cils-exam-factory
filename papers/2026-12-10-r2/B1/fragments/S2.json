@@ -1,0 +1,63 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "Intervista ad Alessandro De Bon",
+    "S2_TEXT_WITH_GAPS": "Alessandro De Bon *(essere, presente)* __è (0)__ giornalista e dirige la redazione del Locarno Film Festival.\n\n**Da piccolo, lei che lavoro *(volere, imperfetto)* __(1)__ fare?**\n\nAll'inizio io *(volere, imperfetto)* __(2)__ fare il pompiere o guidare le ruspe. Più tardi io, a casa, *(giocare, imperfetto)* __(3)__ a fare il giornale di casa e *(scrivere, imperfetto)* __(4)__ per divertimento.\n\n**Che studi ha fatto?**\n\nIo prima *(frequentare, passato prossimo)* __(5)__ il liceo classico. Poi all’università *(studiare, passato prossimo)* __(6)__ cinema.\n\n**Rispetto all'anno scorso, che cosa è cambiato al Festival?**\n\nQuest’anno io *(lavorare, passato prossimo)* __(7)__ per il Festival tutto l'anno. Io e Lili, la nuova direttrice artistica, *(decidere, passato prossimo)* __(8)__ di occuparci insieme della comunicazione.\n\n**Che cosa *(sentire, futuro semplice)* __(9)__ un ascoltatore nel programma del mattino di quest'anno?**\n\nOra il programma *(chiamarsi, presente)* __(10)__ Locarno Podcast. Ciascuno di noi *(raccontare, presente)* __(11)__ una parte della giornata.\n\n**Tra scrivere e organizzare gli impegni, che cosa *(scegliere, condizionale presente)* __(12)__?**\n\nA me *(piacere, presente)* __(13)__ molto scrivere. Mi piace anche intervistare gli ospiti del Festival, perché gli ospiti *(avere, presente)* __(14)__ molto da dire. Organizzare tutti gli impegni all'ultimo momento mi *(piacere, presente)* __(15)__ meno.\n\n**E nel tempo libero, che cosa fa oggi?**\n\nDa quando ho un figlio, io *(andare, presente)* __(16)__ meno spesso al cinema. Io ogni tanto *(giocare, presente)* __(17)__ a calcio. Mi piace anche la fotografia, ma negli ultimi anni non *(fare, passato prossimo)* __(18)__ fotografie. Adesso *(scrivere, presente)* __(19)__ anche per conto mio e *(passare, presente)* __(20)__ molto tempo con mio figlio."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| 1 | voleva | imperfetto | 11 | racconta | presente |\n| 2 | volevo | imperfetto | 12 | sceglierebbe | condizionale presente |\n| 3 | giocavo | imperfetto | 13 | piace | presente |\n| 4 | scrivevo | imperfetto | 14 | hanno | presente |\n| 5 | ho frequentato | passato prossimo | 15 | piace | presente |\n| 6 | ho studiato | passato prossimo | 16 | vado | presente |\n| 7 | ho lavorato | passato prossimo | 17 | gioco | presente |\n| 8 | abbiamo deciso | passato prossimo | 18 | ho fatto | passato prossimo |\n| 9 | sentirà | futuro semplice | 19 | scrivo | presente |\n| 10 | si chiama | presente | 20 | passo | presente |",
+    "ANS_S2_NOTES": "- **1–2.** «Da piccolo, lei» 和 «All'inizio io» 都在回顾童年愿望。礼貌称呼 «lei» 用第三人称单数，«io» 用第一人称单数。\n- **3–4.** «Più tardi io, a casa» 延续童年的回忆。«giocavo» 和 «scrivevo» 共用主语 «io»，描述当时的活动。\n- **5–6.** «Prima» 和 «Poi all’università» 标出先后完成的两段学习经历。受访者讲自己的经历，两处都填 «ho» 加过去分词。\n- **7–8.** «Quest'anno» 和 «tutto l'anno» 界定工作经历。«Io e Lili» 相当于 «noi»，所以用 «abbiamo deciso»。\n- **9–10.** «Un ascoltatore» 是单数，提问用将来时说听众收听时会听到什么。«Ora il programma» 介绍节目现在的名称，«si» 要一起填入。\n- **11–12.** «Ciascuno di noi» 的中心词是单数 «ciascuno»。«Tra scrivere e organizzare gli impegni» 请受访者在两个选项间作假设性的选择，礼貌称呼 «lei» 用第三人称单数。\n- **13–15.** «A me» 和 «mi» 表示谁有这种感受，«scrivere» 和 «organizzare tutti gli impegni» 才是 «piace» 的主语。«Hanno» 的主语是复数 «gli ospiti»。\n- **16–17.** «Da quando ho un figlio» 说明现在较少去看电影的起点，«Ogni tanto» 表示偶尔踢球。两处都是受访者现在的习惯。\n- **18–20.** «Negli ultimi anni» 配合 «ho fatto» 回顾近几年的情况。«Adesso» 引出现在的两项活动，«scrivo» 和 «passo» 共用主语 «io»。"
+  },
+  "key": {
+    "S2.1": "voleva",
+    "S2.2": "volevo",
+    "S2.3": "giocavo",
+    "S2.4": "scrivevo",
+    "S2.5": "ho frequentato",
+    "S2.6": "ho studiato",
+    "S2.7": "ho lavorato",
+    "S2.8": "abbiamo deciso",
+    "S2.9": "sentirà",
+    "S2.10": "si chiama",
+    "S2.11": "racconta",
+    "S2.12": "sceglierebbe",
+    "S2.13": "piace",
+    "S2.14": "hanno",
+    "S2.15": "piace",
+    "S2.16": "vado",
+    "S2.17": "gioco",
+    "S2.18": "ho fatto",
+    "S2.19": "scrivo",
+    "S2.20": "passo"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "redazione",
+      "categoria": "sostantivo femminile",
+      "zh": "编辑部",
+      "en": "editorial team",
+      "esempio": "Alessandro De Bon è giornalista e dirige la redazione del Locarno Film Festival."
+    },
+    {
+      "parola": "per divertimento",
+      "categoria": "locuzione avverbiale",
+      "zh": "为了好玩",
+      "en": "for fun",
+      "esempio": "Più tardi, a casa, giocavo a fare il giornale di casa e scrivevo per divertimento."
+    },
+    {
+      "parola": "all'ultimo momento",
+      "categoria": "locuzione avverbiale",
+      "zh": "在最后一刻",
+      "en": "at the last minute",
+      "esempio": "Organizzare tutti gli impegni all'ultimo momento mi piace meno."
+    },
+    {
+      "parola": "per conto mio",
+      "categoria": "locuzione avverbiale",
+      "zh": "为自己",
+      "en": "for myself",
+      "esempio": "Adesso scrivo anche per conto mio e passo molto tempo con mio figlio."
+    }
+  ]
+}

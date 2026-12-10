@@ -1,0 +1,60 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "Ultima giornata di lavoro",
+    "S2_TEXT_WITH_GAPS": "Oggi (essere) __è (0)__ il mio ultimo giorno di lavoro.\n\n*Passato prossimo. Racconta Bianca.*\n\nIeri io (pagare) __(1)__ la colazione con il capo, anche la spremuta d’arancia. Poi (salutare) __(2)__ i colleghi in ufficio e (mangiare) __(3)__ al ristorante con gli altri. Il treno per casa (arrivare) __(4)__. In palestra (passare) __(5)__ un’ora e mezza e (cercare) __(6)__ di non pensare alle cose tristi. Dopo (passare) __(7)__ all’Esselunga per la spesa.\n\n*Presente indicativo.*\n\nAdesso io mi (sentire) __(8)__ meglio. La mia vita (cambiare) __(9)__ e per me (iniziare) __(10)__ una nuova fase."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | ho pagato | Passato prossimo | S2.6 | ho cercato | Passato prossimo |\n| S2.2 | ho salutato | Passato prossimo | S2.7 | sono passata | Passato prossimo |\n| S2.3 | ho mangiato | Passato prossimo | S2.8 | sento | Presente indicativo |\n| S2.4 | è arrivato | Passato prossimo | S2.9 | cambia | Presente indicativo |\n| S2.5 | ho passato | Passato prossimo | S2.10 | inizia | Presente indicativo |",
+    "ANS_S2_NOTES": "- **S2.1–S2.3、S2.5–S2.6**　«Ieri» 引出昨天的经历。这五空的主语都是 «io»，按段落提示用近过去时，填 **ho + 过去分词**。注意 *pagare* 的过去分词是 **pagato**。\n- **S2.4**　«il treno» 是阳性单数。*Arrivare* 的近过去时用 *essere*，过去分词与主语配合，填 **è arrivato**。\n- **S2.7**　«all’Esselunga» 表示去的地点，*passare* 在这里用 *essere*。叙述者是女性，填 **sono passata**。S2.5 的 «un’ora e mezza» 是度过的时间，所以用 **ho passato**。\n- **S2.8**　«Adesso io mi» 提示第一人称单数现在时。«mi» 已给出，空里填 **sento**。\n- **S2.9**　«La mia vita» 是第三人称单数主语，填 **cambia**。\n- **S2.10**　«una nuova fase» 是放在动词后面的单数主语，填 **inizia**。"
+  },
+  "key": {
+    "S2.1": "ho pagato",
+    "S2.2": "ho salutato",
+    "S2.3": "ho mangiato",
+    "S2.4": "è arrivato",
+    "S2.5": "ho passato",
+    "S2.6": "ho cercato",
+    "S2.7": "sono passata",
+    "S2.8": "sento",
+    "S2.9": "cambia",
+    "S2.10": "inizia"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "colazione",
+      "categoria": "nome femminile",
+      "zh": "早餐",
+      "en": "breakfast",
+      "esempio": "la colazione con il capo"
+    },
+    {
+      "parola": "spremuta d’arancia",
+      "categoria": "locuzione nominale",
+      "zh": "鲜榨橙汁",
+      "en": "freshly squeezed orange juice",
+      "esempio": "anche la spremuta d’arancia"
+    },
+    {
+      "parola": "colleghi",
+      "categoria": "nome maschile plurale",
+      "zh": "同事",
+      "en": "colleagues",
+      "esempio": "i colleghi in ufficio"
+    },
+    {
+      "parola": "palestra",
+      "categoria": "nome femminile",
+      "zh": "健身房",
+      "en": "gym",
+      "esempio": "In palestra"
+    },
+    {
+      "parola": "spesa",
+      "categoria": "nome femminile",
+      "zh": "日常采购",
+      "en": "grocery shopping",
+      "esempio": "per la spesa"
+    }
+  ]
+}

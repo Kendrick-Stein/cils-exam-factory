@@ -1,0 +1,58 @@
+{
+  "prova": "S4",
+  "slots": {
+    "S4_ITEMS": "**1. Il tuo pacco è nello sportello automatico accanto all’ingresso del supermercato. Per ritirarlo, digita sullo schermo il codice che hai ricevuto per SMS. Puoi passare anche quando il supermercato è chiuso.**\n\nA) È un messaggio che ti chiede di scegliere dove ricevere un pacco.  \nB) È un avviso che ti spiega come ritirare un pacco già consegnato.  \nC) È un avviso che ti invita a consegnare un pacco da spedire.  \nD) È un messaggio che ti propone di cambiare l’orario di consegna di un pacco.\n\n**2. Ciao Marta, ho finito di montare gli scaffali. Posso riportarti il trapano e le chiavi che mi hai prestato domani verso le sette? Se a quell’ora sei ancora al lavoro, passo sabato mattina.**\n\nA) È un messaggio per chiedere a Marta di prestare degli attrezzi.  \nB) È un messaggio per chiedere a Marta di passare a prendere degli attrezzi.  \nC) È un messaggio per ricordare a Marta di restituire degli attrezzi.  \nD) È un messaggio per accordarsi con Marta sulla restituzione di alcuni attrezzi.\n\n**3. Da giugno ci sarà un turno per annaffiare l’orto ogni sera. Chi vuole dare una mano può scrivere il proprio nome accanto al giorno che preferisce sul foglio all’ingresso. Ogni turno dura mezz’ora.**\n\nA) È un avviso per invitare le persone a iscriversi ai turni dell’orto.  \nB) È un avviso per comunicare a ciascuno il turno che gli è stato assegnato.  \nC) È un avviso per spiegare ai volontari come annaffiare le piante.  \nD) È un avviso per invitare le persone a iscriversi a un corso di giardinaggio.\n\n**4. Ciao Paolo, sabato posso usare la tua corsia per la lezione dei bambini? È quella più vicina alla scaletta. Alla stessa ora tu potresti fare lezione nella mia, dall’altra parte della piscina.**\n\nA) È un messaggio per chiedere a Paolo di tenere una lezione al posto di un collega.  \nB) È un messaggio per chiedere a Paolo di spostare la sua lezione a un altro orario.  \nC) È un messaggio per proporre a Paolo uno scambio di corsie.  \nD) È un messaggio per proporre a Paolo di riunire due gruppi nella stessa corsia.\n\n**5. Chi usa la lavanderia comune può stendere i panni sulle corde vicino alla finestra. Quando sono asciutti, per favore portateli via, così chi fa il bucato dopo di voi trova spazio libero.**\n\nA) È un avviso che stabilisce in quali orari si possono usare le lavatrici.  \nB) È un avviso che spiega dove stendere i panni e quando toglierli.  \nC) È un avviso che chiede di prenotare uno spazio per stendere i panni.  \nD) È un avviso che indica dove lasciare i panni da lavare.\n\n**6. Buongiorno signora Belli, la chiamo dal negozio di ottica. Abbiamo sostituito la lente che si era rotta e i suoi occhiali sono pronti. Se le fa comodo, può passare a prenderli già oggi.**\n\nA) È una telefonata per avvisare una cliente che può ritirare gli occhiali riparati.  \nB) È una telefonata per chiedere a una cliente di portare gli occhiali in negozio.  \nC) È una telefonata per chiedere a una cliente il permesso di sostituire una lente.  \nD) È una telefonata per fissare un appuntamento con una cliente per controllarle la vista.\n\n**7. Buongiorno, ieri ho pagato la quota del corso di ceramica. Sulla ricevuta il cognome è scritto Belini, ma io mi chiamo Bellini. Potreste correggerlo e mandarmi la ricevuta aggiornata per e-mail? Grazie.**\n\nA) È un’e-mail per chiedere di iscrivere un’altra persona a un corso.  \nB) È un’e-mail per chiedere il rimborso della quota di un corso.  \nC) È un’e-mail per chiedere un nuovo termine per pagare un corso.  \nD) È un’e-mail per chiedere di correggere un dato sulla ricevuta di un corso.\n\n**8. Per il concerto di questa sera si entra dal cancello di via Verdi, perché quello sulla piazza è chiuso per lavori. L’apertura al pubblico resta alle otto. Tenete il biglietto a portata di mano.**\n\nA) È un avviso che comunica un cambiamento nell’ora di apertura al pubblico.  \nB) È un avviso che indica dove acquistare i biglietti la sera del concerto.  \nC) È un avviso che informa il pubblico da quale ingresso accedere al concerto.  \nD) È un avviso che sposta il concerto in un’altra data a causa dei lavori.\n\n**9. Ciao a tutti, stamattina ho trovato un mazzo di chiavi sul gradino davanti all’ascensore. Le ho lasciate alla portinaia. Se pensate che siano vostre, descrivetele a lei quando andate a riprenderle.**\n\nA) È un messaggio ai vicini per dire dove recuperare un oggetto smarrito.  \nB) È un messaggio ai vicini per chiedere aiuto a cercare un oggetto smarrito.  \nC) È un messaggio ai vicini per ricordare dove ritirare le nuove chiavi del palazzo.  \nD) È un messaggio ai vicini per avvisare che l’ascensore è fuori servizio.\n\n**10. Ciao Sara, venerdì è l’ultimo giorno di lavoro di Luca qui con noi. Stiamo raccogliendo cinque euro a testa per comprargli un libro. Se vuoi partecipare, puoi dare i soldi a me entro giovedì.**\n\nA) È un messaggio per invitare una collega a una cena di saluto.  \nB) È un messaggio per chiedere a una collega di contribuire a un regalo.  \nC) È un messaggio per chiedere a una collega di scegliere il libro da regalare.  \nD) È un messaggio per chiedere a una collega di consegnare un regalo già comprato."
+  },
+  "answer_slots": {
+    "ANS_S4_ROWS": "| S4.1 | B | «Il tuo pacco è nello sportello automatico» e «Per ritirarlo, digita sullo schermo il codice». 包裹已送到，输入验证码就能取件。 |\n| S4.2 | D | «Posso riportarti il trapano e le chiavi che mi hai prestato» e «passo sabato mattina». *Riportarti* 指把借来的东西送还给玛尔塔，后面商量的是归还时间。 |\n| S4.3 | A | «scrivere il proprio nome accanto al giorno che preferisce». 在自己选的日期旁写名字，就是报名参加那天的轮班。 |\n| S4.4 | C | «posso usare la tua corsia» e «Alla stessa ora tu potresti fare lezione nella mia». 两人互换泳道，上课时间相同。 |\n| S4.5 | B | «stendere i panni sulle corde vicino alla finestra» e «Quando sono asciutti, per favore portateli via». 通知说明晾衣的位置，以及衣服干了就要收走。 |\n| S4.6 | A | «Abbiamo sostituito la lente» e «può passare a prenderli già oggi». 镜片已经换好，今天就可以取眼镜。 |\n| S4.7 | D | «Sulla ricevuta il cognome è scritto Belini» e «Potreste correggerlo». *Correggerlo* 指更正收据上写错的姓氏。 |\n| S4.8 | C | «si entra dal cancello di via Verdi» e «L’apertura al pubblico resta alle otto». 观众要走另一处入口，开放时间仍是八点。 |\n| S4.9 | A | «ho trovato un mazzo di chiavi» e «Le ho lasciate alla portinaia». 钥匙已经找到了，失主可以去找楼管领取。 |\n| S4.10 | B | «Stiamo raccogliendo cinque euro a testa per comprargli un libro». *A testa* 表示每人五欧元，大家凑钱买礼物。 |"
+  },
+  "key": {
+    "S4.1": "B",
+    "S4.2": "D",
+    "S4.3": "A",
+    "S4.4": "C",
+    "S4.5": "B",
+    "S4.6": "A",
+    "S4.7": "D",
+    "S4.8": "C",
+    "S4.9": "A",
+    "S4.10": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "trapano",
+      "categoria": "sostantivo maschile",
+      "zh": "钻孔机",
+      "en": "drill",
+      "esempio": "Posso riportarti il trapano e le chiavi che mi hai prestato domani verso le sette?"
+    },
+    {
+      "parola": "dare una mano",
+      "categoria": "locuzione verbale",
+      "zh": "帮忙，搭把手",
+      "en": "to lend a hand",
+      "esempio": "Chi vuole dare una mano può scrivere il proprio nome accanto al giorno che preferisce sul foglio all’ingresso."
+    },
+    {
+      "parola": "stendere i panni",
+      "categoria": "espressione verbale",
+      "zh": "晾衣服",
+      "en": "to hang out the laundry",
+      "esempio": "Chi usa la lavanderia comune può stendere i panni sulle corde vicino alla finestra."
+    },
+    {
+      "parola": "ricevuta",
+      "categoria": "sostantivo femminile",
+      "zh": "收据",
+      "en": "receipt",
+      "esempio": "Sulla ricevuta il cognome è scritto Belini, ma io mi chiamo Bellini."
+    },
+    {
+      "parola": "a portata di mano",
+      "categoria": "locuzione",
+      "zh": "放在手边，随手可拿",
+      "en": "within easy reach",
+      "esempio": "Tenete il biglietto a portata di mano."
+    }
+  ]
+}

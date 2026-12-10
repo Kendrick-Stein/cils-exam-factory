@@ -1,0 +1,51 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Descrivi un animale che vive con te. Di’ come si chiama, com’è e che cosa fa durante la giornata. Puoi immaginare di avere un animale.",
+    "W2_PROMPT": "Un amico ti propone di andare a scuola insieme domani. Scrivigli un breve messaggio. Di’ che sei d’accordo e decidi con lui dove e a che ora vedervi prima delle lezioni."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Il mio gatto si chiama Pepe. È piccolo e tutto nero. La mattina mangia in cucina. Il pomeriggio dorme sulla mia sedia. La sera gioca con una pallina rossa.",
+    "MODEL_W1_PHRASES": "Si chiama… · È piccolo/piccola. · La mattina mangia… · La sera gioca con…\n\n**W1**（29 词）用 *si chiama* 介绍名字。描述动物时，形容词要和名词的性、数一致，如 *gatto piccolo*。",
+    "MODEL_W2": "Ciao Lea, va bene! Ci vediamo alle otto davanti alla panetteria? Poi andiamo a scuola insieme. A domani! Nico",
+    "MODEL_W2_PHRASES": "Va bene! · Ci vediamo alle…? · Davanti a… · A domani!\n\n**W2**（19 词）用 *alle* 加钟点来约时间。*Davanti alla panetteria* 中的 *alla* 由 *a + la* 合成。"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "gatto",
+      "categoria": "nome maschile",
+      "zh": "猫",
+      "en": "cat",
+      "esempio": "Il mio gatto si chiama Pepe."
+    },
+    {
+      "parola": "cucina",
+      "categoria": "nome femminile",
+      "zh": "厨房",
+      "en": "kitchen",
+      "esempio": "La mattina mangia in cucina."
+    },
+    {
+      "parola": "pallina",
+      "categoria": "nome femminile",
+      "zh": "小球",
+      "en": "small ball",
+      "esempio": "La sera gioca con una pallina rossa."
+    },
+    {
+      "parola": "panetteria",
+      "categoria": "nome femminile",
+      "zh": "面包店",
+      "en": "bakery",
+      "esempio": "Ci vediamo alle otto davanti alla panetteria?"
+    },
+    {
+      "parola": "insieme",
+      "categoria": "avverbio",
+      "zh": "一起",
+      "en": "together",
+      "esempio": "Poi andiamo a scuola insieme."
+    }
+  ]
+}

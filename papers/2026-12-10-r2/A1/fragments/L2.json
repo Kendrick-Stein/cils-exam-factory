@@ -1,0 +1,58 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "Visitare la Galleria dell’Accademia di Firenze",
+    "T2_TEXT": "I gruppi di più di otto persone e i gruppi delle scuole possono prenotare solo per telefono.\n\nPuoi comprare il biglietto alla biglietteria del museo il giorno della visita. Puoi comprarlo lì anche se su Internet i biglietti sono finiti. A volte, però, devi aspettare a lungo.\n\nOgni prima domenica del mese l’ingresso al museo è gratuito. Nei giorni in cui l’ingresso è gratuito non puoi prenotare la visita.\n\nAl museo non ci sono un guardaroba e un deposito bagagli. Nel museo puoi portare solo una piccola borsa personale o un piccolo zaino personale. La borsa o lo zaino non può superare queste misure: 40 × 30 × 18 cm. Puoi lasciare i tuoi bagagli al negozio MyAccademia.",
+    "L2_ITEMS": "**1. Un gruppo di dieci persone può prenotare su Internet.**  \nVero ○ Falso ○\n\n**2. Puoi comprare il biglietto alla biglietteria il giorno della visita.**  \nVero ○ Falso ○\n\n**3. Se i biglietti su Internet sono finiti, puoi ancora comprarli al museo.**  \nVero ○ Falso ○\n\n**4. Alla biglietteria l’attesa è sempre breve.**  \nVero ○ Falso ○\n\n**5. La prima domenica del mese entri gratis.**  \nVero ○ Falso ○\n\n**6. Puoi prenotare la visita nei giorni con ingresso gratuito.**  \nVero ○ Falso ○\n\n**7. Puoi portare uno zaino grande nel museo.**  \nVero ○ Falso ○\n\n**8. Puoi lasciare i bagagli al negozio MyAccademia.**  \nVero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Falso | «I gruppi di più di otto persone […] possono prenotare solo per telefono.» `più di otto` 表示超过八人，`solo` 表示只能用电话预约。 |\n| L2.2 | Vero | «Puoi comprare il biglietto alla biglietteria del museo il giorno della visita.» `il giorno della visita` 指参观当天。 |\n| L2.3 | Vero | «Puoi comprarlo lì anche se su Internet i biglietti sono finiti.» `comprarlo` 中的 `lo` 指门票，`lì` 指博物馆售票处。 |\n| L2.4 | Falso | «A volte, però, devi aspettare a lungo.» `a volte` 表示有时，`a lungo` 表示很久。 |\n| L2.5 | Vero | «Ogni prima domenica del mese l’ingresso al museo è gratuito.» `prima` 表示第一个，`gratuito` 和题目里的 `gratis` 都表示免费。 |\n| L2.6 | Falso | «Nei giorni in cui l’ingresso è gratuito non puoi prenotare la visita.» `non puoi` 表示不可以。 |\n| L2.7 | Falso | «Nel museo puoi portare solo una piccola borsa personale o un piccolo zaino personale.» `solo` 限定可带入的包，`piccolo` 修饰 `zaino`。 |\n| L2.8 | Vero | «Puoi lasciare i tuoi bagagli al negozio MyAccademia.» `lasciare` 在这里表示寄存，`al` 标明地点。 |"
+  },
+  "key": {
+    "L2.1": "F || Falso",
+    "L2.2": "V || Vero",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "V || Vero",
+    "L2.6": "F || Falso",
+    "L2.7": "F || Falso",
+    "L2.8": "V || Vero"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "biglietteria",
+      "categoria": "nome femminile",
+      "zh": "售票处",
+      "en": "ticket office",
+      "esempio": "Puoi comprare il biglietto alla biglietteria del museo il giorno della visita."
+    },
+    {
+      "parola": "aspettare",
+      "categoria": "verbo",
+      "zh": "等待",
+      "en": "to wait",
+      "esempio": "A volte, però, devi aspettare a lungo."
+    },
+    {
+      "parola": "gratuito",
+      "categoria": "aggettivo",
+      "zh": "免费的",
+      "en": "free of charge",
+      "esempio": "Ogni prima domenica del mese l’ingresso al museo è gratuito."
+    },
+    {
+      "parola": "prenotare",
+      "categoria": "verbo",
+      "zh": "预约",
+      "en": "to book",
+      "esempio": "Nei giorni in cui l’ingresso è gratuito non puoi prenotare la visita."
+    },
+    {
+      "parola": "bagagli",
+      "categoria": "nome maschile plurale",
+      "zh": "行李",
+      "en": "luggage",
+      "esempio": "Puoi lasciare i tuoi bagagli al negozio MyAccademia."
+    }
+  ]
+}

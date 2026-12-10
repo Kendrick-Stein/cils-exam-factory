@@ -1,0 +1,54 @@
+{
+  "prova": "L3",
+  "slots": {
+    "T3_TITLE": "Pinocchio vuole cambiare",
+    "T3_PART_A": "La donna negò di essere la Fata dai capelli turchini, ma Pinocchio la riconobbe e lei gli domandò come avesse scoperto la sua identità.",
+    "T3_PART_B": "Alla domanda sul padre, lei rispose di esserne sicura. Felice, Pinocchio le baciò le mani, poi domandò se fosse davvero viva: l'aveva creduta morta.",
+    "T3_PART_C": "Sentendo che era ormai adulta, Pinocchio disse che avrebbe potuto chiamarla mamma. Poi volle sapere come fosse cresciuta tanto: desiderava diventare più alto.",
+    "T3_PART_D": "Come sua madre, però, gli avrebbe chiesto obbedienza: dal giorno seguente sarebbe andato a scuola, poi avrebbe scelto un mestiere. Pinocchio perse l'allegria.",
+    "T3_PART_E": "Per diventare uomo, spiegò lei, doveva comportarsi bene: obbedire, studiare, lavorare e dire la verità. Pinocchio ammise invece di essere disubbidiente, pigro e bugiardo.",
+    "T3_PART_F": "A quella domanda, Pinocchio rispose che era stato il suo affetto a guidarlo. La Fata osservò che lui l'aveva lasciata bambina, ritrovandola adulta.",
+    "T3_PART_G": "Dopo quella spiegazione sul dovere di lavorare, Pinocchio promise impegno nello studio e nel lavoro. La Fata confermò: diventare ragazzo dipendeva da lui.",
+    "T3_PART_H": "Ricordando quel dolore per la sua presunta morte, la Fata spiegò di averlo perdonato: aveva capito che era buono. Perciò sarebbe stata sua madre.",
+    "T3_PART_I": "A quel desiderio di crescere, la Fata rispose che i burattini restano sempre uguali. Stanco di quella condizione, Pinocchio dichiarò di voler diventare uomo.",
+    "T3_PART_J": "Senza più allegria, protestò: era tardi per studiare e lavorare costava fatica. Lei rispose che per imparare c'era tempo e tutti dovevano fare qualcosa.",
+    "T3_PART_K": "Dopo aver ammesso quei difetti, promise di cambiare per dare una gioia al padre. Subito dopo chiese alla Fata se avrebbe potuto riabbracciarlo."
+  },
+  "answer_slots": {
+    "ANS_L3_SEQUENCE": "A-F-C-I-E-K-B-H-D-J-G",
+    "ANS_L3_ROWS": "| 1 | A | Presenta la donna e il riconoscimento; termina con «gli domandò come avesse scoperto la sua identità». 首段引出身份问题。 |\n| 2 | F | «A quella domanda» riprende la domanda sull'identità in A; termina con «ritrovandola adulta». 指回上一段的提问。 |\n| 3 | C | «Sentendo che era ormai adulta» riprende «ritrovandola adulta»; introduce il desiderio di «diventare più alto». 成年这一信息承接上段。 |\n| 4 | I | «A quel desiderio di crescere» riprende «diventare più alto»; conclude con «voler diventare uomo». 从长高转到变成人。 |\n| 5 | E | «Per diventare uomo» riprende il desiderio espresso in I; presenta i difetti «disubbidiente, pigro e bugiardo». 明确说明变成人的条件。 |\n| 6 | K | «Dopo aver ammesso quei difetti» riprende l'ammissione in E; introduce la domanda sul padre e sul poterlo «riabbracciare». quei difetti 指上段列出的缺点。 |\n| 7 | B | «Alla domanda sul padre» risponde alla domanda in K; «l'aveva creduta morta» introduce il tema successivo. padre 锁定前段的问题。 |\n| 8 | H | «La sua presunta morte» riprende «l'aveva creduta morta»; la Fata conclude che «sarebbe stata sua madre». presunta 表示原先以为，并非真的去世。 |\n| 9 | D | «Come sua madre» riprende la promessa in H; gli obblighi fanno sì che Pinocchio «perse l'allegria». 母亲身份承接上段承诺。 |\n| 10 | J | «Senza più allegria» riprende «perse l'allegria»; la risposta della Fata afferma che «tutti dovevano fare qualcosa». 情绪变化连接两段。 |\n| 11 | G | «Quella spiegazione sul dovere di lavorare» riprende la risposta in J; la promessa di impegno e «dipendeva da lui» chiudono il racconto. 听完解释后作出承诺，故事结束。 |"
+  },
+  "key": {
+    "L3.1": "A-F-C-I-E-K-B-H-D-J-G"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "affetto",
+      "categoria": "sostantivo maschile",
+      "zh": "感情；关爱",
+      "en": "affection",
+      "esempio": "A quella domanda, Pinocchio rispose che era stato il suo affetto a guidarlo."
+    },
+    {
+      "parola": "mestiere",
+      "categoria": "sostantivo maschile",
+      "zh": "职业；手艺",
+      "en": "trade; occupation",
+      "esempio": "Come sua madre, però, gli avrebbe chiesto obbedienza: dal giorno seguente sarebbe andato a scuola, poi avrebbe scelto un mestiere."
+    },
+    {
+      "parola": "allegria",
+      "categoria": "sostantivo femminile",
+      "zh": "快乐；欢快",
+      "en": "cheerfulness",
+      "esempio": "Pinocchio perse l'allegria."
+    },
+    {
+      "parola": "impegno",
+      "categoria": "sostantivo maschile",
+      "zh": "努力；投入",
+      "en": "effort; commitment",
+      "esempio": "Dopo quella spiegazione sul dovere di lavorare, Pinocchio promise impegno nello studio e nel lavoro."
+    }
+  ]
+}

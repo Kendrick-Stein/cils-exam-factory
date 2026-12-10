@@ -1,0 +1,51 @@
+{
+  "prova": "O",
+  "slots": {
+    "O1_DOMANDE": "**1. Con chi fai colazione di solito?**  \n**2. Qual è la tua stanza preferita? Perché?**  \n**3. Hai un appuntamento fisso ogni settimana? Quando?**  \n**4. Dove vai quando vuoi fare una passeggiata?**  \n**5. Che cosa hai cucinato ieri?**  \n**6. Che cosa fai di solito la domenica sera?**\n\nPuoi parlare di te o immaginare le risposte.",
+    "O2_ARGOMENTI": "**1. Presenta un collega o una collega, anche di fantasia, e racconta che cosa fate insieme al lavoro.**  \n**2. Racconta come scegli un regalo per una persona che conosci o per una persona di fantasia.**"
+  },
+  "answer_slots": {
+    "MODEL_O1": "**Esaminatore: Con chi fai colazione di solito?**  \nCandidato: Faccio colazione con mia sorella. Beviamo un caffè in cucina.  \n*O1.1 — 描述日常习惯用现在时。*\n\n**Esaminatore: Qual è la tua stanza preferita? Perché?**  \nCandidato: La mia stanza preferita è la cucina. Mi piace perché è luminosa.  \n*O1.2 — 用 perché 引出原因，preferita 和 luminosa 与阴性名词搭配。*\n\n**Esaminatore: Hai un appuntamento fisso ogni settimana? Quando?**  \nCandidato: Sì, ogni martedì ho un appuntamento dal dentista. Ci vado alle cinque.  \n*O1.3 — 用 ogni martedì 表示每周二，用 alle cinque 表示五点。*\n\n**Esaminatore: Dove vai quando vuoi fare una passeggiata?**  \nCandidato: Vado al parco vicino a casa. Faccio il giro del lago.  \n*O1.4 — al 是 a + il，vado al parco 表示去公园。*\n\n**Esaminatore: Che cosa hai cucinato ieri?**  \nCandidato: Ieri ho cucinato la pasta con i pomodori.  \n*O1.5 — ho cucinato 是 avere 的现在时加过去分词。*\n\n**Esaminatore: Che cosa fai di solito la domenica sera?**  \nCandidato: Di solito leggo sul divano. A volte guardo un film con mio fratello.  \n*O1.6 — la domenica sera 可以表示每周日晚上。*",
+    "MODEL_O1_PHRASES": "«Faccio colazione con…»（我和……一起吃早餐）；«Mi piace perché…»（我喜欢，因为……）；«Ogni martedì»（每周二）；«Vicino a casa»（家附近）。",
+    "MODEL_O2": "**Argomento n. 1 — Presentare un collega o una collega**\n\nVi presento Sara. È una mia collega. Lavoriamo in una libreria. Sara lavora alla cassa e io metto i libri sugli scaffali. La mattina apriamo il negozio alle nove. Quando arriva un cliente, diciamo buongiorno. A pranzo mangiamo insieme. Sara porta un panino e io porto la frutta. Dopo pranzo prendiamo un caffè al bar.\n\n*O2.1 — 用 è 介绍身份，用 lavoriamo、apriamo 等第一人称复数讲两人一起做的事。*\n\n**Argomento n. 2 — Scegliere un regalo**\n\nSabato è il compleanno di mio fratello Luca. Vado in un negozio vicino a casa. Luca ama il tè, quindi cerco una tazza. Vedo una tazza bianca e una verde. Scelgo quella verde perché il verde è il suo colore preferito. La tazza costa otto euro. A casa scrivo un biglietto con due parole: «Buon compleanno!»\n\n*O2.2 — 用 quindi 表示结果，用 perché 说明原因。quella verde 中的 quella 指前面提到的阴性名词 tazza。*",
+    "MODEL_O2_PHRASES": "«Vi presento…»（我来介绍……）；«A pranzo mangiamo insieme»（我们一起吃午饭）；«Cerco una tazza»（我在找一个杯子）；«Il suo colore preferito»（他或她最喜欢的颜色）；«Buon compleanno!»（生日快乐！）。"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "colazione",
+      "categoria": "nome femminile",
+      "zh": "早餐",
+      "en": "breakfast",
+      "esempio": "Faccio colazione con mia sorella."
+    },
+    {
+      "parola": "appuntamento",
+      "categoria": "nome maschile",
+      "zh": "预约",
+      "en": "appointment",
+      "esempio": "Sì, ogni martedì ho un appuntamento dal dentista."
+    },
+    {
+      "parola": "collega",
+      "categoria": "nome maschile e femminile",
+      "zh": "同事",
+      "en": "colleague",
+      "esempio": "È una mia collega."
+    },
+    {
+      "parola": "libreria",
+      "categoria": "nome femminile",
+      "zh": "书店",
+      "en": "bookshop",
+      "esempio": "Lavoriamo in una libreria."
+    },
+    {
+      "parola": "tazza",
+      "categoria": "nome femminile",
+      "zh": "杯子",
+      "en": "cup",
+      "esempio": "La tazza costa otto euro."
+    }
+  ]
+}

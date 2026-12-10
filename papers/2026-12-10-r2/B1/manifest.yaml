@@ -1,0 +1,141 @@
+exam: cils
+level: B1
+session: 2026-12-10-r2
+title: CILS UNO — B1 · Esercitazione
+status: published
+sources:
+- id: T1
+  url: https://it.wikinews.org/wiki/Intervista_a_Cristiano_Dal_Sasso
+  title: Intervista a Cristiano Dal Sasso
+  publisher: Wikinotizie, domande di Ferdi2005 e Bramfab
+  accessed: '2026-12-10'
+  origin: live; pool/9ab80c9be6b7.md
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: Estratto dell’intervista con domande e risposte riformulate e riduzione
+    del lessico tecnico.
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  words_used: 400
+- id: T2
+  url: https://fondoambiente.it/il-fai/grandi-campagne/i-luoghi-del-cuore/progetto/censimento/
+  title: Il Censimento — I Luoghi del Cuore
+  publisher: FAI – Fondo per l’Ambiente Italiano
+  accessed: '2026-12-10'
+  origin: live; pool/f133ba759a56.md
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: Riordino delle informazioni su voto, promozione e bando, con eliminazione
+    degli elementi di navigazione.
+  words_used: 306
+- id: T3
+  url: https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_25
+  title: Le avventure di Pinocchio, capitolo XXV
+  publisher: Carlo Collodi, Wikisource
+  accessed: '2026-12-10'
+  origin: live; pool/36a3edc87536.md
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: Racconto ridotto al confronto tra Pinocchio e la Fata; italianizzazione
+    contemporanea dei dialoghi e raccordi tra le undici parti.
+  license: Testo originale di pubblico dominio; trascrizione Wikisource.
+  words_used: 259
+- id: T4
+  url: https://www.parcoabruzzo.it/dettaglio.php?id=86779
+  title: 'Monitoraggio della popolazione di camoscio appenninico nel Parco: i numeri
+    del 2025'
+  publisher: Parco Nazionale d’Abruzzo, Lazio e Molise
+  accessed: '2026-12-10'
+  origin: live; pool/7313c46dbeb7.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Selezione dei dati descrittivi e riduzione del lessico tecnico. Mantenuti
+    periodo, aree di rilevazione e dati numerici.
+  published: '2026-05-08'
+  words_used: 236
+- id: T5
+  url: https://it.wikinews.org/wiki/Intervista_a_Alessandro_De_Bon
+  title: Intervista a Alessandro De Bon
+  publisher: Wikinotizie, intervista a cura di Annalisa e Dana
+  accessed: '2026-12-10'
+  origin: live; pool/3f47b85fafbe.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: Selezione e riformulazione di domande e risposte in italiano corrente,
+    con indicazioni morfologiche per il cloze.
+  published: '2019-08-13'
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  words_used: 211
+- id: T6
+  url: https://quartieri.comune.fi.it/riscossioneonline/riscossioneonline/dalle-redazioni/ciclofficina-alla-fattoria-dei-ragazzi-uno-spazio-imparare-riparare-la-bici
+  title: 'Ciclofficina: alla Fattoria dei Ragazzi uno spazio per imparare a riparare
+    la bici'
+  publisher: Comune di Firenze, Quartiere 4
+  accessed: '2026-12-10'
+  origin: live; pool/7a4b664b83f4.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: Breve notizia adattata per il cloze lessicale. Conservate le modalità
+    di partecipazione; omessi i recapiti personali.
+  published: '2026-02-16'
+  words_used: 197
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/B1.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-12-10'
+  - stage: corpus
+    at: '2026-12-10'
+  - stage: authoring
+    at: '2026-12-10T04:38:08+00:00'
+  - stage: assembly
+    at: '2026-12-10T04:38:08+00:00'
+  - stage: blind_validation
+    at: '2026-12-10T04:39:24+00:00'
+    agreement: 87/87
+    flags: 2
+    result: fail
+  - stage: reconcile
+    at: '2026-12-10T04:40:53+00:00'
+    round: 1
+    fixed_items:
+    - L1.2
+    - L2.11
+  - stage: blind_validation
+    at: '2026-12-10T04:41:15+00:00'
+    agreement: 87/87
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-12-10T04:41:26+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:41:26+00:00'
+    result: pass
+    issues: 0
+  - stage: format_audit
+    at: '2026-12-10T04:41:45+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:41:45+00:00'
+    result: pass
+    issues: 0
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 87
+  final_agreement: 87
+  agreement: 87/87
+  flags: 0
+  mismatches: 0
+  result: pass

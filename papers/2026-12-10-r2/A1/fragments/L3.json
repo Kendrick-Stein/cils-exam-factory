@@ -1,0 +1,54 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "**1. Concerto in piazza**  \nSabato 12 dicembre in piazza del Popolo a Pesaro c’è un concerto. Sul programma ci sono due nomi.\n\n**2. Esperienza coi gufi**  \nL’11 e il 27 dicembre puoi vedere i gufi in piazza del Popolo. Chi organizza questi due incontri?\n\n**3. Capodanno a Pesaro**  \nGiovedì 31 dicembre la festa è in piazza del Popolo. Durante la serata c’è musica dal vivo. Chi canta?\n\n**4. Danza al Teatro Rossini**  \nGiovedì 7 gennaio al Teatro Rossini c’è uno spettacolo della Stagione di Danza. Come si chiama lo spettacolo?",
+    "L3_OPTIONS": "A. Canta Luisa Corna.  \nB. La visita al museo comincia alle nove.  \nC. Suonano Nameless 71 e PM School.  \nD. Gli incontri sono a cura di Elisabetta Patanowska.  \nE. C’è un solo nome sul programma.  \nF. Lo spettacolo si chiama Il lago dei cigni."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | C | «Due nomi» → «Nameless 71 e PM School». `Suonano` 是第三人称复数，对应两个演出团体。 |\n| L3.2 | D | «Chi organizza questi due incontri?» → «a cura di Elisabetta Patanowska». `A cura di` 表示“由……负责”。 |\n| L3.3 | A | «Chi canta?» → «Canta Luisa Corna». `Canta` 是第三人称单数，主语 Luisa Corna 放在动词后。 |\n| L3.4 | F | «Come si chiama lo spettacolo?» → «Il lago dei cigni». `Si chiama` 用来询问或说明名称。 |",
+    "ANS_L3_UNUSED": "B ed E — Nessun annuncio parla di una visita al museo. L3.1 «un solo nome» indica un nome, mentre «due nomi» ne indica due. `Un solo` 表示“只有一个”，`nomi` 是复数。"
+  },
+  "key": {
+    "L3.1": "C",
+    "L3.2": "D",
+    "L3.3": "A",
+    "L3.4": "F"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "concerto",
+      "categoria": "nome maschile",
+      "zh": "音乐会",
+      "en": "concert",
+      "esempio": "Sabato 12 dicembre in piazza del Popolo a Pesaro c’è un concerto."
+    },
+    {
+      "parola": "programma",
+      "categoria": "nome maschile",
+      "zh": "节目单",
+      "en": "program",
+      "esempio": "Sul programma ci sono due nomi."
+    },
+    {
+      "parola": "gufi",
+      "categoria": "nome maschile plurale",
+      "zh": "猫头鹰",
+      "en": "owls",
+      "esempio": "L’11 e il 27 dicembre puoi vedere i gufi in piazza del Popolo."
+    },
+    {
+      "parola": "dal vivo",
+      "categoria": "locuzione avverbiale",
+      "zh": "现场（演出）",
+      "en": "live",
+      "esempio": "Durante la serata c’è musica dal vivo."
+    },
+    {
+      "parola": "spettacolo",
+      "categoria": "nome maschile",
+      "zh": "演出",
+      "en": "show",
+      "esempio": "Come si chiama lo spettacolo?"
+    }
+  ]
+}
