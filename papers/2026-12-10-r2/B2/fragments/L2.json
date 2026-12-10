@@ -1,0 +1,57 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "VISITARE IL PARCO DELL’APPIA ANTICA",
+    "T2_TEXT": "**Accesso e percorso**\n\nIl Parco Regionale dell’Appia Antica resta aperto a ogni ora. Le sue dimensioni rendono impossibile chiuderne l’intero perimetro. Chi vuole evitare il traffico può prendere a piedi o in bicicletta la strada in salita delle catacombe. Il cancello di San Callisto, vicino allo svincolo tra Appia e Ardeatina, osserva gli orari del sito: è aperto dalle 10.00 alle 17.30 e rimane chiuso il mercoledì, giorno di riposo. Lungo quella strada si arriva alle catacombe di San Sebastiano. Circa duecento metri più avanti, a partire dal Mausoleo di Cecilia Metella, comincia la zona archeologica a traffico limitato. Conviene visitare il parco prima del tramonto, perché l’illuminazione artificiale è insufficiente.\n\n**Ingressi e biglietti**\n\nL’ingresso al parco è gratuito. Si entra liberamente anche nella chiesa di San Sebastiano e nella parte esterna di Villa Capo di Bove, dove si trova il complesso termale. Per ciascuno dei due siti delle catacombe il biglietto intero costa dieci euro. Dai sette ai sedici anni si pagano sette euro, mentre fino ai sei anni l’ingresso è gratuito. La visita con la guida è obbligatoria, è compresa nel biglietto e dura circa quaranta minuti. La Mia Appia Card da otto euro vale per tre giorni consecutivi e permette di visitare il mausoleo, Villa dei Quintili e l’archivio di Villa Capo di Bove. Chi preferisce la carta annuale può acquistarla a quindici euro e accedere ai siti senza limiti di ingressi. Alla Villa dei Quintili manca una biglietteria sul posto, perciò il biglietto singolo si compra soltanto online.\n\n**Mappe, visite e attività**\n\nPer organizzare una visita in autonomia si possono scaricare dal sito del parco sia le mappe sia le audioguide. Il Centro Servizi accoglie i visitatori tutti i giorni e offre, fra gli altri servizi, il noleggio di biciclette. Il programma del parco comprende escursioni nella natura e visite archeologiche, da fare a piedi o in bicicletta. Per gli appuntamenti pubblici in calendario si può prenotare e pagare online. Chi si iscrive alla newsletter riceve ogni settimana notizie sugli eventi e sulle iniziative. Si può anche richiedere una visita privata con guida e concordare la data, l’orario e il tipo di percorso in base alle proprie esigenze.\n\n**La Valle della Caffarella**\n\nNella Valle della Caffarella l’accesso è libero nella parte aperta al pubblico. I cartelli indicano le proprietà private, dove non si può entrare anche quando manca una recinzione. In queste aree ci sono avvallamenti e cavità che spesso non si riescono a vedere. Di norma le biciclette circolano sui percorsi ciclopedonali, sui sentieri e sulle piste consolidate. Chi va in bicicletta deve evitare le zone riservate ai pedoni. Per attraversare la valle a cavallo occorre ottenere prima il permesso dell’Ente Parco.",
+    "L2_ITEMS": "1. Si può accedere al parco a qualsiasi ora. Vero ○ Falso ○\n\n2. Il mercoledì il cancello di San Callisto è aperto dalle 10.00 alle 17.30. Vero ○ Falso ○\n\n3. Lungo il percorso da San Callisto si incontra il Mausoleo di Cecilia Metella prima delle catacombe di San Sebastiano. Vero ○ Falso ○\n\n4. La scarsa illuminazione artificiale è il motivo per cui si consiglia di visitare il parco prima che faccia buio. Vero ○ Falso ○\n\n5. Per entrare nella chiesa di San Sebastiano occorre pagare un biglietto. Vero ○ Falso ○\n\n6. Per visitare le catacombe bisogna farsi accompagnare da una guida e il servizio è incluso nel prezzo del biglietto. Vero ○ Falso ○\n\n7. La Mia Appia Card da otto euro ha una validità di due giorni consecutivi. Vero ○ Falso ○\n\n8. Il biglietto singolo per Villa dei Quintili si acquista via internet. Vero ○ Falso ○\n\n9. Chi vuole visitare il parco per conto proprio può scaricare sia le mappe sia le audioguide. Vero ○ Falso ○\n\n10. Gli iscritti alla newsletter ricevono gli aggiornamenti sulle iniziative una volta al mese. Vero ○ Falso ○\n\n11. Chi richiede una visita privata con guida può concordare il percorso in base alle proprie esigenze. Vero ○ Falso ○\n\n12. Nella Valle della Caffarella si può entrare nelle proprietà private prive di recinzione. Vero ○ Falso ○\n\n13. Nella Valle della Caffarella le biciclette possono transitare anche nelle zone riservate ai pedoni. Vero ○ Falso ○\n\n14. Per attraversare la Valle della Caffarella a cavallo occorre un’autorizzazione preventiva dell’Ente Parco. Vero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Vero | Il parco «resta aperto a ogni ora». 这里说的是公园整体。 |\n| L2.2 | Falso | Il cancello «rimane chiuso il mercoledì». 周三是关闭日。 |\n| L2.3 | Falso | «Si arriva alle catacombe di San Sebastiano». Il mausoleo si trova «circa duecento metri più avanti». 先到地下墓穴，再到陵墓。 |\n| L2.4 | Vero | «Conviene visitare il parco prima del tramonto, perché l’illuminazione artificiale è insufficiente». 照明不足是这项建议的原因。 |\n| L2.5 | Falso | «Si entra liberamente anche nella chiesa di San Sebastiano». 教堂免费开放。 |\n| L2.6 | Vero | «La visita con la guida è obbligatoria, è compresa nel biglietto». 必须参加导览，费用已含在门票内。 |\n| L2.7 | Falso | La carta da otto euro «vale per tre giorni consecutivi». 有效期为连续三天。 |\n| L2.8 | Vero | Per Villa dei Quintili «il biglietto singolo si compra soltanto online». 单独购买该景点的门票须通过网络。 |\n| L2.9 | Vero | Per la visita autonoma «si possono scaricare dal sito del parco sia le mappe sia le audioguide». 两类资料都可以下载。 |\n| L2.10 | Falso | Chi si iscrive «riceve ogni settimana notizie sugli eventi e sulle iniziative». 更新频率是每周一次。 |\n| L2.11 | Vero | Per la visita privata si può «concordare la data, l’orario e il tipo di percorso in base alle proprie esigenze». 可按需求商定路线类型。 |\n| L2.12 | Falso | Nelle proprietà private «non si può entrare anche quando manca una recinzione». 没有围栏的私有区域也禁止进入。 |\n| L2.13 | Falso | «Chi va in bicicletta deve evitare le zone riservate ai pedoni». 骑行者须避开步行专用区。 |\n| L2.14 | Vero | Per attraversare la valle a cavallo «occorre ottenere prima il permesso dell’Ente Parco». 须事先取得公园管理机构许可。 |"
+  },
+  "key": {
+    "L2.1": "V || Vero",
+    "L2.2": "F || Falso",
+    "L2.3": "F || Falso",
+    "L2.4": "V || Vero",
+    "L2.5": "F || Falso",
+    "L2.6": "V || Vero",
+    "L2.7": "F || Falso",
+    "L2.8": "V || Vero",
+    "L2.9": "V || Vero",
+    "L2.10": "F || Falso",
+    "L2.11": "V || Vero",
+    "L2.12": "F || Falso",
+    "L2.13": "F || Falso",
+    "L2.14": "V || Vero"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "consecutivi",
+      "categoria": "aggettivo",
+      "zh": "连续的",
+      "en": "consecutive",
+      "esempio": "La Mia Appia Card da otto euro vale per tre giorni consecutivi e permette di visitare il mausoleo, Villa dei Quintili e l’archivio di Villa Capo di Bove."
+    },
+    {
+      "parola": "in autonomia",
+      "categoria": "locuzione avverbiale",
+      "zh": "自主地，自行",
+      "en": "independently",
+      "esempio": "Per organizzare una visita in autonomia si possono scaricare dal sito del parco sia le mappe sia le audioguide."
+    },
+    {
+      "parola": "recinzione",
+      "categoria": "sostantivo femminile",
+      "zh": "围栏",
+      "en": "fence",
+      "esempio": "I cartelli indicano le proprietà private, dove non si può entrare anche quando manca una recinzione."
+    },
+    {
+      "parola": "traffico limitato",
+      "categoria": "locuzione nominale",
+      "zh": "限制车辆通行",
+      "en": "restricted traffic",
+      "esempio": "Circa duecento metri più avanti, a partire dal Mausoleo di Cecilia Metella, comincia la zona archeologica a traffico limitato."
+    }
+  ]
+}

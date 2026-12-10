@@ -1,0 +1,63 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "DUE PIEDI NUOVI E UN LIBRO",
+    "S2_TEXT_WITH_GAPS": "Quel giorno, appena sazio, Pinocchio tornò a piangere perché *(volere)* __voleva (0)__ due piedi nuovi. Prima che Geppetto *(dire)* __(1)__ una parola, al burattino *(toccare)* __(2)__ aspettare mezza giornata.\n\n«Perché *(dovere)* __(3)__ rifarteli? Per vederti scappare di nuovo?»\n\n«Da oggi in poi *(essere)* __(4)__ buono. Vi prometto che *(andare)* __(5)__ a scuola e imparerò un mestiere. Spero che voi *(essere)* __(6)__ fiero di me, babbo.»\n\nGeppetto sospettava che *(essere)* __(7)__ le solite promesse dei ragazzi. Eppure, mentre *(mostrarsi)* __(8)__ severo, aveva gli occhi pieni di lacrime. Prese gli attrezzi e due pezzi di legno stagionato. Quando Geppetto passò alla colla, i piedini *(modellare)* __(9)__ in meno di un’ora. Mentre Pinocchio *(fare)* __(10)__ finta di dormire, Geppetto gli incollò i piedi così bene che non *(vedere)* __(11)__ nemmeno il segno dell’attaccatura.\n\nIl burattino balzò giù dalla tavola e, dopo *(fare)* __(12)__ qualche capriola per la gioia, disse: «Adesso *(volere)* __(13)__ andare a scuola, ma mi serve un vestito».\n\nGeppetto non *(avere)* __(14)__ un soldo, ma gli preparò un vestito di carta a fiori, scarpe di corteccia e un berretto di mollica. *(Specchiarsi)* __(15)__ in una catinella d’acqua, Pinocchio esclamò che sembrava un signore.\n\n«Un vestito pulito conta più di un vestito elegante», osservò Geppetto.\n\nPer la scuola *(mancare)* __(16)__ ancora l’abbecedario. Nessuno dei due aveva i soldi per comprarlo. Fu allora che Geppetto *(uscire)* __(17)__ con la casacca rattoppata. Poco dopo *(tornare)* __(18)__ con il libro, in maniche di camicia. Fuori *(nevicare)* __(19)__. Disse che la casacca gli faceva caldo. Pinocchio *(capire)* __(20)__ e gli saltò al collo, coprendolo di baci.\n\n> **Forme richieste**\n>\n> Indicativo imperfetto (forma semplice) (0), (8), (10), (14), (16), (19). Indicativo imperfetto con *si* passivante (11). Indicativo passato remoto (2, uso impersonale), (17), (18), (20). Indicativo futuro semplice (4), (5). Indicativo trapassato prossimo passivo (9). Indicativo presente (13). Congiuntivo imperfetto (1), (7). Congiuntivo presente (6). Condizionale presente (3). Infinito passato (12). Gerundio presente (15)."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| 1 | dicesse | Congiuntivo imperfetto | 11 | si vedeva | Indicativo imperfetto con *si* passivante |\n| 2 | toccò | Indicativo passato remoto, uso impersonale | 12 | aver fatto / avere fatto | Infinito passato |\n| 3 | dovrei | Condizionale presente | 13 | voglio | Indicativo presente |\n| 4 | sarò | Indicativo futuro semplice | 14 | aveva | Indicativo imperfetto |\n| 5 | andrò | Indicativo futuro semplice | 15 | Specchiandosi | Gerundio presente |\n| 6 | siate | Congiuntivo presente | 16 | mancava | Indicativo imperfetto |\n| 7 | fossero | Congiuntivo imperfetto | 17 | uscì | Indicativo passato remoto |\n| 8 | si mostrava | Indicativo imperfetto | 18 | tornò | Indicativo passato remoto |\n| 9 | erano stati modellati | Indicativo trapassato prossimo passivo | 19 | nevicava | Indicativo imperfetto |\n| 10 | faceva | Indicativo imperfetto | 20 | capì | Indicativo passato remoto |",
+    "ANS_S2_NOTES": "- （1）«Prima che» 引出虚拟式从句，叙事时间在过去。（2）«al burattino … aspettare» 是 *toccare a qualcuno* 的无人称用法，动词用第三人称单数。\n- （6）«Spero che voi» 要用虚拟式现在时第二人称复数。这里的 *voi* 是对父亲一人的敬称，所以 *fiero* 用单数。（7）«sospettava che» 与复数 «le solite promesse» 对应 *fossero*。\n- （8）«mentre … severo» 中，*mostrarsi* 的代词 *si* 要一起填入。（9）«i piedini» 是阳性复数，完整的被动形式是 *erano stati modellati*。（11）«il segno dell’attaccatura» 是单数，所以用 *si vedeva*。\n- （12）«dopo … qualche capriola» 表示先翻筋斗再开口。*aver fatto* 和 *avere fatto* 都正确。（15）照水看倒影的人是皮诺曹，*si* 接在副动词 *specchiando* 后。"
+  },
+  "key": {
+    "S2.1": "dicesse",
+    "S2.2": "toccò",
+    "S2.3": "dovrei",
+    "S2.4": "sarò",
+    "S2.5": "andrò",
+    "S2.6": "siate",
+    "S2.7": "fossero",
+    "S2.8": "si mostrava",
+    "S2.9": "erano stati modellati",
+    "S2.10": "faceva",
+    "S2.11": "si vedeva",
+    "S2.12": "aver fatto || avere fatto",
+    "S2.13": "voglio",
+    "S2.14": "aveva",
+    "S2.15": "Specchiandosi",
+    "S2.16": "mancava",
+    "S2.17": "uscì",
+    "S2.18": "tornò",
+    "S2.19": "nevicava",
+    "S2.20": "capì"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "stagionato",
+      "categoria": "aggettivo",
+      "zh": "干燥处理过的（指木材）",
+      "en": "seasoned",
+      "esempio": "Prese gli attrezzi e due pezzi di legno stagionato."
+    },
+    {
+      "parola": "attaccatura",
+      "categoria": "sostantivo femminile",
+      "zh": "接合处",
+      "en": "joint",
+      "esempio": "il segno dell’attaccatura"
+    },
+    {
+      "parola": "mollica",
+      "categoria": "sostantivo femminile",
+      "zh": "面包瓤",
+      "en": "the soft inside of bread",
+      "esempio": "un berretto di mollica"
+    },
+    {
+      "parola": "rattoppata",
+      "categoria": "aggettivo",
+      "zh": "打了补丁的",
+      "en": "patched",
+      "esempio": "la casacca rattoppata"
+    }
+  ]
+}

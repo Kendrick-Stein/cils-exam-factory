@@ -1,0 +1,47 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Scrivi per il blog del quartiere. Alcuni residenti vorrebbero registrare brevi racconti da ascoltare mentre si cammina per le strade. Esprimi la tua opinione, presenta un luogo e una storia che varrebbe la pena raccontare e proponi una soluzione per chi non usa lo smartphone.",
+    "W2_PROMPT": "Ti sei iscritto a un corso di fotografia organizzato da un centro culturale, ma un imprevisto ti impedisce di frequentare le lezioni del martedì sera. Nel programma hai visto che lo stesso corso si tiene anche il sabato mattina. Scrivi un’email alla segreteria del centro.",
+    "W2_REQ_1": "spiegare perché non puoi più frequentare le lezioni del martedì",
+    "W2_REQ_2": "chiedere se puoi trasferire la tua iscrizione al gruppo del sabato mattina",
+    "W2_REQ_3": "chiedere entro quando presentare la richiesta e se occorre compilare un modulo"
+  },
+  "answer_slots": {
+    "MODEL_W1": "Ogni mattina passo davanti a un edificio con due grandi finestre azzurre. L’ho sempre preso per un magazzino, finché una vicina mi ha raccontato che da bambina ci andava a ballare. Da allora, quando passo di lì, mi sembra quasi di sentire la musica. Per questo mi piace l’idea di registrare le storie del quartiere: una voce può farci guardare in modo diverso persino la strada che conosciamo meglio. Comincerei proprio da quella sala. Inviterei la mia vicina a raccontare una serata che ricorda bene, lasciandole scegliere quali particolari condividere. Naturalmente non tutti hanno uno smartphone o vogliono usarlo durante una passeggiata. Si potrebbe preparare una piccola mappa con i racconti stampati sul retro e distribuirla in biblioteca. Così ciascuno avrebbe la libertà di ascoltare oppure di leggere.",
+    "MODEL_W1_PHRASES": "finché una vicina mi ha raccontato che…（直到一位邻居告诉我……） · per questo mi piace l’idea di…（所以我喜欢……这个想法） · comincerei proprio da…（我会从……开始） · così ciascuno avrebbe la libertà di…（这样每个人都能自由选择……）",
+    "MODEL_W2": "Gentile Segreteria,\n\nvi scrivo in merito alla mia iscrizione al corso di fotografia del martedì sera. Da questa settimana il mio orario di lavoro è cambiato e il martedì finisco troppo tardi per raggiungere la sede in tempo.\n\nVorrei sapere se è possibile trasferire la mia iscrizione al gruppo del sabato mattina, che compare nel vostro programma. Potreste inoltre indicarmi entro quale data devo presentare la richiesta e se è necessario compilare un modulo? Posso inviarvi la ricevuta d’iscrizione, se occorre.\n\nGrazie per l’attenzione.\n\nCordiali saluti,\n\nElena Riva",
+    "MODEL_W2_PHRASES": "**vi scrivo in merito a**（就……一事致信） · **vorrei sapere se è possibile**（我想了解是否可以……） · **potreste inoltre indicarmi**（还请告知……） · **entro quale data**（最迟在哪一天，询问截止日期）"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "prendere in prestito",
+      "categoria": "locuzione verbale",
+      "zh": "借入",
+      "en": "to borrow",
+      "esempio": "Alcuni residenti propongono di aprire uno spazio dove prendere in prestito oggetti di uso occasionale, come trapani e scale."
+    },
+    {
+      "parola": "di uso occasionale",
+      "categoria": "locuzione aggettivale",
+      "zh": "偶尔使用的",
+      "en": "for occasional use",
+      "esempio": "Alcuni residenti propongono di aprire uno spazio dove prendere in prestito oggetti di uso occasionale, come trapani e scale."
+    },
+    {
+      "parola": "imprevisto",
+      "categoria": "sostantivo maschile",
+      "zh": "意外情况",
+      "en": "unexpected event",
+      "esempio": "Ti sei iscritto a un corso di fotografia organizzato da un centro culturale, ma un imprevisto ti impedisce di frequentare le lezioni del martedì sera."
+    },
+    {
+      "parola": "compilare un modulo",
+      "categoria": "espressione verbale",
+      "zh": "填写表格",
+      "en": "to fill in a form",
+      "esempio": "chiedere entro quando presentare la richiesta e se occorre compilare un modulo"
+    }
+  ]
+}

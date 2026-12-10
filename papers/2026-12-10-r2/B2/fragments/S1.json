@@ -1,0 +1,63 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "IL RESTAURO TRASPARENTE A BRERA",
+    "S1_TEXT_WITH_GAPS": "Alla Pinacoteca di Brera la visita comprende anche il restauro. __Questo (0)__ è possibile grazie al laboratorio trasparente, una struttura luminosa il __(1)__ progetto risale al 2001 e porta la firma di Ettore Sottsass. __(2)__ è la sua posizione nel museo? Il laboratorio occupa la sala XVIII, __(3)__ si trova al centro del percorso espositivo. Da lì, __(4)__ visita la Pinacoteca può seguire dal vivo e da vicino le varie fasi degli interventi. La visita permette di scoprire anche il retro di un dipinto: di solito resta nascosto, ma qui __(5)__ si può osservare da vicino.\n\nIl laboratorio dà anche il __(6)__ contributo all’organizzazione di mostre e allestimenti. Riunisce in __(7)__ il lavoro di restauro e l’attività di ricerca e diagnostica, rivolta soprattutto ai dipinti della Pinacoteca. Nel tempo il museo ha aggiornato il laboratorio e __(8)__ ha fornito nuovi strumenti, con __(9)__ si eseguono indagini scientifiche e interventi di restauro. Per prevenire il deterioramento delle opere, i restauratori __(10)__ tengono sotto controllo, così da avere un quadro aggiornato del __(11)__ stato.\n\nA __(12)__ cosa servono i due grandi monitor? Se un visitatore cerca un aggiornamento, gli schermi __(13)__ forniscono attraverso immagini e filmati dedicati ai restauri in corso. Si possono così avere informazioni su __(14)__ che il laboratorio sta facendo, anche senza aspettare il prossimo appuntamento.\n\nPer __(15)__ che desiderano saperne di più, il laboratorio propone visite guidate: __(16)__ organizza due al mese, il primo e il terzo mercoledì. Gli incontri si tengono in sala XVIII o in __(17)__ spazi del museo. Durante __(18)__ visite, __(19)__ abbia domande sulle operazioni in corso può rivolgersi ai restauratori, che __(20)__ parlano sul posto.\n\n> *Indicazioni sulle forme da inserire*\n>\n> (1) relativo invariabile · (2) interrogativo, forma tronca · (3) relativo invariabile · (4) relativo equivalente a «la persona che»  \n> (5) pronome personale atono · (6) possessivo personale riferito al laboratorio · (7) pronome riflessivo tonico, una parola · (8) pronome personale atono riferito al laboratorio  \n> (9) relativo invariabile · (10) pronome personale atono riferito alle opere · (11) possessivo personale riferito alle opere · (12) aggettivo interrogativo invariabile  \n> (13) pronomi atoni combinati, dativo e oggetto diretto riferito all’aggiornamento · (14) pronome dimostrativo di lontananza, maschile singolare · (15) dimostrativo plurale senza distinzione di genere · (16) pronome partitivo  \n> (17) aggettivo indefinito di alterità · (18) aggettivo dimostrativo di vicinanza a chi parla · (19) pronome indefinito composto riferito a persone · (20) pronomi combinati  "
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| 1 | cui | 11 | loro |\n| 2 | qual | 12 | che |\n| 3 | che | 13 | glielo |\n| 4 | chi | 14 | quello |\n| 5 | lo | 15 | coloro |\n| 6 | suo | 16 | ne |\n| 7 | sé | 17 | altri |\n| 8 | gli | 18 | queste |\n| 9 | cui | 19 | chiunque |\n| 10 | le | 20 | gliene |",
+    "ANS_S1_NOTES": "- **1, 3, 9.** In «il […] progetto», **cui** collega il progetto alla «struttura luminosa». In «la sala XVIII, […] si trova», **che** è il soggetto di «si trova». In «nuovi strumenti, con […] si eseguono indagini», la preposizione «con» introduce **cui**. 第 1 空表示所属，第 3 空作从句主语，第 9 空表示使用的工具。\n- **6, 11.** «Il […] contributo» rimanda al «laboratorio», quindi si usa **suo**, che concorda con «contributo». In «del […] stato», il possessore è «le opere», quindi si usa **loro**, che è invariabile. suo 与阳性单数名词 contributo 配合，loro 不随名词变化。\n- **13, 20.** In «un visitatore cerca un aggiornamento», **glielo** riprende il visitatore come destinatario e «un aggiornamento» come oggetto diretto. In «domande sulle operazioni in corso», **gliene** unisce il destinatario all’argomento di cui parlano i restauratori. glielo 中的 lo 指最新进展信息，gliene 中的 ne 指正在进行的修复工作。\n- **4, 15, 19.** In «[…] visita la Pinacoteca», **chi** equivale a «la persona che». In «Per […] che desiderano saperne di più», **coloro** indica un gruppo di persone. In «[…] abbia domande», **chiunque** si riferisce a qualsiasi persona che si trovi in quella condizione. chi 自带关系从句功能，coloro 后接 che，chiunque 表示任何符合条件的人。\n- **14, 16, 18.** In «su […] che il laboratorio sta facendo», **quello** è il pronome dimostrativo maschile singolare richiesto. In «visite guidate: […] organizza due al mese», **ne** riprende «visite guidate» con il numero «due». In «Durante […] visite», **queste** concorda con «visite» e rimanda agli incontri appena descritti. ne 表示整体中的数量，queste 指刚提到的活动，并与阴性复数名词配合。"
+  },
+  "key": {
+    "S1.1": "cui",
+    "S1.2": "qual",
+    "S1.3": "che",
+    "S1.4": "chi",
+    "S1.5": "lo",
+    "S1.6": "suo",
+    "S1.7": "sé",
+    "S1.8": "gli",
+    "S1.9": "cui",
+    "S1.10": "le",
+    "S1.11": "loro",
+    "S1.12": "che",
+    "S1.13": "glielo",
+    "S1.14": "quello",
+    "S1.15": "coloro",
+    "S1.16": "ne",
+    "S1.17": "altri",
+    "S1.18": "queste",
+    "S1.19": "chiunque",
+    "S1.20": "gliene"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "percorso espositivo",
+      "categoria": "locuzione nominale",
+      "zh": "展览参观路线",
+      "en": "exhibition route",
+      "esempio": "al centro del percorso espositivo"
+    },
+    {
+      "parola": "allestimenti",
+      "categoria": "sostantivo maschile plurale",
+      "zh": "展陈布置",
+      "en": "exhibition installations",
+      "esempio": "all’organizzazione di mostre e allestimenti"
+    },
+    {
+      "parola": "diagnostica",
+      "categoria": "sostantivo femminile",
+      "zh": "诊断检测",
+      "en": "diagnostic examination",
+      "esempio": "l’attività di ricerca e diagnostica, rivolta soprattutto ai dipinti della Pinacoteca"
+    },
+    {
+      "parola": "deterioramento",
+      "categoria": "sostantivo maschile",
+      "zh": "劣化",
+      "en": "deterioration",
+      "esempio": "Per prevenire il deterioramento delle opere"
+    }
+  ]
+}

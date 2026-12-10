@@ -1,0 +1,51 @@
+{
+  "prova": "S4",
+  "slots": {
+    "S4_ITEMS": "**1. A chi ha prenotato un colloquio per domani: vi aspettiamo allo stesso orario già concordato, ma nella sala al primo piano. La stanza al piano terra indicata nella conferma iniziale sarà occupata da una riunione.**\n\nA) È un avviso che invita a scegliere un altro orario per il colloquio.  \nB) È un avviso che comunica dove si terrà il colloquio al posto di quanto indicato in precedenza.  \nC) È un avviso che chiede di confermare la presenza al colloquio.  \nD) È un avviso che rimanda i colloqui a dopo la riunione.\n\n**2. Ciao a tutti, per il mercatino di sabato ci mancano due persone al banco delle iscrizioni nel pomeriggio. Chi può darci una mano mi scriva entro giovedì, dicendomi in quale fascia oraria è libero.**\n\nA) È un messaggio che assegna i turni a chi si è già offerto di aiutare.  \nB) È un messaggio che invita il pubblico a iscriversi al mercatino.  \nC) È un messaggio che chiede a chi lavora al banco di trovare un sostituto per il proprio turno.  \nD) È un messaggio che cerca persone disponibili a dare una mano al banco.\n\n**3. Gentile cliente, il rimborso per l'ordine che ha restituito è stato disposto questa mattina. L'importo sarà visibile sul conto entro cinque giorni lavorativi. Le inviamo questa e-mail come conferma dell'operazione.**\n\nA) È un'e-mail che conferma che il rimborso è stato avviato.  \nB) È un'e-mail che chiede di fornire i dati del conto per il rimborso.  \nC) È un'e-mail che spiega come spedire indietro un ordine.  \nD) È un'e-mail che propone un buono in cambio del rimborso.\n\n**4. Buongiorno, capisco che vi sarebbe comodo tenere la sala fino alle dieci. Dopo le nove, però, lo stabile deve essere vuoto, quindi non possiamo accogliere la vostra richiesta di prolungare la prenotazione.**\n\nA) È una risposta che chiede di precisare fino a che ora serve la sala.  \nB) È una risposta che propone un'altra sala per continuare l'incontro.  \nC) È una risposta che nega il permesso di usare la sala oltre l'orario previsto.  \nD) È una risposta che concede più tempo a condizione che si lasci la sala in ordine.\n\n**5. Per tutta la mattina, chi entra con la bicicletta passi dal cancello su via Verdi. Dal cortile interno transitano i mezzi del cantiere e il passaggio vicino ai portabici non è sicuro.**\n\nA) È un avviso che indica ai ciclisti da dove entrare per evitare un pericolo.  \nB) È un avviso che chiede di spostare le biciclette già lasciate in cortile.  \nC) È un avviso che annuncia quando riaprirà il cortile al termine dei lavori.  \nD) È un avviso che riserva il cancello di via Verdi ai mezzi del cantiere.\n\n**6. Nella locandina distribuita ieri il costo del laboratorio di ceramica è indicato come quota per un solo incontro. Precisiamo che la cifra stampata si riferisce invece all'intero ciclo di quattro incontri.**\n\nA) È una comunicazione che annuncia l'aggiunta di quattro incontri al programma.  \nB) È una comunicazione che offre uno sconto a chi si iscrive all'intero ciclo.  \nC) È una comunicazione che sollecita il pagamento della quota per il primo incontro.  \nD) È una comunicazione che corregge l'informazione su che cosa comprende la quota.\n\n**7. Ciao Marta, la foto che hai scattato al saggio renderebbe bene l'idea del nostro lavoro. Ti andrebbe di lasciarmela usare nella locandina del prossimo corso? Se sei d'accordo, sotto la foto metto il tuo nome.**\n\nA) È un messaggio che propone a Marta di fotografare il prossimo saggio.  \nB) È un messaggio che chiede a Marta il permesso di usare una sua foto.  \nC) È un messaggio che invita Marta a scegliere fra più foto per la locandina.  \nD) È un messaggio che chiede a Marta di correggere il nome sulla locandina.\n\n**8. Grazie a chi è rimasto dopo lo spettacolo per darci una mano con sedie e cavi. Con il vostro aiuto abbiamo liberato il palco in tempo per il gruppo che doveva usarlo subito dopo.**\n\nA) È un messaggio che cerca persone per preparare il palco prima dello spettacolo.  \nB) È un messaggio che ricorda al prossimo gruppo quando può accedere al palco.  \nC) È un messaggio che ringrazia chi ha aiutato a liberare il palco.  \nD) È un messaggio che si scusa con il gruppo successivo per l'attesa.\n\n**9. Vi ricordiamo che il modulo per scegliere il pasto della gita va consegnato in segreteria entro martedì. Chi l'ha già consegnato non deve fare altro: le scelte ricevute sono già state registrate.**\n\nA) È un promemoria che chiede di ricontrollare le scelte già comunicate.  \nB) È un avviso che comunica il pasto scelto per tutti i partecipanti.  \nC) È un avviso che concede più tempo per consegnare il modulo.  \nD) È un promemoria che richiama la scadenza per consegnare il modulo.\n\n**10. Vi mando la bozza della guida per chi arriva al centro per la prima volta. Prima di mandarla in stampa, mi interessa sapere quali indicazioni vi sembrano poco chiare o quali informazioni aggiungereste.**\n\nA) È un'e-mail che chiede di autorizzare la stampa della guida così com'è.  \nB) È un'e-mail che raccoglie suggerimenti per migliorare la guida prima della stampa.  \nC) È un'e-mail che invita a distribuire la guida a chi arriva al centro.  \nD) È un'e-mail che chiede di scegliere quante copie della guida stampare."
+  },
+  "answer_slots": {
+    "ANS_S4_ROWS": "| S4.1 | B | «allo stesso orario già concordato, ma nella sala al primo piano» — 时间照旧，变更的是会谈地点。 |\n| S4.2 | D | «ci mancano due persone al banco delle iscrizioni» e «Chi può darci una mano mi scriva» — 招募登记处帮手，回复时需说明自己有空的时段。 |\n| S4.3 | A | «il rimborso per l'ordine che ha restituito è stato disposto questa mattina» — 退款已发起，款项预计在五个工作日内到账。 |\n| S4.4 | C | «non possiamo accogliere la vostra richiesta di prolungare la prenotazione» — 明确拒绝延长场地使用时间。 |\n| S4.5 | A | «passi dal cancello su via Verdi» e «il passaggio vicino ai portabici non è sicuro» — 指定安全入口，避开施工车辆经过的区域。 |\n| S4.6 | D | «la cifra stampata si riferisce invece all'intero ciclo di quattro incontri» — 更正费用的适用范围，所标金额涵盖四次活动。 |\n| S4.7 | B | «Ti andrebbe di lasciarmela usare nella locandina del prossimo corso?» — 征求使用现有照片的许可。 |\n| S4.8 | C | «Grazie a chi è rimasto dopo lo spettacolo per darci una mano» e «abbiamo liberato il palco in tempo» — 感谢演出后留下帮忙清理舞台的人。 |\n| S4.9 | D | «il modulo per scegliere il pasto della gita va consegnato in segreteria entro martedì» — 提醒提交表格的截止时间。 |\n| S4.10 | B | «quali indicazioni vi sembrano poco chiare o quali informazioni aggiungereste» — 征求对草稿的具体修改意见。 |"
+  },
+  "key": {
+    "S4.1": "B",
+    "S4.2": "D",
+    "S4.3": "A",
+    "S4.4": "C",
+    "S4.5": "A",
+    "S4.6": "D",
+    "S4.7": "B",
+    "S4.8": "C",
+    "S4.9": "D",
+    "S4.10": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "fascia oraria",
+      "categoria": "locuzione nominale femminile",
+      "zh": "时段",
+      "en": "time slot",
+      "esempio": "Chi può darci una mano mi scriva entro giovedì, dicendomi in quale fascia oraria è libero."
+    },
+    {
+      "parola": "rimborso",
+      "categoria": "sostantivo maschile",
+      "zh": "退款",
+      "en": "refund",
+      "esempio": "Gentile cliente, il rimborso per l'ordine che ha restituito è stato disposto questa mattina."
+    },
+    {
+      "parola": "prolungare",
+      "categoria": "verbo transitivo",
+      "zh": "延长",
+      "en": "to extend",
+      "esempio": "Dopo le nove, però, lo stabile deve essere vuoto, quindi non possiamo accogliere la vostra richiesta di prolungare la prenotazione."
+    },
+    {
+      "parola": "bozza",
+      "categoria": "sostantivo femminile",
+      "zh": "草稿",
+      "en": "draft",
+      "esempio": "Vi mando la bozza della guida per chi arriva al centro per la prima volta."
+    }
+  ]
+}

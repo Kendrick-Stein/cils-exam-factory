@@ -1,0 +1,54 @@
+{
+  "prova": "L3",
+  "slots": {
+    "T3_TITLE": "UNA VISITA A CORETTI\n\nNell’esempio la parte A porta il numero 1. Sul foglio delle risposte la lettera A si trova perciò nella casella della posizione 1.",
+    "T3_PART_A": "Mio padre mi aveva perdonato, ma ero ancora un po' triste. Mia madre mi mandò a passeggiare sul corso con il figlio maggiore del portinaio. Passando accanto a un carro fermo, sentii chiamare il mio nome.",
+    "T3_PART_B": "Fra quelle cataste mi raccontò che aveva dovuto lasciare i compiti prima per servire dei clienti e poi per scaricare il carro. Mentre spazzava via le foglie secche, gli chiesi dove studiasse.",
+    "T3_PART_C": "Alla mia domanda rispose che stava ripassando la lezione. Mi venne da ridere, ma lui, mentre portava la legna in bottega, cominciò a recitare la regola sulle forme del verbo, dal numero alla persona.",
+    "T3_PART_D": "Al richiamo della cliente corse di là, pesò la legna e registrò la vendita. Tornato al quaderno, scrisse «gli zaini per i soldati». Proprio allora si accorse che il caffè stava per traboccare.",
+    "T3_PART_E": "Dopo avermi spiegato perché doveva scaricare lui, disse all'uomo del carro che suo padre sarebbe tornato alle sette per pagarlo. Quando il carro ripartì, Coretti mi fece entrare in bottega, tra le cataste di legna.",
+    "T3_PART_F": "Accettai l'invito e lo seguii in camera. Coretti porse la tazza alla madre, mi presentò e le sistemò i cuscini. Quando tornammo in cucina, aggiunse all'elenco degli oggetti di cuoio i finimenti dei cavalli.",
+    "T3_PART_G": "A chiamarmi era Coretti, un mio compagno di scuola. Era sudato e allegro, con un carico di legna sulle spalle. Un uomo sul carro gliene passava una bracciata alla volta. Gli chiesi che cosa stesse facendo.",
+    "T3_PART_H": "Lasciato il quaderno con quell'ultima aggiunta, Coretti tornò in bottega a segare la legna. Quando arrivò una carretta carica di ceppi, mi salutò con una stretta di mano e corse a prendere il primo.",
+    "T3_PART_I": "Per mostrarmi dove studiava, mi portò nella cucina dietro la bottega. Sul tavolo c'erano i quaderni. Riprese la risposta sugli oggetti di cuoio e fece appena in tempo ad aggiungere le valigie prima che una cliente chiamasse.",
+    "T3_PART_J": "A quelle prime parole della regola aggiunse il tempo, mentre impilava la legna, e il modo, tornando al carro. Mi spiegò che scaricava lui perché suo padre era uscito col garzone e sua madre era malata.",
+    "T3_PART_K": "Prima che il caffè traboccasse, Coretti tolse la caffettiera dal fuoco. Era per sua madre, a letto da sette giorni. Mi invitò ad accompagnarlo, dicendo che a lei avrebbe fatto piacere vedermi."
+  },
+  "answer_slots": {
+    "ANS_L3_SEQUENCE": "A–G–C–J–E–B–I–D–K–F–H",
+    "ANS_L3_ROWS": "| 1 | A | Parte già numerata. La passeggiata porta il narratore accanto al carro, dove «sentii chiamare il mio nome». |\n| 2 | G | «A chiamarmi era Coretti» rivela chi ha chiamato il narratore in A. |\n| 3 | C | «Alla mia domanda» riprende «Gli chiesi che cosa stesse facendo» in G. 这里接的是“你在做什么”，后面还会问“你在哪里学习”。 |\n| 4 | J | «A quelle prime parole della regola» riprende la spiegazione iniziata in C con «dal numero alla persona». |\n| 5 | E | «Dopo avermi spiegato perché doveva scaricare lui» rimanda alle circostanze familiari appena spiegate in J. |\n| 6 | B | «Fra quelle cataste» riprende «tra le cataste di legna», dove Coretti ha appena condotto il narratore in E. |\n| 7 | I | «Per mostrarmi dove studiava» risponde a «gli chiesi dove studiasse» in B. |\n| 8 | D | «Al richiamo della cliente» riprende la chiamata che interrompe i compiti in I. |\n| 9 | K | «Prima che il caffè traboccasse» riprende il momento in cui Coretti si accorge che «il caffè stava per traboccare» in D. |\n| 10 | F | «Accettai l'invito» riprende «Mi invitò ad accompagnarlo» in K. 这里指陪他去看母亲。 |\n| 11 | H | «Quell'ultima aggiunta» indica «i finimenti dei cavalli», appena aggiunti all'elenco in F. |"
+  },
+  "key": {
+    "L3": "A-G-C-J-E-B-I-D-K-F-H"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "bracciata",
+      "categoria": "sostantivo femminile",
+      "zh": "一抱的量",
+      "en": "armful",
+      "esempio": "Un uomo sul carro gliene passava una bracciata alla volta."
+    },
+    {
+      "parola": "garzone",
+      "categoria": "sostantivo maschile",
+      "zh": "店里的帮工",
+      "en": "shop assistant",
+      "esempio": "Mi spiegò che scaricava lui perché suo padre era uscito col garzone e sua madre era malata."
+    },
+    {
+      "parola": "cataste",
+      "categoria": "sostantivo femminile plurale",
+      "zh": "一堆堆码好的木柴",
+      "en": "stacks",
+      "esempio": "Quando il carro ripartì, Coretti mi fece entrare in bottega, tra le cataste di legna."
+    },
+    {
+      "parola": "traboccare",
+      "categoria": "verbo intransitivo",
+      "zh": "溢出；煮沸时溢出",
+      "en": "to overflow or boil over",
+      "esempio": "Proprio allora si accorse che il caffè stava per traboccare."
+    }
+  ]
+}

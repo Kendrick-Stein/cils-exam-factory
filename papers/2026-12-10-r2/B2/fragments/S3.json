@@ -1,0 +1,62 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "A SALABORSA IL PRESTITO DI OGGETTI",
+    "S3_TEXT_WITH_GAPS": "Martedì 22 marzo 2022, grazie alla __collaborazione (0)__ tra Biblioteca Salaborsa e Leila Bologna, prese __(1)__ il servizio di __(2)__ di oggetti da restituire dopo l’uso. Il servizio era attivo in via __(3)__, come prova, al punto ufficiale di Leila nella piazza coperta di Salaborsa, ogni martedì dalle 16 alle 19.\n\nPer accedere al servizio era necessario __(4)__ all’associazione Leila Bologna. Chi era già in __(5)__ della tessera delle biblioteche del Comune di Bologna poteva iscriversi e prendere oggetti a titolo __(6)__, senza pagare nulla. Occorreva mettere in __(7)__ almeno un oggetto perché altri potessero usarlo. Leila non accettava alcuni tipi di oggetti. Erano quindi __(8)__ dal prestito quelli di uso quotidiano, come le posate, i prodotti di consumo, come le vernici, le armi e gli oggetti difficili da trasportare perché troppo __(9)__.\n\nGrazie al __(10)__ della Fondazione del Monte, l’iniziativa promuoveva tra gli utenti delle biblioteche l’economia __(11)__, favorendo il __(12)__ dei prodotti già esistenti. Si puntava a ridurre gli __(13)__, a risparmiare e a diffondere un modello sociale basato sulla __(14)__ reciproca. Per far conoscere il servizio erano già stati __(15)__ dei manifesti in città. Il prestito era disponibile anche nella sede di Leila in via Luigi Serra 2 G/H, il lunedì, il mercoledì, il giovedì e il venerdì, dalle 16 alle 19.",
+    "S3_OPT0_A": "collaborazione",
+    "S3_OPT0_B": "lite",
+    "S3_OPT0_C": "distanza",
+    "S3_OPT0_D": "separazione",
+    "S3_OPTION_ROWS": "| 1. | contatto | avvio | fiato | sonno |\n| 2. | riparazione | vendita | prestito | smaltimento |\n| 3. | sperimentale | definitiva | ordinaria | telematica |\n| 4. | opporsi | sottrarsi | sostituirsi | iscriversi |\n| 5. | attesa | possesso | cerca | difesa |\n| 6. | oneroso | provvisorio | gratuito | simbolico |\n| 7. | condivisione | dubbio | allarme | discussione |\n| 8. | ricavati | ricopiati | selezionati | esclusi |\n| 9. | comuni | recenti | ingombranti | economici |\n| 10. | divieto | sostegno | distacco | rifiuto |\n| 11. | digitale | agricola | sommersa | circolare |\n| 12. | riutilizzo | acquisto | smaltimento | imballaggio |\n| 13. | introiti | sprechi | scambi | incontri |\n| 14. | rivalità | distanza | fiducia | indifferenza |\n| 15. | affissi | rimossi | strappati | nascosti |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | «Martedì 22 marzo 2022» indica la data in cui il servizio «prese avvio». 固定搭配 *prendere avvio* 表示“启动”。 |\n| S3.2 | C | «Da restituire dopo l’uso» descrive un prestito. 用后归还说明是借用。 |\n| S3.3 | A | «Come prova» chiarisce il senso di «in via sperimentale». *In via sperimentale* 意为“试行”。 |\n| S3.4 | D | «Poteva iscriversi» riprende il requisito espresso prima di «all’associazione Leila Bologna». 这里的 *iscriversi all’associazione* 表示“加入协会”。 |\n| S3.5 | B | «Già» e «della tessera» indicano che la persona aveva la tessera. *In possesso di* 表示“持有”。 |\n| S3.6 | C | «Senza pagare nulla» equivale a «a titolo gratuito». 连象征性费用也无需支付。 |\n| S3.7 | A | «Perché altri potessero usarlo» indica che l’oggetto andava messo in condivisione. 此处指把物品拿出来供他人使用。 |\n| S3.8 | D | «Leila non accettava alcuni tipi di oggetti» spiega perché quelli elencati erano esclusi dal prestito. *Esclusi dal prestito* 意为“不在可借用范围内”。 |\n| S3.9 | C | «Difficili da trasportare» è la conseguenza dell’ingombro. *Ingombranti* 指物品体积大、占地方。 |\n| S3.10 | B | «Grazie al» presenta il contributo della fondazione come un aiuto all’iniziativa. *Sostegno* 在这里指基金会对项目的支持。 |\n| S3.11 | D | «Dei prodotti già esistenti» rimanda al principio dell’economia circolare di continuare a usare ciò che è già disponibile. *Economia circolare* 意为“循环经济”。 |\n| S3.12 | A | «Già esistenti» e «a risparmiare» indicano che i prodotti vengono usati di nuovo. *Riutilizzo* 指再次使用已有物品。 |\n| S3.13 | B | «A risparmiare» indica che l’obiettivo era ridurre gli sprechi. *Ridurre gli sprechi* 意为“减少浪费”。 |\n| S3.14 | C | «Perché altri potessero usarlo» descrive il comportamento alla base del «modello sociale» di fiducia reciproca. 把自己的物品借给他人体现了相互信任。 |\n| S3.15 | A | «Per far conoscere il servizio» richiede che i «manifesti» siano visibili in città. *Affiggere manifesti* 意为“张贴海报”。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "C",
+    "S3.3": "A",
+    "S3.4": "D",
+    "S3.5": "B",
+    "S3.6": "C",
+    "S3.7": "A",
+    "S3.8": "D",
+    "S3.9": "C",
+    "S3.10": "B",
+    "S3.11": "D",
+    "S3.12": "A",
+    "S3.13": "B",
+    "S3.14": "C",
+    "S3.15": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "piazza coperta",
+      "categoria": "locuzione nominale",
+      "zh": "有顶广场",
+      "en": "covered square",
+      "esempio": "nella piazza coperta di Salaborsa"
+    },
+    {
+      "parola": "uso quotidiano",
+      "categoria": "locuzione nominale",
+      "zh": "日常使用",
+      "en": "everyday use",
+      "esempio": "quelli di uso quotidiano, come le posate"
+    },
+    {
+      "parola": "utenti",
+      "categoria": "sostantivo",
+      "zh": "使用者",
+      "en": "users",
+      "esempio": "tra gli utenti delle biblioteche"
+    },
+    {
+      "parola": "far conoscere",
+      "categoria": "locuzione verbale",
+      "zh": "让人了解",
+      "en": "raise awareness of",
+      "esempio": "Per far conoscere il servizio"
+    }
+  ]
+}

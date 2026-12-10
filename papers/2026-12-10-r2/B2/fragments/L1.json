@@ -1,0 +1,50 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "COME È NATO IL MUSEO EGIZIO DI TORINO",
+    "T1_TEXT": "Il Museo Egizio di Torino nasce da un incontro fra interessi diversi. Nei secoli in cui l'arte dei faraoni attira l'attenzione degli studiosi, collezionare oggetti legati a quella civiltà è anche un modo per dare prestigio a una corte. I Savoia vedono in quelle antichità un'occasione per accrescere la fama della città. Il richiamo al toro, animale sacro per gli antichi egizi, offre inoltre uno spunto per costruire un racconto sulle origini di Torino.\n\nA Torino, però, il primo oggetto a suscitare interesse per quel mondo non viene dall'Egitto. È la Mensa Isiaca, arrivata in città intorno al 1630. L'opera risale al primo secolo dopo Cristo e fu realizzata in Italia. Le figure riprendono modelli egizi e rimandano al culto di Iside. Proprio la ricerca di testimonianze di quel culto spingerà in seguito i Savoia a mandare in Egitto il medico e studioso Vitaliano Donati.\n\nDonati torna con seicento reperti. Tra i primi monumenti egiziani di rilievo a raggiungere Torino c'è la statua di Ramesse II, in pietra nera e alta quasi due metri, che lo studioso scopre intorno al 1759. A dare origine al museo, nel 1824, è però un'altra raccolta. I Savoia acquistano in blocco le oltre cinquemila antichità che il diplomatico piemontese Bernardino Drovetti ha portato dall'Egitto, fra cui una statua di Amenhotep I.\n\nCon la direzione di Ernesto Schiaparelli il museo comincia a condurre campagne di scavo e porta a Torino decine di migliaia di reperti. Fra le scoperte spicca quella della tomba di Nefertari, nella Valle delle Regine, nel 1905. Giulio Farina prosegue le ricerche sul campo e lega il lavoro del museo anche alla cura delle raccolte. Lo studio e la catalogazione dei reperti si affiancano al restauro e a un nuovo allestimento delle collezioni.\n\nUn caso particolare è quello del tempio rupestre di Ellesiya, che rischiava di finire sott'acqua a causa della costruzione della Grande Diga di Assuan. La Repubblica Araba Unita lo dona all'Italia. Per trasportarlo, il tempio viene smontato in sessantasei blocchi. I pezzi arrivano a Torino nel 1967 e il museo ricompone l'edificio al suo interno. Il tempio viene inaugurato nel 1970, tre anni dopo l'arrivo dei blocchi.\n\nNel 2004 cambia il modo di amministrare il museo. A occuparsene è da allora una fondazione di diritto privato, che ha anche il compito di valorizzare e promuovere il museo. La formula è una novità in Italia per un museo statale. Alla gestione partecipano insieme istituzioni pubbliche e soggetti privati. Del progetto fanno parte il Ministero della Cultura, la Regione Piemonte, la Città di Torino e due fondazioni.\n\nNel 2015 viene presentato il nuovo percorso espositivo voluto dal direttore Christian Greco. Il pubblico ha potuto continuare a visitare il museo durante i quattro anni di lavori. Con il nuovo allestimento gli spazi sono quasi raddoppiati e comprendono aree per le attività didattiche e una sala per le mostre temporanee. A fine anno aprono anche le Gallerie della Cultura Materiale, che permettono ai visitatori di entrare nei magazzini.",
+    "L1_ITEMS": "1. **Nella storia del legame fra Torino e l'Egitto, il richiamo al toro ha la funzione di**  \n   A) spiegare come si è diffusa in città la moda di collezionare antichità.  \n   B) ricostruire la provenienza dei primi oggetti acquisiti dalla corte.  \n   C) documentare la diffusione di un culto egizio presso la corte.  \n   D) legare simbolicamente le origini della città alla civiltà egizia.\n\n2. **I Savoia inviano Vitaliano Donati in Egitto con lo scopo di**  \n   A) trovare testimonianze legate a una divinità egizia.  \n   B) stabilire dove è stata realizzata la Mensa Isiaca.  \n   C) acquistare le antichità raccolte da un diplomatico.  \n   D) rintracciare una statua di cui conoscono già l'esistenza.\n\n3. **La nascita del museo nel 1824 si deve**  \n   A) al rientro di Vitaliano Donati con i reperti della sua missione.  \n   B) all'arrivo a Torino della Mensa Isiaca.  \n   C) all'acquisto dell'intera raccolta di Bernardino Drovetti.  \n   D) alla scoperta della tomba di Nefertari nella Valle delle Regine.\n\n4. **Dal lavoro di Giulio Farina emerge l'intenzione di**  \n   A) concentrare le attività del museo sui reperti da portare alla luce.  \n   B) affiancare alla ricerca sul campo la cura delle collezioni.  \n   C) dedicare alle collezioni le risorse prima destinate agli scavi.  \n   D) limitare la cura delle collezioni al rinnovo delle sale espositive.\n\n5. **Secondo il testo, il trasferimento del tempio di Ellesiya risponde all’esigenza di**  \n   A) riunire parti dell'edificio conservate in luoghi diversi.  \n   B) riparare i danni che l'acqua ha già provocato all'edificio.  \n   C) liberare il sito per una nuova campagna di scavi.  \n   D) salvare l'edificio dal rischio di essere sommerso.\n\n6. **La novità introdotta nel 2004 consiste nel**  \n   A) far partecipare alla gestione enti pubblici e soggetti privati.  \n   B) assegnare la gestione congiunta alla Regione e al Comune.  \n   C) riportare la gestione sotto il controllo diretto del Ministero.  \n   D) affidare la gestione ai soli rappresentanti delle fondazioni private.\n\n7. **Durante i lavori per il nuovo percorso espositivo, il museo**  \n   A) ha accolto il pubblico in una sede provvisoria.  \n   B) ha alternato periodi di apertura e di chiusura.  \n   C) ha continuato ad accogliere i visitatori nella propria sede.  \n   D) ha aperto i magazzini al pubblico al posto delle sale espositive."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | D | Il testo definisce il toro «animale sacro per gli antichi egizi» e il suo richiamo «uno spunto per costruire un racconto sulle origini di Torino». 公牛为都灵的起源叙事提供了与古埃及相连的象征。 |\n| L1.2 | A | Le figure «rimandano al culto di Iside» e la missione nasce dalla «ricerca di testimonianze di quel culto». quel culto 指前一句中的伊西斯崇拜。 |\n| L1.3 | C | Il testo precisa che «I Savoia acquistano in blocco le oltre cinquemila antichità» portate da Drovetti. in blocco 表示整批购入。 |\n| L1.4 | B | Farina «prosegue le ricerche sul campo» e lega il lavoro del museo «anche alla cura delle raccolte». anche 表明两项工作并行。 |\n| L1.5 | D | Il tempio «rischiava di finire sott'acqua a causa della costruzione della Grande Diga di Assuan». 迁移是为了避免大坝建成后神庙被淹没。 |\n| L1.6 | A | «Alla gestione partecipano insieme istituzioni pubbliche e soggetti privati.» 管理工作由公共机构和私营主体共同参与。 |\n| L1.7 | C | «Il pubblico ha potuto continuare a visitare il museo durante i quattro anni di lavori.» 施工期间，博物馆持续开放。 |"
+  },
+  "key": {
+    "L1.1": "D",
+    "L1.2": "A",
+    "L1.3": "C",
+    "L1.4": "B",
+    "L1.5": "D",
+    "L1.6": "A",
+    "L1.7": "C"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "spunto",
+      "categoria": "sostantivo maschile",
+      "zh": "启发，切入点",
+      "en": "starting point, inspiration",
+      "esempio": "Il richiamo al toro, animale sacro per gli antichi egizi, offre inoltre uno spunto per costruire un racconto sulle origini di Torino."
+    },
+    {
+      "parola": "in blocco",
+      "categoria": "locuzione avverbiale",
+      "zh": "整批地，一并",
+      "en": "as a single lot",
+      "esempio": "I Savoia acquistano in blocco le oltre cinquemila antichità che il diplomatico piemontese Bernardino Drovetti ha portato dall'Egitto, fra cui una statua di Amenhotep I."
+    },
+    {
+      "parola": "catalogazione",
+      "categoria": "sostantivo femminile",
+      "zh": "编目",
+      "en": "cataloguing",
+      "esempio": "Lo studio e la catalogazione dei reperti si affiancano al restauro e a un nuovo allestimento delle collezioni."
+    },
+    {
+      "parola": "percorso espositivo",
+      "categoria": "locuzione nominale maschile",
+      "zh": "展览参观路线",
+      "en": "exhibition route",
+      "esempio": "Nel 2015 viene presentato il nuovo percorso espositivo voluto dal direttore Christian Greco."
+    }
+  ]
+}

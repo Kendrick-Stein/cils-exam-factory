@@ -1,0 +1,136 @@
+exam: cils
+level: B2
+session: 2026-12-10-r2
+title: CILS DUE — B2 · Esercitazione
+status: published
+sources:
+- url: https://www.museoegizio.it/it/collezione-ricerca/storia-del-museo/
+  title: Storia del Museo Egizio di Torino
+  publisher: Museo Egizio, Torino
+  id: T1
+  accessed: '2026-12-10'
+  origin: pool/c42e50215ea3.md
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: I nessi tra collezionismo e ricerca e il lessico di allestimenti e scavi
+    sono accessibili al B2 se inseriti in un racconto storico. Selezione dei momenti
+    principali e riformulazione delle frasi istituzionali.
+  words_used: 495
+- url: https://www.parcoappiaantica.it/faq-2/
+  title: FAQ — domande frequenti
+  publisher: Parco Regionale dell’Appia Antica
+  id: T2
+  accessed: '2026-12-10'
+  origin: pool/e31fd0b065f3.md
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: La distinzione tra regole generali e condizioni particolari e il lessico
+    dei servizi richiedono una lettura B2. Selezione e riordino in una guida senza
+    rinvii a pagine esterne.
+  words_used: 449
+- url: https://it.wikisource.org/wiki/Cuore_(Kuhns)/Novembre/Il_mio_compagno_Coretti
+  title: 'Cuore: Il mio compagno Coretti'
+  publisher: Edmondo De Amicis, Wikisource
+  id: T3
+  accessed: '2026-12-10'
+  origin: pool/ee599ed133f1.md
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: Il lessico ottocentesco e il discorso diretto sono semplificati di un
+    livello. La sequenza di azioni in bottega consente di ricostruire i passaggi con
+    rimandi temporali e causali.
+  words_used: 379
+- url: https://pinacotecabrera.org/collezioni/conservazione-e-restauro/
+  title: Conservazione e restauro
+  publisher: Pinacoteca di Brera
+  id: T4
+  accessed: '2026-12-10'
+  origin: pool/766fd786a3f7.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Il lessico dei restauri è spiegabile attraverso le funzioni del laboratorio
+    e l’esperienza dei visitatori. Selezione e riformulazione a livello B2 per il
+    cloze pronominale.
+  words_used: 271
+- url: https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio_(1892)/Capitolo_8
+  title: Le avventure di Pinocchio, capitolo VIII
+  publisher: Carlo Collodi, Wikisource (edizione 1892)
+  id: T5
+  accessed: '2026-12-10'
+  origin: pool/3482a0d54abc.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: Gli imperfetti, i passati remoti e il discorso diretto sono la base
+    di una trasposizione al B2. Si modernizzano le grafie e si trasformano alcune
+    battute in discorso indiretto.
+  words_used: 243
+- url: https://www.comune.bologna.it/novita/comunicati-stampa/leila-e-salaborsa-uniscono-le-loro-forze-un-futuro-sempre-piu-sostenibile
+  title: Leila e Salaborsa uniscono le loro forze per un futuro sempre più sostenibile
+  publisher: Comune di Bologna
+  id: T6
+  accessed: '2026-12-10'
+  origin: pool/40b530a2984a.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: La notizia del 2022 è riproposta come iniziativa storica. Il lessico
+    del consumo e del prestito e la distinzione tra tessera e contributo degli utenti
+    permettono una prova lessicale B2.
+  words_used: 215
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/B2.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-12-10'
+  - stage: corpus
+    at: '2026-12-10'
+  - stage: authoring
+    at: '2026-12-10T04:42:00+00:00'
+  - stage: blind_validation
+    at: '2026-12-10T04:44:24+00:00'
+    agreement: 87/87
+    flags: 3
+    result: fail
+  - stage: reconcile
+    at: '2026-12-10T04:45:46+00:00'
+    round: 1
+    fixed_items:
+    - S1.13
+    - S3.8
+    - S3.11
+  - stage: blind_validation
+    at: '2026-12-10T04:46:28+00:00'
+    agreement: 87/87
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-12-10T04:46:34+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:46:35+00:00'
+    result: pass
+    issues: 0
+  - stage: format_audit
+    at: '2026-12-10T04:46:56+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:46:56+00:00'
+    result: pass
+    issues: 0
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 87
+  final_agreement: 87
+  agreement: 87/87
+  flags: 0
+  mismatches: 0
+  result: pass
