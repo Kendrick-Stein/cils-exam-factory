@@ -1,0 +1,61 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "Alla scoperta di Bassano del Grappa",
+    "S3_TEXT_WITH_GAPS": "Dal 4 aprile al 5 dicembre 2026 puoi fare una visita (0) **guidata** a Bassano del Grappa. Una guida accompagna il gruppo all’__(1)__, fuori dagli edifici. Lungo il percorso si vedono le piazze, il belvedere di Palazzo Sturm, il Ponte di Palladio, il Camminamento e il Castello degli Ezzelini. La visita dura due __(2)__, cioè 120 minuti. È per adulti e bambini __(3)__ i sei anni. I bambini devono avere più di sei anni. Il gruppo __(4)__ dallo sportello I.A.T., in Piazza Garibaldi 34. La visita inizia lì. La guida parla in __(5)__, la lingua d’Italia. Allo stesso __(6)__ puoi chiedere __(7)__ per saperne di più sulla visita e scoprire come fare l’acquisto __(8)__, via Internet.",
+    "S3_OPT0_A": "guidata",
+    "S3_OPT0_B": "autonoma",
+    "S3_OPT0_C": "virtuale",
+    "S3_OPTION_ROWS": "| 1. | estero | interno | aperto |\n| 2. | ore | giorni | settimane |\n| 3. | fino a | sopra | sotto |\n| 4. | torna | prosegue | parte |\n| 5. | italiano | inglese | tedesco |\n| 6. | ponte | sportello | castello |\n| 7. | rimborsi | premi | informazioni |\n| 8. | online | offline | telefonicamente |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | C | «Fuori dagli edifici» indica che la visita si svolge all’esterno. 固定搭配 *all’aperto* 表示“在户外”。 |\n| S3.2 | A | «Cioè 120 minuti» equivale a due ore. *due* 后用复数，*ora* 的复数是 *ore*。 |\n| S3.3 | B | «Devono avere più di sei anni» indica che i bambini devono avere più di sei anni per partecipare. *sopra* 放在年龄前表示“超过”。 |\n| S3.4 | C | In «La visita inizia lì», «lì» indica lo sportello I.A.T., dove comincia il percorso. *partire da* 表示“从某地出发”。 |\n| S3.5 | A | «La lingua d’Italia» indica l’italiano. *parlare in* 后可接语言名称。 |\n| S3.6 | B | «Allo stesso» rimanda allo «sportello I.A.T.» appena nominato. *stesso* 与阳性单数名词 *sportello* 一致。 |\n| S3.7 | C | «Per saperne di più sulla visita» spiega perché si chiedono informazioni. *chiedere informazioni* 表示“询问信息”。 |\n| S3.8 | A | «Via Internet» indica come fare l’acquisto. *online* 是副词，表示“在网上”。 |"
+  },
+  "key": {
+    "S3.1": "C",
+    "S3.2": "A",
+    "S3.3": "B",
+    "S3.4": "C",
+    "S3.5": "A",
+    "S3.6": "B",
+    "S3.7": "C",
+    "S3.8": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "guidata",
+      "categoria": "aggettivo",
+      "zh": "有导游陪同的",
+      "en": "guided",
+      "esempio": "una visita (0) **guidata** a Bassano del Grappa"
+    },
+    {
+      "parola": "percorso",
+      "categoria": "nome maschile",
+      "zh": "路线",
+      "en": "route",
+      "esempio": "Lungo il percorso si vedono le piazze"
+    },
+    {
+      "parola": "belvedere",
+      "categoria": "nome maschile",
+      "zh": "观景台",
+      "en": "viewpoint",
+      "esempio": "il belvedere di Palazzo Sturm"
+    },
+    {
+      "parola": "sportello",
+      "categoria": "nome maschile",
+      "zh": "服务窗口",
+      "en": "service desk",
+      "esempio": "dallo sportello I.A.T., in Piazza Garibaldi 34"
+    },
+    {
+      "parola": "acquisto",
+      "categoria": "nome maschile",
+      "zh": "购买",
+      "en": "purchase",
+      "esempio": "scoprire come fare l’acquisto"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "Il prestito nelle biblioteche di Verona",
+    "T2_TEXT": "Se sei iscritto alla biblioteca, puoi chiedere ai bibliotecari i materiali disponibili per il prestito. Puoi tenere libri e riviste per 30 giorni; per tutti gli altri materiali il prestito dura 7 giorni.\n\nSe hai bisogno di più tempo per leggere un libro, puoi chiedere al massimo due proroghe, ma solo se nessun altro utente ha prenotato il libro. Puoi fare la richiesta da 7 giorni prima a 7 giorni dopo la scadenza.\n\nSe il libro che cerchi non è disponibile, puoi prenotarlo. Per entrare nella tua area personale, clicca su «Login» nella pagina iniziale del catalogo.\n\nSe nella tua biblioteca non trovi il libro, cerca nel catalogo online: puoi vedere se è disponibile in un’altra biblioteca del Comune di Verona. Le sedi sono collegate ogni settimana, quindi puoi chiedere anche i libri delle altre biblioteche comunali.\n\nSe il libro non è disponibile in nessuna biblioteca comunale, puoi cercarlo con QuadriOpac in altre tre reti di biblioteche: quelle della provincia di Verona, della provincia di Padova e del Vicentino. Puoi chiedere il libro in prestito gratuitamente tramite la biblioteca che hai scelto per il ritiro.",
+    "L2_ITEMS": "**1. Gli iscritti possono chiedere ai bibliotecari i materiali da prendere in prestito.**  \nVero ○ Falso ○\n\n**2. Il prestito delle riviste dura sette giorni.**  \nVero ○ Falso ○\n\n**3. Per lo stesso libro si possono chiedere tre proroghe.**  \nVero ○ Falso ○\n\n**4. Si può chiedere una proroga anche due giorni dopo la scadenza.**  \nVero ○ Falso ○\n\n**5. Si può prenotare un libro che al momento non è disponibile.**  \nVero ○ Falso ○\n\n**6. Per entrare nella propria area personale si parte dalla pagina iniziale del catalogo.**  \nVero ○ Falso ○\n\n**7. Le sedi delle biblioteche comunali sono collegate una volta al mese.**  \nVero ○ Falso ○\n\n**8. Il prestito di un libro trovato in una delle altre tre reti è a pagamento.**  \nVero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Vero | «Se sei iscritto alla biblioteca, puoi chiedere ai bibliotecari i materiali disponibili per il prestito.» 中文：se 引出条件，已注册的读者可以向馆员提出借阅请求。 |\n| L2.2 | Falso | «Puoi tenere libri e riviste per 30 giorni» 中文：e 连接 libri 和 riviste，两者的借期都是 30 天。 |\n| L2.3 | Falso | «puoi chiedere al massimo due proroghe» 中文：al massimo 表示上限，最多两次。 |\n| L2.4 | Vero | «da 7 giorni prima a 7 giorni dopo la scadenza» 中文：da… a… 表示时间范围，到期后两天在这个范围内。 |\n| L2.5 | Vero | «Se il libro che cerchi non è disponibile, puoi prenotarlo.» 中文：prenotarlo 中的 lo 指前面的 il libro。 |\n| L2.6 | Vero | «Per entrare nella tua area personale, clicca su “Login” nella pagina iniziale del catalogo.» 中文：per + 动词不定式表示目的，登录入口在目录首页。 |\n| L2.7 | Falso | «Le sedi sono collegate ogni settimana» 中文：ogni settimana 表示“每周”。 |\n| L2.8 | Falso | «Puoi chiedere il libro in prestito gratuitamente» 中文：副词 gratuitamente 表示“免费地”。 |"
+  },
+  "key": {
+    "L2.1": "V || Vero",
+    "L2.2": "F || Falso",
+    "L2.3": "F || Falso",
+    "L2.4": "V || Vero",
+    "L2.5": "V || Vero",
+    "L2.6": "V || Vero",
+    "L2.7": "F || Falso",
+    "L2.8": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "prestito",
+      "categoria": "nome maschile",
+      "zh": "借阅",
+      "en": "loan",
+      "esempio": "Puoi tenere libri e riviste per 30 giorni; per tutti gli altri materiali il prestito dura 7 giorni."
+    },
+    {
+      "parola": "proroghe",
+      "categoria": "nome femminile plurale",
+      "zh": "续借",
+      "en": "renewals",
+      "esempio": "Se hai bisogno di più tempo per leggere un libro, puoi chiedere al massimo due proroghe, ma solo se nessun altro utente ha prenotato il libro."
+    },
+    {
+      "parola": "scadenza",
+      "categoria": "nome femminile",
+      "zh": "到期日",
+      "en": "due date",
+      "esempio": "Puoi fare la richiesta da 7 giorni prima a 7 giorni dopo la scadenza."
+    },
+    {
+      "parola": "prenotarlo",
+      "categoria": "verbo con pronome",
+      "zh": "预约借这本书",
+      "en": "reserve it",
+      "esempio": "Se il libro che cerchi non è disponibile, puoi prenotarlo."
+    },
+    {
+      "parola": "ritiro",
+      "categoria": "nome maschile",
+      "zh": "领取",
+      "en": "pickup",
+      "esempio": "Puoi chiedere il libro in prestito gratuitamente tramite la biblioteca che hai scelto per il ritiro."
+    }
+  ]
+}

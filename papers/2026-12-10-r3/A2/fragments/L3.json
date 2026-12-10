@@ -1,0 +1,56 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "○ **1. Puro cioccolato Festival** — In via Mercatovecchio, il festival apre alle 10:00, dall’11 al 13 dicembre 2026. L’ingresso è gratuito e non serve prenotare.\n\n○ **2. Scatta la natura** — Venerdì 11 dicembre 2026, il Museo Friulano di Storia Naturale propone un laboratorio gratuito dalle 16:00 alle 17:30.\n\n○ **3. Cinema a Udine** — Venerdì 11 dicembre 2026, dalle 18:00 alle 19:30, c’è una proiezione gratuita nella Sala Convegni Comunità 9, in via Pozuolo 330.\n\n○ **4. La bella addormentata** — Lo spettacolo di danza è in programma venerdì 11 dicembre 2026 al Teatro Nuovo Giovanni da Udine, dalle 20:30 alle 23:30.\n\n○ **5. Solo per gioco** — Dal 27 novembre 2026 al 7 gennaio 2027, la Biblioteca civica V. Joppi ospita una mostra nell’atrio di Palazzo Bartolini, dalle 11:00.\n\n○ **6. Udine Ice Park** — Dal 20 novembre 2026 al 10 gennaio 2027, in piazza XX Settembre ci sono una pista di pattinaggio e alcune casette.",
+    "L3_OPTIONS": "A. La mostra presenta un concorso di idee che prendono spunto dalla collezione Ida Sello della biblioteca.  \nB. Per pattinare sulla pista in piazza si paga. Si può entrare dalle 10:00 senza fare una prenotazione.  \nC. Per spedire un pacco, scrivi il nome e l’indirizzo della persona che deve riceverlo sopra la scatola.  \nD. Durante il laboratorio di fotografia, l’attività è dedicata alle immagini della natura, come suggerisce il titolo.  \nE. Per assistere al balletto bisogna pagare. Lo spettacolo è diviso in tre atti e dura tre ore.  \nF. Il film si intitola «Tal cûr dal parc di Sant Svualt» e viene proiettato in lingua friulana.  \nG. Se parti in treno, controlla sul tabellone della stazione il numero del binario da cui parte il tuo treno.  \nH. Al festival puoi assaggiare il cioccolato e scoprire diverse specialità artigianali, tutte dedicate a chi ama i dolci."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | H | «Puro cioccolato Festival» → «assaggiare il cioccolato» 指品尝巧克力。*Puoi* 后接动词原形。 |\n| L3.2 | D | «Scatta la natura»、«un laboratorio gratuito» → «laboratorio di fotografia» 指自然摄影活动。*Di fotografia* 说明活动的内容。 |\n| L3.3 | F | «una proiezione gratuita» → «Il film si intitola» 补充片名，*in lingua friulana* 说明放映所用的语言。 |\n| L3.4 | E | «Lo spettacolo di danza» → «assistere al balletto» 指观看芭蕾舞。*Al* 是 *a + il*。 |\n| L3.5 | A | «ospita una mostra» → «La mostra presenta un concorso di idee» 补充展览内容。*Che* 指前面的 *idee*。 |\n| L3.6 | B | «una pista di pattinaggio» → «Per pattinare sulla pista» 补充滑冰的收费和入场信息。*Si paga* 表示需要付费。 |",
+    "ANS_L3_UNUSED": "C, G"
+  },
+  "key": {
+    "L3.1": "H",
+    "L3.2": "D",
+    "L3.3": "F",
+    "L3.4": "E",
+    "L3.5": "A",
+    "L3.6": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "prenotare",
+      "categoria": "verbo",
+      "zh": "预订",
+      "en": "to book",
+      "esempio": "L’ingresso è gratuito e non serve prenotare."
+    },
+    {
+      "parola": "laboratorio",
+      "categoria": "nome maschile",
+      "zh": "工作坊",
+      "en": "workshop",
+      "esempio": "Venerdì 11 dicembre 2026, il Museo Friulano di Storia Naturale propone un laboratorio gratuito dalle 16:00 alle 17:30."
+    },
+    {
+      "parola": "proiezione",
+      "categoria": "nome femminile",
+      "zh": "放映",
+      "en": "screening",
+      "esempio": "Venerdì 11 dicembre 2026, dalle 18:00 alle 19:30, c’è una proiezione gratuita nella Sala Convegni Comunità 9, in via Pozuolo 330."
+    },
+    {
+      "parola": "pattinaggio",
+      "categoria": "nome maschile",
+      "zh": "滑冰",
+      "en": "ice skating",
+      "esempio": "Dal 20 novembre 2026 al 10 gennaio 2027, in piazza XX Settembre ci sono una pista di pattinaggio e alcune casette."
+    },
+    {
+      "parola": "assaggiare",
+      "categoria": "verbo",
+      "zh": "品尝",
+      "en": "to taste",
+      "esempio": "Al festival puoi assaggiare il cioccolato e scoprire diverse specialità artigianali, tutte dedicate a chi ama i dolci."
+    }
+  ]
+}

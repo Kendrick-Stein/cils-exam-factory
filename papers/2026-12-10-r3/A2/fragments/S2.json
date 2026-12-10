@@ -1,0 +1,60 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "Una passeggiata in Carnia",
+    "S2_TEXT_WITH_GAPS": "Museis (essere) __è (0)__ il nome di un bosco della Carnia. Il bosco si (trovare, presente) __(1)__ a Cercivento.\n\n*Imperfetto*\n\nQuel sabato mattina (fare) __(2)__ caldo e i bambini (essere) __(3)__ a casa. Noi (volere) __(4)__ uscire per stare un po’ al fresco.\n\n*Passato prossimo*\n\nNoi (cercare) __(5)__ su Internet e (scoprire) __(6)__ il bosco di Museis. Dopo una chiesetta di pietra sulla sinistra, noi (vedere) __(7)__ un bivio e (prendere) __(8)__ la strada per Claulis. Nel bosco, lungo la strada sterrata, il paesaggio cambiava. Mentre i bambini giocavano con i legnetti e i fiori raccolti lungo il sentiero, mio marito (trovare) __(9)__ sul telefono un posto dove mangiare. Allora noi (decidere) __(10)__ di tornare alla macchina."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | trova | Presente | S2.6 | abbiamo scoperto | Passato prossimo |\n| S2.2 | faceva | Imperfetto | S2.7 | abbiamo visto | Passato prossimo |\n| S2.3 | erano | Imperfetto | S2.8 | abbiamo preso | Passato prossimo |\n| S2.4 | volevamo | Imperfetto | S2.9 | ha trovato | Passato prossimo |\n| S2.5 | abbiamo cercato | Passato prossimo | S2.10 | abbiamo deciso | Passato prossimo |",
+    "ANS_S2_NOTES": "- **S2.1** «Il bosco si … a Cercivento» 描述地点。主语是第三人称单数，`si` 已给出，只填 `trova`。\n- **S2.2** «Quel sabato mattina … caldo» 描写当时的天气。`fare caldo` 无人称，用第三人称单数 `faceva`。\n- **S2.3** «i bambini … a casa» 描写当时的状态。`i bambini` 是第三人称复数，用 `erano`。\n- **S2.4** «Noi … uscire» 描写当时的愿望。`noi` 是第一人称复数，用 `volevamo`。\n- **S2.5、S2.6** «Noi … su Internet e … il bosco» 中，两个动作共用主语 `noi`，都用 `abbiamo`。`scoprire` 的过去分词是 `scoperto`。\n- **S2.7、S2.8** «noi … un bivio e … la strada» 中，两个动作共用主语 `noi`，都用 `abbiamo`。`vedere` 和 `prendere` 的过去分词分别是 `visto` 和 `preso`。\n- **S2.9** «mio marito … sul telefono» 的主语是第三人称单数，用 `ha trovato`。\n- **S2.10** «Allora noi … di tornare» 表示随后作出的决定。`noi` 对应 `abbiamo`，`decidere` 的过去分词是 `deciso`。"
+  },
+  "key": {
+    "S2.1": "trova",
+    "S2.2": "faceva",
+    "S2.3": "erano",
+    "S2.4": "volevamo",
+    "S2.5": "abbiamo cercato",
+    "S2.6": "abbiamo scoperto",
+    "S2.7": "abbiamo visto",
+    "S2.8": "abbiamo preso",
+    "S2.9": "ha trovato",
+    "S2.10": "abbiamo deciso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "al fresco",
+      "categoria": "locuzione avverbiale",
+      "zh": "在凉快的地方",
+      "en": "somewhere cool",
+      "esempio": "stare un po’ al fresco"
+    },
+    {
+      "parola": "chiesetta",
+      "categoria": "nome femminile",
+      "zh": "小教堂",
+      "en": "small church",
+      "esempio": "una chiesetta di pietra"
+    },
+    {
+      "parola": "bivio",
+      "categoria": "nome maschile",
+      "zh": "岔路口",
+      "en": "fork in the road",
+      "esempio": "un bivio"
+    },
+    {
+      "parola": "sterrata",
+      "categoria": "aggettivo",
+      "zh": "未铺路面的",
+      "en": "unpaved",
+      "esempio": "lungo la strada sterrata"
+    },
+    {
+      "parola": "sentiero",
+      "categoria": "nome maschile",
+      "zh": "小径",
+      "en": "path",
+      "esempio": "lungo il sentiero"
+    }
+  ]
+}

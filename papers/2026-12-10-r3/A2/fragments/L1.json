@@ -1,0 +1,54 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "Chiappini, un paese che torna a vivere",
+    "T1_TEXT": "Se cerchi Chiappini su Internet, puoi leggere che è un «paese fantasma». Eppure oggi questo piccolo paese torna a vivere. Chiappini fa parte del comune di Lamon, in provincia di Belluno. In tutto il comune vivono circa 2.500 persone.\n\nNel 1940 a Chiappini vivevano trecento persone. Negli anni molti abitanti sono partiti e nel 1979 erano rimaste solo due famiglie. Da qualche anno, però, la situazione sta cambiando. Oggi nel paese vivono sette persone. Una ventina di persone, arrivate da diverse parti del Veneto, hanno comprato casa qui.\n\nA Chiappini si cammina e si lavora senza fretta, e anche le voci sono basse. Sui muri delle case si leggono frasi, poesie e pensieri dipinti che raccontano come il paese torna a vivere. Qui i vicini si conoscono e si danno una mano. Quando hai bisogno di qualcosa, basta bussare alla porta di un vicino.\n\nMolti abitanti sono avanti con gli anni. C’è già qualche giovane contento di stare qui e si spera che ne arrivino altri. Per fare la spesa bisogna andare nella vicina Arina, dove il medico di base c’è una volta alla settimana. Però a chi ha scelto Chiappini basta sedersi a tavola con pane, salame e un buon vino per sentirsi bene.",
+    "L1_ITEMS": "**1. Chiappini fa parte del comune di**  \nA) Arina.  \nB) Belluno.  \nC) Lamon.\n\n**2. Nel 1979 a Chiappini vivevano**  \nA) due famiglie.  \nB) sette persone.  \nC) trecento persone.\n\n**3. Sui muri delle case di Chiappini si possono leggere**  \nA) gli orari dei negozi.  \nB) frasi e poesie.  \nC) i nomi delle famiglie.\n\n**4. Ad Arina il medico di base c’è**  \nA) ogni giorno.  \nB) una volta al mese.  \nC) una volta alla settimana."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | C | «Chiappini fa parte del comune di Lamon». *Fare parte di* 表示“属于”。 |\n| L1.2 | A | «Nel 1979 erano rimaste solo due famiglie». *Erano rimaste* 表示“当时还剩下”，过去分词与阴性复数主语 *due famiglie* 一致。 |\n| L1.3 | B | «Sui muri delle case si leggono frasi, poesie e pensieri dipinti». *Si leggono* 表示“可以读到”，动词用复数，与后面的复数主语一致。 |\n| L1.4 | C | «il medico di base c’è una volta alla settimana». *Una volta alla settimana* 表示“每周一次”。 |"
+  },
+  "key": {
+    "L1.1": "C",
+    "L1.2": "A",
+    "L1.3": "B",
+    "L1.4": "C"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "una ventina",
+      "categoria": "espressione di quantità",
+      "zh": "二十个左右",
+      "en": "about twenty",
+      "esempio": "Una ventina di persone, arrivate da diverse parti del Veneto, hanno comprato casa qui."
+    },
+    {
+      "parola": "senza fretta",
+      "categoria": "locuzione avverbiale",
+      "zh": "不慌不忙地",
+      "en": "without rushing",
+      "esempio": "A Chiappini si cammina e si lavora senza fretta, e anche le voci sono basse."
+    },
+    {
+      "parola": "si danno una mano",
+      "categoria": "espressione verbale",
+      "zh": "互相帮忙",
+      "en": "help each other",
+      "esempio": "Qui i vicini si conoscono e si danno una mano."
+    },
+    {
+      "parola": "bussare",
+      "categoria": "verbo",
+      "zh": "敲门",
+      "en": "to knock",
+      "esempio": "Quando hai bisogno di qualcosa, basta bussare alla porta di un vicino."
+    },
+    {
+      "parola": "medico di base",
+      "categoria": "locuzione nominale",
+      "zh": "全科医生",
+      "en": "general practitioner",
+      "esempio": "Per fare la spesa bisogna andare nella vicina Arina, dove il medico di base c’è una volta alla settimana."
+    }
+  ]
+}

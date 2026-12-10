@@ -1,0 +1,58 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "Il prestito nelle biblioteche di Perugia",
+    "T2_TEXT": "Per il prestito devi essere iscritto a una biblioteca comunale di Perugia. Puoi prendere in prestito fino a otto libri. Per prendere i libri devi andare in biblioteca. Puoi anche prendere fino a cinque materiali multimediali o giochi. Nelle biblioteche Augusta e San Matteo degli Armeni non puoi prendere riviste. Nelle altre puoi prendere fino a cinque numeri dei mesi passati.\n\nPuoi tenere i libri per 30 giorni, i materiali multimediali e le riviste per 7 giorni. Se nessuno li ha chiesti, puoi tenere i libri per altri 15 giorni e i materiali multimediali per altri 7. Puoi chiederlo per telefono o per email.\n\nOgni biblioteca ha una cassetta esterna per restituire i libri a qualsiasi ora. Non usarla per il prestito tra biblioteche. Il servizio è gratuito.",
+    "L2_ITEMS": "**1. Puoi prendere libri in prestito anche se non sei iscritto.**  \nVero ○ Falso ○\n\n**2. Per prendere i libri devi andare in biblioteca.**  \nVero ○ Falso ○\n\n**3. Alla biblioteca Augusta puoi prendere riviste in prestito.**  \nVero ○ Falso ○\n\n**4. Il prestito dei libri dura 30 giorni.**  \nVero ○ Falso ○\n\n**5. Se nessuno ha chiesto i materiali multimediali, puoi tenerli per altri 15 giorni.**  \nVero ○ Falso ○\n\n**6. Puoi chiedere per email di tenere i libri più a lungo.**  \nVero ○ Falso ○\n\n**7. Puoi usare la cassetta esterna anche di notte.**  \nVero ○ Falso ○\n\n**8. Devi pagare per prendere libri in prestito.**  \nVero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Falso | «Per il prestito devi essere iscritto a una biblioteca comunale di Perugia» dice che l’iscrizione è obbligatoria. 中文：devi essere iscritto 表示必须登记成为图书馆读者。 |\n| L2.2 | Vero | «Per prendere i libri devi andare in biblioteca». 中文：devi 加动词原形表示必须做某事。 |\n| L2.3 | Falso | «Nelle biblioteche Augusta e San Matteo degli Armeni non puoi prendere riviste». 中文：nelle 是 in + le，non puoi 表示不可以。 |\n| L2.4 | Vero | «Puoi tenere i libri per 30 giorni». 中文：per 加时间长度表示持续多久。 |\n| L2.5 | Falso | «i materiali multimediali per altri 7». 中文：altri 7 指再多七天，giorni 在这里省略了。 |\n| L2.6 | Vero | «Puoi chiederlo per telefono o per email». 中文：chiederlo 中的 lo 指前文说的续借，per email 表示通过电子邮件。 |\n| L2.7 | Vero | «a qualsiasi ora» comprende anche la notte. 中文：qualsiasi 表示任意，a qualsiasi ora 意为在任何时间。 |\n| L2.8 | Falso | «Il servizio è gratuito». 中文：è 后的形容词 gratuito 表示免费。 |"
+  },
+  "key": {
+    "L2.1": "F || Falso",
+    "L2.2": "V || Vero",
+    "L2.3": "F || Falso",
+    "L2.4": "V || Vero",
+    "L2.5": "F || Falso",
+    "L2.6": "V || Vero",
+    "L2.7": "V || Vero",
+    "L2.8": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "in prestito",
+      "categoria": "locuzione",
+      "zh": "借用",
+      "en": "on loan",
+      "esempio": "Puoi prendere in prestito fino a otto libri"
+    },
+    {
+      "parola": "riviste",
+      "categoria": "nome femminile plurale",
+      "zh": "杂志",
+      "en": "magazines",
+      "esempio": "non puoi prendere riviste"
+    },
+    {
+      "parola": "cassetta esterna",
+      "categoria": "locuzione nominale femminile",
+      "zh": "室外还书箱",
+      "en": "outdoor return box",
+      "esempio": "Ogni biblioteca ha una cassetta esterna"
+    },
+    {
+      "parola": "restituire",
+      "categoria": "verbo",
+      "zh": "归还",
+      "en": "to return",
+      "esempio": "per restituire i libri a qualsiasi ora"
+    },
+    {
+      "parola": "gratuito",
+      "categoria": "aggettivo",
+      "zh": "免费的",
+      "en": "free of charge",
+      "esempio": "Il servizio è gratuito."
+    }
+  ]
+}

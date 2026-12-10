@@ -1,0 +1,60 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "Le mie giornate in Puglia",
+    "S2_TEXT_WITH_GAPS": "**Oggi · presente indicativo**\n\nIn Puglia la mia giornata (essere) __è (0)__ sempre uguale. Mentre faccio colazione, (cominciare, io) __(1)__ con il mio diario. Poi andiamo al mare. In spiaggia non (avere, noi) __(2)__ gli ombrelloni, ma ci sono gli alberi. Il bar (essere) __(3)__ molto bello e lì (ordinare, io) __(4)__ sempre una Coca-Cola.\n\n**Ieri · passato prossimo**\n\nA pranzo (mangiare, noi) __(5)__ al ristorante della spiaggia. Come sempre, (ordinare, io) __(6)__ la pizza. In hotel io e papà (nuotare) __(7)__ in piscina. Lì (provare, io) __(8)__ i tuffi di testa. Così ieri (passare, noi) __(9)__ la mattina al mare e (pranzare, noi) __(10)__ in spiaggia."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | comincio | Presente indicativo | S2.6 | ho ordinato | Passato prossimo |\n| S2.2 | abbiamo | Presente indicativo | S2.7 | abbiamo nuotato | Passato prossimo |\n| S2.3 | è | Presente indicativo | S2.8 | ho provato | Passato prossimo |\n| S2.4 | ordino | Presente indicativo | S2.9 | abbiamo passato | Passato prossimo |\n| S2.5 | abbiamo mangiato | Passato prossimo | S2.10 | abbiamo pranzato | Passato prossimo |",
+    "ANS_S2_NOTES": "- **S2.1** «mentre faccio colazione» 描述早晨的习惯，`io` 用现在时 `comincio`。\n- **S2.2** «non … gli ombrelloni» 中，`avere` 的现在时第一人称复数是 `abbiamo`。\n- **S2.3** «Il bar … molto bello» 中，主语是第三人称单数，`essere` 变为 `è`。\n- **S2.4** «sempre una Coca-Cola» 描述习惯，`io` 用现在时 `ordino`。\n- **S2.5** «Ieri» 和 «A pranzo» 确定过去的时间，`noi` 用 `abbiamo` 加 `mangiato`。\n- **S2.6** «Ieri» 确定具体是哪一天，`io` 用 `ho` 加 `ordinato`。\n- **S2.7** «io e papà» 相当于 `noi`，近过去时用 `abbiamo nuotato`。\n- **S2.8** «i tuffi di testa» 是 `provare` 的宾语，主语 `io` 用 `ho provato`。\n- **S2.9** «Così ieri» 确定过去的时间，主语 `noi` 用 `abbiamo passato`。\n- **S2.10** «in spiaggia» 交代午餐地点，主语 `noi` 用 `abbiamo pranzato`。"
+  },
+  "key": {
+    "S2.1": "comincio",
+    "S2.2": "abbiamo",
+    "S2.3": "è",
+    "S2.4": "ordino",
+    "S2.5": "abbiamo mangiato",
+    "S2.6": "ho ordinato",
+    "S2.7": "abbiamo nuotato",
+    "S2.8": "ho provato",
+    "S2.9": "abbiamo passato",
+    "S2.10": "abbiamo pranzato"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "colazione",
+      "categoria": "nome femminile",
+      "zh": "早餐",
+      "en": "breakfast",
+      "esempio": "mentre faccio colazione"
+    },
+    {
+      "parola": "diario",
+      "categoria": "nome maschile",
+      "zh": "日记",
+      "en": "diary",
+      "esempio": "con il mio diario"
+    },
+    {
+      "parola": "ombrelloni",
+      "categoria": "nome maschile plurale",
+      "zh": "遮阳伞",
+      "en": "beach umbrellas",
+      "esempio": "gli ombrelloni"
+    },
+    {
+      "parola": "piscina",
+      "categoria": "nome femminile",
+      "zh": "游泳池",
+      "en": "swimming pool",
+      "esempio": "in piscina"
+    },
+    {
+      "parola": "tuffi",
+      "categoria": "nome maschile plurale",
+      "zh": "跳水",
+      "en": "dives",
+      "esempio": "i tuffi di testa"
+    }
+  ]
+}

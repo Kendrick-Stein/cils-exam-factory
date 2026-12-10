@@ -1,0 +1,51 @@
+{
+  "prova": "O",
+  "slots": {
+    "O1_DOMANDE": "**1. Come torni a casa la sera durante la settimana?**  \n**2. A che ora esci di solito il sabato sera e con chi?**  \n**3. Che cosa hai mangiato l’ultima volta che hai cenato fuori?**  \n**4. Dove andavi la sera quando avevi dieci anni?**  \n**5. Che cosa fai se piove e hai già un appuntamento con un amico?**  \n**6. Che cosa farai la prossima volta che avrai una serata libera?**  \nPuoi rispondere anche immaginando le situazioni.",
+    "O2_ARGOMENTI": "**1. Racconta di un libro che hai letto e spiega a chi lo consiglieresti.**  \n**2. Racconta di un incontro in cui tu e un’altra persona avete parlato in due lingue per fare pratica.**  \nPuoi raccontare anche un’esperienza inventata."
+  },
+  "answer_slots": {
+    "MODEL_O1": "**1. Come torni a casa la sera durante la settimana?**  \nEsaminatore: Come torni a casa la sera durante la settimana?  \nCandidato: Di solito prendo l’autobus. La fermata è davanti alla scuola.\n\n**2. A che ora esci di solito il sabato sera e con chi?**  \nEsaminatore: A che ora esci di solito il sabato sera e con chi?  \nCandidato: Esco verso le otto con mia sorella. Prima passiamo a prendere una sua amica.\n\n**3. Che cosa hai mangiato l’ultima volta che hai cenato fuori?**  \nEsaminatore: Che cosa hai mangiato l’ultima volta che hai cenato fuori?  \nCandidato: Ho mangiato una pizza con le patate. Alla fine ho preso anche un gelato al limone.\n\n**4. Dove andavi la sera quando avevi dieci anni?**  \nEsaminatore: Dove andavi la sera quando avevi dieci anni?  \nCandidato: D’estate andavo spesso al parco con mio padre. Giocavamo a palla fino alle nove.\n\n**5. Che cosa fai se piove e hai già un appuntamento con un amico?**  \nEsaminatore: Che cosa fai se piove e hai già un appuntamento con un amico?  \nCandidato: Gli mando un messaggio. Di solito ci vediamo al bar vicino alla stazione.\n\n**6. Che cosa farai la prossima volta che avrai una serata libera?**  \nEsaminatore: Che cosa farai la prossima volta che avrai una serata libera?  \nCandidato: Inviterò due amici a casa. Cucineremo insieme e poi guarderemo un film.\n\n语法提示：O1.1、O1.2 用现在时说习惯。O1.3 用近过去时说已经发生的事。O1.4 用未完成过去时说童年习惯。O1.5 用「se + 现在时」说遇到某种情况时的通常做法。O1.6 用简单将来时说计划。",
+    "MODEL_O1_PHRASES": "di solito（通常） · verso le otto（八点左右） · alla fine（最后） · ci vediamo al bar（我们在咖啡馆见）",
+    "MODEL_O2": "**Argomento n. 1 — Un libro che hai letto**\n\nIl mese scorso ho letto un libro su una bambina che trova una chiave sotto un albero. La bambina prova ad aprire tutte le porte di casa, ma la chiave non apre nessuna porta. Alla fine scopre che la chiave apre una scatola piena di vecchie foto. Mi è piaciuto il finale perché le foto raccontano la storia della sua famiglia. Consiglio questo libro a chi ama le storie brevi e un po’ di mistero.\n\n**Argomento n. 2 — Un incontro per fare pratica con le lingue**\n\nSabato scorso ho fatto uno scambio linguistico in biblioteca con una ragazza che si chiama Anna. Lei studia il cinese e io studio l’italiano. All’inizio avevo un po’ paura di sbagliare. Per i primi venti minuti abbiamo parlato in italiano dei nostri piatti preferiti. Poi abbiamo parlato in cinese. Quando non capivo una parola, Anna faceva un disegno sul quaderno. Il prossimo sabato ci vedremo di nuovo e parleremo di musica.\n\n语法提示：O2.1 用近过去时交代阅读经历，用现在时复述情节和给出推荐。O2.2 用近过去时讲述见面的经过，用未完成过去时描述当时的感受和反复发生的动作，用简单将来时说下次的安排。",
+    "MODEL_O2_PHRASES": "all’inizio（一开始） · mi è piaciuto il finale（我喜欢结尾） · consiglio questo libro a chi…（我把这本书推荐给……的人） · ci vedremo di nuovo（我们会再见面）"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "fermata",
+      "categoria": "nome femminile",
+      "zh": "车站，停靠站",
+      "en": "bus stop",
+      "esempio": "La fermata è davanti alla scuola."
+    },
+    {
+      "parola": "appuntamento",
+      "categoria": "nome maschile",
+      "zh": "约会，约定见面",
+      "en": "arranged meeting",
+      "esempio": "Che cosa fai se piove e hai già un appuntamento con un amico?"
+    },
+    {
+      "parola": "scatola",
+      "categoria": "nome femminile",
+      "zh": "盒子",
+      "en": "box",
+      "esempio": "Alla fine scopre che la chiave apre una scatola piena di vecchie foto."
+    },
+    {
+      "parola": "finale",
+      "categoria": "nome maschile",
+      "zh": "结尾",
+      "en": "ending",
+      "esempio": "Mi è piaciuto il finale perché le foto raccontano la storia della sua famiglia."
+    },
+    {
+      "parola": "fare pratica",
+      "categoria": "locuzione verbale",
+      "zh": "练习",
+      "en": "to practise",
+      "esempio": "Racconta di un incontro in cui tu e un’altra persona avete parlato in due lingue per fare pratica."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Che cosa fai la mattina prima di uscire di casa? Descrivi le cose che fai e di’ che cosa porti con te.",
+    "W2_PROMPT": "Un amico viene a pranzo a casa tua domenica. Scrivigli un messaggio. Digli a che ora venire e chiedigli di portare qualcosa da bere."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Prima di uscire di casa, faccio colazione in cucina e mi lavo i denti. Poi controllo le tasche. Porto con me le chiavi e una mela.",
+    "MODEL_W1_PHRASES": "**W.1** · **Prima di uscire**（prima di 后接动词原形） · **faccio colazione**（fare 的第一人称单数是 faccio） · **mi lavo i denti**（mi 放在动词前，身体部位前用定冠词） · **porto con me**（con me 表示“随身带着”）。",
+    "MODEL_W2": "Ciao Luca! Domenica vieni a casa mia alle dodici e mezza. Puoi portare una bottiglia d’acqua? A domenica!",
+    "MODEL_W2_PHRASES": "**W.2** · **a casa mia**（mia 放在 casa 后） · **alle dodici e mezza**（十二点半，具体时间前用 alle） · **Puoi portare…?**（puoi 后接动词原形，用来提出请求） · **A domenica!**（约好周日见面时的告别语）。"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "colazione",
+      "categoria": "nome femminile",
+      "zh": "早餐",
+      "en": "breakfast",
+      "esempio": "Prima di uscire di casa, faccio colazione in cucina e mi lavo i denti."
+    },
+    {
+      "parola": "tasche",
+      "categoria": "nome femminile plurale",
+      "zh": "口袋",
+      "en": "pockets",
+      "esempio": "Poi controllo le tasche."
+    },
+    {
+      "parola": "chiavi",
+      "categoria": "nome femminile plurale",
+      "zh": "钥匙",
+      "en": "keys",
+      "esempio": "Porto con me le chiavi e una mela."
+    },
+    {
+      "parola": "bottiglia",
+      "categoria": "nome femminile",
+      "zh": "瓶子",
+      "en": "bottle",
+      "esempio": "Puoi portare una bottiglia d’acqua?"
+    }
+  ]
+}

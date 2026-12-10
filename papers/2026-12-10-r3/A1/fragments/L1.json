@@ -1,0 +1,54 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "La stazione di Pian di Massiano",
+    "T1_TEXT": "A Pian di Massiano puoi prendere il Minimetrò. Vicino alla stazione c’è un grande parcheggio. Ci sono circa 3.000 posti per le auto private. Per questi posti non si paga. Il parcheggio per gli autobus turistici ha 33 posti. Saba Italia gestisce i due parcheggi.\n\nAlla stazione puoi ricaricare la tua auto elettrica o prendere una bici a noleggio. Ci sono anche distributori automatici e la casa dell’acqua.\n\nDentro la stazione c’è il centro commerciale Metropolis. Qui trovi una farmacia, studi medici e alcuni negozi. Puoi anche andare dal parrucchiere, fare arrampicata in palestra o studiare in una scuola di inglese. Nello stesso spazio ci sono la biglietteria e gli uffici del Minimetrò.",
+    "L1_ITEMS": "**1. I posti per le auto private sono**  \nA) a pagamento.  \nB) gratuiti.  \nC) riservati ai dipendenti.\n\n**2. Il parcheggio per gli autobus turistici ha**  \nA) 13 posti.  \nB) 30 posti.  \nC) 33 posti.\n\n**3. Alla stazione puoi prendere a noleggio**  \nA) una bici.  \nB) un’auto.  \nC) uno scooter.\n\n**4. Nella scuola di Metropolis puoi studiare**  \nA) francese.  \nB) inglese.  \nC) spagnolo."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | B | «Circa 3.000 posti per le auto private» e «Per questi posti non si paga». 中文提示：questi posti 指前一句的私家车车位，non si paga 表示不用付费。 |\n| L1.2 | C | «Il parcheggio per gli autobus turistici ha 33 posti». 中文提示：ha 是 avere 的第三人称单数，这里表示停车场有 33 个车位。 |\n| L1.3 | A | «Prendere una bici a noleggio». 中文提示：una bici 是 prendere 的直接宾语，a noleggio 表示租用。 |\n| L1.4 | B | «Studiare in una scuola di inglese». 中文提示：di inglese 修饰 scuola，说明这所学校教的是英语。 |"
+  },
+  "key": {
+    "L1.1": "B",
+    "L1.2": "C",
+    "L1.3": "A",
+    "L1.4": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "parcheggio",
+      "categoria": "nome maschile",
+      "zh": "停车场",
+      "en": "car park",
+      "esempio": "Vicino alla stazione c’è un grande parcheggio."
+    },
+    {
+      "parola": "ricaricare",
+      "categoria": "verbo",
+      "zh": "充电",
+      "en": "to recharge",
+      "esempio": "Alla stazione puoi ricaricare la tua auto elettrica o prendere una bici a noleggio."
+    },
+    {
+      "parola": "a noleggio",
+      "categoria": "locuzione",
+      "zh": "供租用的",
+      "en": "for hire",
+      "esempio": "Alla stazione puoi ricaricare la tua auto elettrica o prendere una bici a noleggio."
+    },
+    {
+      "parola": "farmacia",
+      "categoria": "nome femminile",
+      "zh": "药店",
+      "en": "pharmacy",
+      "esempio": "Qui trovi una farmacia, studi medici e alcuni negozi."
+    },
+    {
+      "parola": "biglietteria",
+      "categoria": "nome femminile",
+      "zh": "售票处",
+      "en": "ticket office",
+      "esempio": "Nello stesso spazio ci sono la biglietteria e gli uffici del Minimetrò."
+    }
+  ]
+}

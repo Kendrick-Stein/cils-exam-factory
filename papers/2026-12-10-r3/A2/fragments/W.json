@@ -1,0 +1,51 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Ieri è stato il tuo primo giorno in un nuovo lavoro. Racconta dove hai lavorato, che cosa hai fatto e come ti sei sentito alla fine della giornata.",
+    "W2_PROMPT": "Sabato 12 dicembre vuoi fare un giro in bicicletta, ma la tua è rotta. Scrivi un messaggio a un amico per chiedergli la sua bicicletta in prestito. Proponi un orario per prenderla e di' quando la riporti."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Ieri ho iniziato a lavorare in una piccola panetteria vicino a casa. La mattina ho messo il pane sugli scaffali e ho servito i primi clienti. Una collega mi ha mostrato come usare la cassa. Alla fine della giornata ero stanco ma contento, perché un cliente mi ha ringraziato per il mio aiuto.",
+    "MODEL_W1_PHRASES": "**W1** · «ho iniziato a lavorare»（`iniziare a` 后接动词原形） · «ho servito i primi clienti»（用近过去时叙述已完成的动作） · «alla fine della giornata»（表示“一天结束时”） · «ero stanco ma contento»（用未完成过去时描述当时的状态）。",
+    "MODEL_W2": "Ciao Luca! Mi presti la tua bicicletta sabato 12 dicembre? La mia è rotta e vorrei fare un giro al parco. Posso passare da te alle dieci? Te la riporto nel pomeriggio. Grazie!",
+    "MODEL_W2_PHRASES": "**W2** · «Mi presti la tua bicicletta?»（`mi` 表示“借给我”） · «vorrei fare un giro»（`vorrei` 后接动词原形，委婉表达愿望） · «Posso passare da te alle dieci?»（用 `alle` 引出具体时间） · «Te la riporto nel pomeriggio»（`te` 指对方，`la` 指自行车）。"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "panetteria",
+      "categoria": "nome femminile",
+      "zh": "面包店",
+      "en": "bakery",
+      "esempio": "Ieri ho iniziato a lavorare in una piccola panetteria vicino a casa."
+    },
+    {
+      "parola": "scaffali",
+      "categoria": "nome maschile plurale",
+      "zh": "货架",
+      "en": "shelves",
+      "esempio": "La mattina ho messo il pane sugli scaffali e ho servito i primi clienti."
+    },
+    {
+      "parola": "cassa",
+      "categoria": "nome femminile",
+      "zh": "收银机",
+      "en": "cash register",
+      "esempio": "Una collega mi ha mostrato come usare la cassa."
+    },
+    {
+      "parola": "fare un giro",
+      "categoria": "locuzione verbale",
+      "zh": "出去转一圈",
+      "en": "go for a ride",
+      "esempio": "La mia è rotta e vorrei fare un giro al parco."
+    },
+    {
+      "parola": "passare da te",
+      "categoria": "espressione verbale",
+      "zh": "顺路去你家",
+      "en": "stop by your place",
+      "esempio": "Posso passare da te alle dieci?"
+    }
+  ]
+}

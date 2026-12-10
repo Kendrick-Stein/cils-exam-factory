@@ -1,0 +1,124 @@
+exam: cils
+level: A2
+session: 2026-12-10-r3
+title: CILS A2 (adulti) · Esercitazione
+status: published
+sources:
+- url: https://www.rainews.it/amp/tgr/veneto/video/2026/12/chiappini-lamon-paese-fantasma-borgo-rinascita-belluno-84fb102f-a779-4b2e-abea-4644d18f1ce1.html
+  title: 'Chiappini, frazione di Lamon: da paese fantasma a borgo della rinascita'
+  publisher: RaiNews TGR Veneto
+  id: T1
+  accessed: '2026-12-10'
+  origin: pool/dcf97c1817cb.md
+  adaptation: Usare parole comuni per spiegare perché gli abitanti sono diminuiti.
+    Spezzare le frasi lunghe e conservare le date, il ritorno di nuovi proprietari
+    e i servizi disponibili ad Arina.
+  published: '2026-12-07'
+  words_used: 208
+- url: https://biblioteche.comune.verona.it/nqcontent.cfm?a_id=20701
+  title: Prestito
+  publisher: Biblioteche di Verona
+  id: T2
+  accessed: '2026-12-10'
+  origin: pool/e62317e0fc41.md
+  adaptation: Dividere le condizioni in frasi brevi. Conservare iscrizione, durata
+    per libri e riviste, durata per gli altri materiali, numero e intervallo delle
+    proroghe, vincolo se il libro è prenotato, prenotazione dei libri indisponibili,
+    ricerca nelle altre sedi e ritiro gratuito tramite la biblioteca scelta per il
+    prestito fra reti.
+  words_used: 186
+- url: https://natale.comune.udine.it/giorno.php?data=2026-12-11
+  title: Venerdì 11 dicembre 2026 – Il Natale in Città
+  publisher: Comune di Udine
+  id: T3
+  accessed: '2026-12-10'
+  origin: pool/37b1d918d6c2.md
+  adaptation: Tenere separati festival, fotografia, proiezione, balletto, mostra e
+    pattinaggio. Usare per ogni avviso un dettaglio distintivo della scheda originale.
+    Semplificare nomi e formule accessorie.
+  words_used: 159
+- url: https://www.trenitalia.com/it/regionale/collegamenti-regionale/collio-line.html
+  title: Via del Collio
+  publisher: Trenitalia
+  id: T4
+  accessed: '2026-12-10'
+  origin: pool/161fa4a23094.md
+  adaptation: Accorciare i periodi e alleggerire gli aggettivi. Conservare i giorni
+    di servizio estivo, la possibilità di portare la bici, il percorso e il collegamento
+    in bici da Udine.
+  words_used: 100
+- url: https://www.turismofvg.it/fvglivexperience/passeggiando-nella-profonda-carnia
+  title: Passeggiando nella profonda Carnia
+  publisher: PromoTurismoFVG
+  id: T5
+  accessed: '2026-12-10'
+  origin: pool/fa781681384d.md
+  adaptation: Mantenere la voce della narratrice e la successione di partenza, cammino
+    e ricerca di un posto per mangiare. Sostituire i gerundi più densi con frasi brevi
+    e conservare le tre forme temporali attestate.
+  published: '2019-09-14'
+  author: Giulia Lotta
+  words_used: 108
+- url: https://www.veneto.eu/it/evento/alla-scoperta-di-bassano-del-grappa-storia-arte-e-natura-0
+  title: Alla scoperta di Bassano del Grappa. Storia, arte e natura
+  publisher: Veneto.eu · Regione del Veneto
+  id: T6
+  accessed: '2026-12-10'
+  origin: pool/538d1a44633b.md
+  adaptation: Dividere la prima frase e spiegare la sigla IAT. Mantenere le tappe
+    principali, la durata, l’età indicata, il punto di partenza, la lingua e la possibilità
+    di informarsi sui biglietti. Presentare il calendario 2026 come edizione conclusa.
+  words_used: 113
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/A2.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-12-10'
+  - stage: corpus
+    at: '2026-12-10'
+  - stage: authoring
+    at: '2026-12-10'
+  - stage: assembly
+    at: '2026-12-10'
+  - stage: blind_validation
+    at: '2026-12-10T04:46:56+00:00'
+    agreement: 46/46
+    flags: 2
+    result: fail
+  - stage: reconcile
+    round: 1
+    at: '2026-12-10T04:47:50+00:00'
+    fixed_items:
+    - S3.1
+    - S3.4
+  - stage: assembly
+    at: '2026-12-10'
+  - stage: blind_validation
+    at: '2026-12-10T04:48:24+00:00'
+    agreement: 46/46
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-12-10T04:48:45+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:48:45+00:00'
+    result: pass
+    issues: 0
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 46
+  final_agreement: 46
+  agreement: 46/46
+  flags: 0
+  mismatches: 0
+  result: pass

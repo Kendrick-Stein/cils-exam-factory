@@ -1,0 +1,132 @@
+exam: cils
+level: A1
+session: 2026-12-10-r3
+title: CILS A1 (adulti) · Esercitazione
+status: published
+sources:
+- id: T1
+  url: https://www.minimetrospa.it/terminal-pian-di-massiano/
+  title: Terminal Pian di Massiano
+  publisher: Minimetrò S.p.A.
+  accessed: '2026-12-10'
+  origin: pool/2e50ed030a58.md
+  used_in: Comprensione della lettura, Prova n. 1
+  adaptation: Dividere la descrizione del centro commerciale e rendere attivi i passivi.
+    Conservare informazioni sul parcheggio gratuito, sulla ricarica, sulle biciclette,
+    sui negozi e sulla biglietteria.
+  words_used: 117
+- id: T2
+  url: https://www.comune.perugia.it/servizio/biblioteche-prestito/
+  title: Biblioteche - Prestito
+  publisher: Comune di Perugia
+  accessed: '2026-12-10'
+  origin: pool/b78bacbf44cb.md
+  used_in: Comprensione della lettura, Prova n. 2
+  adaptation: Usare frasi brevi con «puoi» e «devi». Tenere distinti iscrizione, ritiro
+    in sede, limiti per tipo di materiale, durate del prestito, condizione per il
+    rinnovo, richiesta via telefono o e-mail, restituzione a tutte le ore, eccezione
+    per i libri di altre biblioteche e gratuità.
+  updated: '2026-10-21'
+  words_used: 128
+- id: T3
+  url: https://comune.todi.pg.it/it/news/118527/eventi-nel-mese-di-agosto-2026-a-todi
+  title: Concerti, mostre, spettacoli nel mese di agosto 2026 a Todi
+  publisher: Comune di Todi
+  accessed: '2026-12-10'
+  origin: pool/32d36788e905.md
+  used_in: Comprensione della lettura, Prova n. 3
+  adaptation: Tenere separate le quattro voci, usando frasi brevi. Conservare date
+    e luoghi, l’ingresso gratuito al festival di chitarra, l’ora dell’apertura del
+    tennis, l’orario del mercato e il tipo di quadri in mostra.
+  updated: '2026-08-07'
+  words_used: 112
+- id: T4
+  url: https://www.masseriavalente.it/le-camere/
+  title: Camere e Appartamenti
+  publisher: Agriturismo Masseria Valente
+  accessed: '2026-12-10'
+  origin: pool/e1b13f8c6f71.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adaptation: Dividere le frasi con più ambienti e semplificare il lessico della struttura.
+    Tenere distinta la capacità delle camere e degli appartamenti, con soggiorno,
+    bagno, cucina, veranda e spazi esterni dove indicati.
+  words_used: 88
+- id: T5
+  url: https://www.mangiaredadio.it/i-blog-di-lucio-viaggio-in-puglia-bari-e-la-sua-provincia/
+  title: 'Viaggio in Puglia: Bari e la sua provincia'
+  publisher: Mangiare Da Dio Magazine
+  accessed: '2026-12-10'
+  origin: pool/327ca08d755b.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adaptation: Spezzare le relative e uniformare al presente il breve passaggio sul
+    bar. Conservare la prima persona, gli indicatori della giornata e le azioni quotidiane.
+    Privilegiare verbi regolari, essere e avere per il completamento.
+  author: Leonardo Lucio Viganò
+  published: '2020-07-31'
+  words_used: 97
+- id: T6
+  url: https://www.campagnamica.it/la-nostra-rete/mercato/mercato-coperto-di-campagna-amica-di-bari/
+  title: Mercato Coperto di Campagna Amica di Bari
+  publisher: Fondazione Campagna Amica
+  accessed: '2026-12-10'
+  origin: pool/569cd369758e.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adaptation: Passare al presente e usare frasi brevi per giorni e orari. Ridurre
+    la formula promozionale e raggruppare gli alimenti di uso quotidiano, fra cui
+    frutta, verdura, formaggio, carne, pesce, uova, pane e pasta.
+  words_used: 92
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/A1.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-12-10'
+  - stage: corpus
+    at: '2026-12-10'
+  - stage: authoring
+    at: '2026-12-10'
+  - stage: assembly
+    at: '2026-12-10'
+  - stage: assembly
+    at: '2026-12-10'
+  - stage: blind_validation
+    at: '2026-12-10T04:46:04+00:00'
+    agreement: 44/44
+    flags: 2
+    result: fail
+  - stage: reconcile
+    round: 1
+    at: '2026-12-10T04:47:00+00:00'
+    fixed_items:
+    - L2.1
+    - S3.4
+  - stage: assembly
+    at: '2026-12-10'
+  - stage: blind_validation
+    at: '2026-12-10T04:47:21+00:00'
+    agreement: 44/44
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-12-10T04:48:45+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:48:45+00:00'
+    result: pass
+    issues: 0
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 44
+  final_agreement: 44
+  agreement: 44/44
+  flags: 0
+  mismatches: 0
+  result: pass

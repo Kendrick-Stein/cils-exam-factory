@@ -1,0 +1,51 @@
+{
+  "prova": "O",
+  "slots": {
+    "O1_DOMANDE": "Puoi parlare della tua vita o immaginare le risposte.\n\n**1. Come ti chiami e dove abiti?**  \n**2. Chi incontri di solito il sabato?**  \n**3. Come vai al mercato?**  \n**4. Che cosa ti piace comprare lì?**  \n**5. Dove vai dopo la spesa?**  \n**6. Che cosa fai la sera per riposarti?**",
+    "O2_ARGOMENTI": "Puoi parlare della tua vita o immaginare la situazione.\n\n**1. Parla di un animale che vive a casa tua.**  \n**2. Parla del tuo piatto preferito.**"
+  },
+  "answer_slots": {
+    "MODEL_O1": "**O1.1 · Esaminatore:** Come ti chiami e dove abiti?  \n**Candidato:** Mi chiamo Ada. Abito a Bari con mia sorella.\n\n**O1.2 · Esaminatore:** Chi incontri di solito il sabato?  \n**Candidato:** Il sabato incontro mio cugino. A volte andiamo al mercato.\n\n**O1.3 · Esaminatore:** Come vai al mercato?  \n**Candidato:** Ci vado a piedi. Il mercato è vicino a casa mia.\n\n**O1.4 · Esaminatore:** Che cosa ti piace comprare lì?  \n**Candidato:** Mi piace comprare la frutta. Oggi prendo le arance.\n\n**O1.5 · Esaminatore:** Dove vai dopo la spesa?  \n**Candidato:** Torno a casa. Metto la frutta in cucina.\n\n**O1.6 · Esaminatore:** Che cosa fai la sera per riposarti?  \n**Candidato:** Ascolto la musica sul divano. Qualche volta guardo un film.",
+    "MODEL_O1_PHRASES": "- **O1.1** «Abito a Bari» 用介词 *a* 接城市名。\n- **O1.2** «Il sabato» 表示每周六的习惯。\n- **O1.3** «Ci vado a piedi» 中的 *ci* 代指前文的地点。\n- **O1.6** «Qualche volta» 表示“有时”。",
+    "MODEL_O2": "**Argomento n. 1 — Un animale a casa mia**\n\nA casa mia vive un coniglio. Si chiama Nuvola ed è bianco. Ha le orecchie lunghe e il naso rosa. La mattina mangia il fieno e poi dorme. Quando torno a casa, Nuvola corre verso di me. A volte si mette sotto il tavolo. Mi siedo per terra e gli do un pezzo di carota.\n\n**Argomento n. 2 — Il mio piatto preferito**\n\nIl mio piatto preferito è la pasta al pomodoro. La mangio spesso la domenica a pranzo con mio fratello. Lui prepara la pasta e io metto i piatti sul tavolo. Alla fine aggiungiamo due foglie di basilico. Dopo pranzo prendo un pezzo di pane e mangio il sugo che resta nel piatto. È la parte che mi piace di più!",
+    "MODEL_O2_PHRASES": "- **O2.1** `Ha le orecchie lunghe` 表示“它的耳朵很长”。`lunghe` 与阴性复数名词 `orecchie` 一致。\n- **O2.1** `Quando torno a casa` 表示“我回到家时”。说日常习惯时，这里用现在时 `torno`。\n- **O2.2** `Il mio piatto preferito è…` 表示“我最喜欢的菜是……”。`mio` 和 `preferito` 都与阳性单数名词 `piatto` 一致。\n- **O2.2** `La mangio spesso` 表示“我经常吃它”。`la` 指前面提到的 `la pasta`，放在动词前。"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "coniglio",
+      "categoria": "nome maschile",
+      "zh": "兔子",
+      "en": "rabbit",
+      "esempio": "A casa mia vive un coniglio."
+    },
+    {
+      "parola": "fieno",
+      "categoria": "nome maschile",
+      "zh": "干草",
+      "en": "hay",
+      "esempio": "La mattina mangia il fieno e poi dorme."
+    },
+    {
+      "parola": "carota",
+      "categoria": "nome femminile",
+      "zh": "胡萝卜",
+      "en": "carrot",
+      "esempio": "Mi siedo per terra e gli do un pezzo di carota."
+    },
+    {
+      "parola": "basilico",
+      "categoria": "nome maschile",
+      "zh": "罗勒",
+      "en": "basil",
+      "esempio": "Alla fine aggiungiamo due foglie di basilico."
+    },
+    {
+      "parola": "sugo",
+      "categoria": "nome maschile",
+      "zh": "酱汁",
+      "en": "sauce",
+      "esempio": "Dopo pranzo prendo un pezzo di pane e mangio il sugo che resta nel piatto."
+    }
+  ]
+}

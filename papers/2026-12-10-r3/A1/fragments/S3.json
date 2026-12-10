@@ -1,0 +1,61 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "La spesa a Bari",
+    "S3_TEXT_WITH_GAPS": "A Bari c’è un **mercato** (0) coperto. È aperto tre __(1)__ alla settimana. Il martedì e il giovedì apre alle 8.30 e __(2)__ alle 20. Il sabato apre alle 8.30 e chiude alle 14, nel primo __(3)__.\n\nLe aziende vendono prodotti __(4)__, fatti in questa zona. Tra i formaggi ci sono le __(5)__, fatte davanti ai clienti. Da bere ci sono vino, birra e __(6)__ di frutta. Tra i prodotti del mare c’è il __(7)__. Si vendono anche carne e uova. Tra i prodotti da forno c’è il __(8)__. Si trova anche la pasta fresca.",
+    "S3_OPT0_A": "mercato",
+    "S3_OPT0_B": "museo",
+    "S3_OPT0_C": "teatro",
+    "S3_OPTION_ROWS": "| 1. | giorni | mesi | anni |\n| 2. | entra | arriva | chiude |\n| 3. | mattino | pomeriggio | inverno |\n| 4. | locali | francesi | spagnoli |\n| 5. | marmellate | farine | mozzarelle |\n| 6. | semi | succhi | pezzi |\n| 7. | pesce | pollo | riso |\n| 8. | latte | miele | pane |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | A | «alla settimana»，下文列出周二、周四和周六。`tre` 后用复数名词，这里数的是一周开放的天数。 |\n| S3.2 | C | «apre alle 8.30»给出开门时间，后面的«alle 20»给出关门时间。`chiude` 是第三人称单数，主语是 `il mercato`。 |\n| S3.3 | B | «alle 14»是下午两点。`nel primo pomeriggio` 表示下午较早的时段。 |\n| S3.4 | A | «fatti in questa zona»说明产品是在巴里这一带生产的，因此选 `locali`（本地的）。`locali` 是复数形容词，与 `prodotti` 一致。 |\n| S3.5 | C | «Tra i formaggi»限定了食品种类。`le` 和 `fatte` 均为阴性复数，`mozzarelle` 是这里唯一的奶酪。 |\n| S3.6 | B | «Da bere»说明这里列的是饮料。复数名词 `succhi` 与 `di frutta` 连用，表示果汁。 |\n| S3.7 | A | «prodotti del mare»指海产品。`il pesce` 是阳性单数，在这里泛指鱼类。 |\n| S3.8 | C | «prodotti da forno»指烘焙食品。`il pane` 是阳性单数，意为面包。 |"
+  },
+  "key": {
+    "S3.1": "A",
+    "S3.2": "C",
+    "S3.3": "B",
+    "S3.4": "A",
+    "S3.5": "C",
+    "S3.6": "B",
+    "S3.7": "A",
+    "S3.8": "C"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "apre",
+      "categoria": "verbo",
+      "zh": "开门；营业",
+      "en": "opens",
+      "esempio": "Il sabato apre alle 8.30"
+    },
+    {
+      "parola": "zona",
+      "categoria": "sostantivo femminile",
+      "zh": "地区",
+      "en": "area",
+      "esempio": "fatti in questa zona"
+    },
+    {
+      "parola": "formaggi",
+      "categoria": "sostantivo maschile plurale",
+      "zh": "奶酪",
+      "en": "cheeses",
+      "esempio": "Tra i formaggi ci sono"
+    },
+    {
+      "parola": "uova",
+      "categoria": "sostantivo femminile plurale",
+      "zh": "鸡蛋",
+      "en": "eggs",
+      "esempio": "Si vendono anche carne e uova."
+    },
+    {
+      "parola": "pasta fresca",
+      "categoria": "locuzione nominale",
+      "zh": "新鲜意面",
+      "en": "fresh pasta",
+      "esempio": "Si trova anche la pasta fresca."
+    }
+  ]
+}

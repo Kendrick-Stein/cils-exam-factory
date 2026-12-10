@@ -1,0 +1,47 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "**1. Suoni dal Legno**  \nDall’1 al 9 agosto 2026 torna il festival di chitarra. I concerti sono alle 21 nell’ex chiesa di San Benedetto.\n\n**2. Tennis a Todi**  \nIl 7 agosto, dalle 17, c’è l’apertura degli Internazionali di Tennis Città di Todi. L’appuntamento è in Piazza del Popolo, sotto i Portici Comunali.\n\n**3. Mercato della Terra**  \nIl 16 agosto, dalle 10 alle 18, sotto i Portici Comunali ci sono i prodotti tipici della zona. Li puoi vedere e anche…\n\n**4. Oracolo**  \nDal 28 agosto al 20 settembre, al Torcularium del Nido dell’Aquila, c’è una mostra di Marta Marugan. Nei suoi quadri a olio ci sono…",
+    "L3_OPTIONS": "A. comprare.  \nB. Cerco un corso di chitarra.  \nC. All’apertura ci sono anche i giornalisti.  \nD. paesaggi che l’artista immagina.  \nE. Cerco un campo per giocare.  \nF. Per ascoltare la musica non paghi."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | F | «Il festival di chitarra» e «I concerti» richiamano «ascoltare la musica». 语法提示：«per» 加动词原形表示目的。 |\n| L3.2 | C | «C’è l’apertura» si collega a «All’apertura ci sono anche i giornalisti». 语法提示：«all’» 是 «a + l’»；复数主语 «i giornalisti» 搭配 «ci sono»。 |\n| L3.3 | A | «Li puoi vedere e anche…» si completa con «comprare». 语法提示：«li» 指代阳性复数名词 «i prodotti»；«vedere» 和 «comprare» 都用动词原形。 |\n| L3.4 | D | «Nei suoi quadri a olio ci sono…» si completa con «paesaggi che l’artista immagina». 语法提示：«ci sono» 后接复数名词 «paesaggi»；«che» 在从句中作宾语。 |",
+    "ANS_L3_UNUSED": "B, E. B ripete «chitarra» di L3.1, ma «cerco un corso» è una richiesta. E richiama il tennis di L3.2, ma «cerco un campo» è una richiesta. 语法提示：«cerco» 是第一人称单数，表示“我在找”。"
+  },
+  "key": {
+    "L3.1": "F",
+    "L3.2": "C",
+    "L3.3": "A",
+    "L3.4": "D"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "torna",
+      "categoria": "verbo",
+      "zh": "再次举办",
+      "en": "returns",
+      "esempio": "Dall’1 al 9 agosto 2026 torna il festival di chitarra."
+    },
+    {
+      "parola": "appuntamento",
+      "categoria": "nome maschile",
+      "zh": "活动；约定的会面",
+      "en": "event",
+      "esempio": "L’appuntamento è in Piazza del Popolo, sotto i Portici Comunali."
+    },
+    {
+      "parola": "prodotti tipici",
+      "categoria": "espressione nominale",
+      "zh": "特产",
+      "en": "local specialties",
+      "esempio": "Il 16 agosto, dalle 10 alle 18, sotto i Portici Comunali ci sono i prodotti tipici della zona."
+    },
+    {
+      "parola": "mostra",
+      "categoria": "nome femminile",
+      "zh": "展览",
+      "en": "exhibition",
+      "esempio": "Dal 28 agosto al 20 settembre, al Torcularium del Nido dell’Aquila, c’è una mostra di Marta Marugan."
+    }
+  ]
+}

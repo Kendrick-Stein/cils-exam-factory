@@ -1,0 +1,60 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Via del Collio",
+    "S1_TEXT_WITH_GAPS": "__La (0)__ Via del Collio è un viaggio in treno e __(1)__ bicicletta. In estate puoi salire __(2)__ bordo del Regionale con la tua bici tutti __(3)__ sabati e tutti __(4)__ giorni festivi. Il treno va da Trieste Centrale fino __(5)__ Udine. Tra __(6)__ località in cui si ferma ci sono Monfalcone, Sagrado, Gorizia e Cormons.\n\nDa queste fermate puoi raggiungere __(7)__ Ciclovia del Collio e della Pedemontana. Lungo il percorso puoi pedalare tra colline e vigneti, visitare borghi ricchi di storia e assaggiare alcuni tra __(8)__ prodotti tipici del territorio. Quando arrivi __(9)__ Udine, puoi continuare __(10)__ pedalare sull’AlpeAdria e scoprire altre zone del Friuli Venezia Giulia."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | in | S1.6 | le |\n| S1.2 | a | S1.7 | la |\n| S1.3 | i | S1.8 | i |\n| S1.4 | i | S1.9 | a |\n| S1.5 | a | S1.10 | a |",
+    "ANS_S1_NOTES": "- **S1.1** «in bicicletta» 是表示出行方式的固定搭配。\n- **S1.2** «a bordo» 是表示在车上或登车的固定搭配。\n- **S1.3** «tutti i sabati» 表示每个星期六。«sabati» 是阳性复数，冠词用 «i»。\n- **S1.4** «tutti i giorni festivi» 表示所有节假日。«giorni» 是阳性复数，冠词用 «i»。\n- **S1.5** «fino a Udine» 表示路线的终点。«fino a» 后接城市名。\n- **S1.6** «le località in cui si ferma» 指列车停靠的地点。«località» 的单复数形式相同，此处列出多个地点，冠词用阴性复数 «le»。\n- **S1.7** «la Ciclovia del Collio e della Pedemontana» 指这条有专名的自行车道。«Ciclovia» 是阴性单数，冠词用 «la»。\n- **S1.8** «alcuni tra i prodotti tipici» 表示从当地特色产品中选出一部分。«prodotti» 是阳性复数，冠词用 «i»。\n- **S1.9** «arrivi a Udine» 中，«arrivare» 后接城市名时用 «a»。\n- **S1.10** «continuare a pedalare» 使用 «continuare a + 动词原形»，表示继续做某事。"
+  },
+  "key": {
+    "S1.1": "in",
+    "S1.2": "a",
+    "S1.3": "i",
+    "S1.4": "i",
+    "S1.5": "a",
+    "S1.6": "le",
+    "S1.7": "la",
+    "S1.8": "i",
+    "S1.9": "a",
+    "S1.10": "a"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "giorni festivi",
+      "categoria": "locuzione nominale",
+      "zh": "节假日",
+      "en": "public holidays",
+      "esempio": "giorni festivi"
+    },
+    {
+      "parola": "fermate",
+      "categoria": "nome femminile plurale",
+      "zh": "停靠站",
+      "en": "stops",
+      "esempio": "Da queste fermate"
+    },
+    {
+      "parola": "percorso",
+      "categoria": "nome maschile",
+      "zh": "路线",
+      "en": "route",
+      "esempio": "Lungo il percorso"
+    },
+    {
+      "parola": "vigneti",
+      "categoria": "nome maschile plurale",
+      "zh": "葡萄园",
+      "en": "vineyards",
+      "esempio": "tra colline e vigneti"
+    },
+    {
+      "parola": "borghi",
+      "categoria": "nome maschile plurale",
+      "zh": "小镇",
+      "en": "small towns",
+      "esempio": "visitare borghi ricchi di storia"
+    }
+  ]
+}
