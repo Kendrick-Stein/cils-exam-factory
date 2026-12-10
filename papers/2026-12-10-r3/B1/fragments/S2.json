@@ -1,0 +1,63 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "Kirghizistan e Italia: intervista a un ambasciatore",
+    "S2_TEXT_WITH_GAPS": "*(incontrare, presente)* __Incontriamo (0)__ a Pesaro Taalai Bazarbaev, ambasciatore del Kirghizistan in Italia. È il 23 luglio 2023.\n\n**Quando i due Paesi *(avviare, passato prossimo)* __(1)__ la loro collaborazione?**\n\nNel 2020 il Kirghizistan *(iniziare, passato prossimo)* __(2)__ ad ampliare i rapporti con l'estero. Da allora i due Paesi *(collaborare, passato prossimo)* __(3)__ soprattutto nella cultura, nell'istruzione e in campo umanitario. A metà del 2021 io *(presentare, passato prossimo)* __(4)__ le mie credenziali al presidente Mattarella. Al ricevimento di fine 2021 al Ministero degli Esteri, noi *(aprire, passato prossimo)* __(5)__ ufficialmente l'ambasciata. Nel 2022 io *(assumere, passato prossimo)* __(6)__ ufficialmente l’incarico di ambasciatore.\n\n**Suo padre *(conoscere, imperfetto)* __(7)__ già l'Italia prima di lei?**\n\nSì, mio padre *(visitare, passato prossimo)* __(8)__ l'Italia cinque volte. All'epoca lui *(essere, imperfetto)* __(9)__ ballerino. Quando io *(essere, imperfetto)* __(10)__ ragazzo, lui *(descrivermi, imperfetto)* __(11)__ i teatri italiani.\n\n**In che modo la pandemia *(modificare, passato prossimo)* __(12)__ il turismo?**\n\nDurante la pandemia tutte le attività turistiche nella natura *(fermarsi, passato prossimo)* __(13)__. Adesso queste attività *(riprendere, presente)* __(14)__ una alla volta.\n\n**Che cosa *(potere, futuro semplice)* __(15)__ fare un turista nel vostro Paese?**\n\nOggi molti visitatori *(venire, presente)* __(16)__ da noi per vedere le foreste e fare trekking. Se un turista tornasse in inverno, però, quei luoghi *(essere, condizionale presente)* __(17)__ tutti coperti di neve. Di solito i turisti *(fermarsi, presente)* __(18)__ tre settimane. Finora noi *(firmare, passato prossimo)* __(19)__ contratti con grandi agenzie di viaggi e oggi *(lavorare, presente)* __(20)__ per offrire ai visitatori esperienze diverse nella natura e far conoscere le nostre tradizioni."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | hanno avviato | passato prossimo | S2.11 | mi descriveva | imperfetto |\n| S2.2 | ha iniziato | passato prossimo | S2.12 | ha modificato | passato prossimo |\n| S2.3 | hanno collaborato | passato prossimo | S2.13 | si sono fermate | passato prossimo |\n| S2.4 | ho presentato | passato prossimo | S2.14 | riprendono | presente |\n| S2.5 | abbiamo aperto | passato prossimo | S2.15 | potrà | futuro semplice |\n| S2.6 | ho assunto | passato prossimo | S2.16 | vengono | presente |\n| S2.7 | conosceva | imperfetto | S2.17 | sarebbero | condizionale presente |\n| S2.8 | ha visitato | passato prossimo | S2.18 | si fermano | presente |\n| S2.9 | era | imperfetto | S2.19 | abbiamo firmato | passato prossimo |\n| S2.10 | ero | imperfetto | S2.20 | lavoriamo | presente |",
+    "ANS_S2_NOTES": "- «I due Paesi hanno avviato la loro collaborazione» e «il Kirghizistan ha iniziato ad ampliare i rapporti»: entrambi i verbi usano avere. 两个国家作主语时用 hanno，单个国家作主语时用 ha。\n- Nei punti 3–5, «i due Paesi», «io» e «noi» richiedono rispettivamente «hanno», «ho» e «abbiamo». Nel punto 6, «io ho assunto l’incarico di ambasciatore»: assumere è transitivo e richiede avere; il participio passato è «assunto». 第6题的主语是 io，直接宾语是 l’incarico di ambasciatore；assumere 是及物动词，必须用助动词 avere，因此填 ho assunto。\n- Nei punti 7–11, «già», «all'epoca» e «quando io ero ragazzo» introducono situazioni del passato. «Cinque volte» indica invece il numero di visite compiute. In «lui mi descriveva», «lui» è il soggetto e «mi» indica chi ascoltava. «他给我描述»的主语是 lui，所以用 descriveva。\n- La pandemia «ha modificato» il turismo. Al passato prossimo modificare prende avere; l’attività turistica è il complemento oggetto. 主语是疫情，旅游业是受到影响的对象。\n- Nei punti 15–18, «un turista» richiede «potrà» al singolare. «Oggi molti visitatori» richiede «vengono». «In inverno […] quei luoghi» introduce la situazione ipotetica con «sarebbero». «Di solito i turisti» indica un'abitudine con «si fermano». 这里的 sarebbero 描述假设冬天到访时的景象。\n- Nei punti 19–20, «Finora noi» introduce gli accordi già conclusi, mentre «oggi» introduce il lavoro in corso. 今天仍在做的是 lavoriamo，已经完成的签约用 abbiamo firmato。"
+  },
+  "key": {
+    "S2.1": "hanno avviato",
+    "S2.2": "ha iniziato",
+    "S2.3": "hanno collaborato",
+    "S2.4": "ho presentato",
+    "S2.5": "abbiamo aperto",
+    "S2.6": "ho assunto",
+    "S2.7": "conosceva",
+    "S2.8": "ha visitato",
+    "S2.9": "era",
+    "S2.10": "ero",
+    "S2.11": "mi descriveva",
+    "S2.12": "ha modificato",
+    "S2.13": "si sono fermate",
+    "S2.14": "riprendono",
+    "S2.15": "potrà",
+    "S2.16": "vengono",
+    "S2.17": "sarebbero",
+    "S2.18": "si fermano",
+    "S2.19": "abbiamo firmato",
+    "S2.20": "lavoriamo"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "ampliare",
+      "categoria": "verbo",
+      "zh": "扩大，拓展",
+      "en": "to expand",
+      "esempio": "Nel 2020 il Kirghizistan ha iniziato ad ampliare i rapporti con l'estero."
+    },
+    {
+      "parola": "ricevimento",
+      "categoria": "nome maschile",
+      "zh": "招待会",
+      "en": "reception",
+      "esempio": "Al ricevimento di fine 2021 al Ministero degli Esteri, noi abbiamo aperto ufficialmente l'ambasciata."
+    },
+    {
+      "parola": "una alla volta",
+      "categoria": "locuzione avverbiale",
+      "zh": "逐一，一个接一个地",
+      "en": "one at a time",
+      "esempio": "Adesso queste attività riprendono una alla volta."
+    },
+    {
+      "parola": "foreste",
+      "categoria": "nome femminile plurale",
+      "zh": "森林",
+      "en": "forests",
+      "esempio": "Oggi molti visitatori vengono da noi per vedere le foreste e fare trekking."
+    }
+  ]
+}

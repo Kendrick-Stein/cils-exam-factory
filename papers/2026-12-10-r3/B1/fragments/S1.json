@@ -1,0 +1,70 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Le Perseidi nella notte di agosto — 12 agosto 2025",
+    "S1_TEXT_WITH_GAPS": "*Usa articoli determinativi, uniti alle preposizioni indicate.*\n\n*(a)* **Alla** (0) NASA, l’immagine del giorno è dedicata *(a)* __(1)__ Perseidi. __(2)__ stessa immagine riunisce osservazioni fatte in sei notti: mostra più di cento meteore che, *(in)* __(3)__ agosto del 2024, hanno lasciato scie luminose sopra i monti Bieszczady, in Polonia. Le scie sembrano fuochi d’artificio, ma vengono da piccoli frammenti grandi come granelli di sabbia, che un tempo facevano parte *(di)* __(4)__ cometa Swift-Tuttle.\n\nQuest’anno il momento di maggiore attività *(di)* __(5)__ Perseidi è previsto per questa notte, tra il 12 e il 13 agosto. Un paio di secoli fa, per effetto *(di)* __(6)__ precessione *(di)* __(7)__ equinozi, il picco cadeva il 10 agosto. Ecco perché le Perseidi sono ancora note con il nome di «lacrime di San Lorenzo».\n\n__(8)__ ore migliori per guardare sono quelle che vanno *(da)* __(9)__ momento in cui scocca la mezzanotte *(a)* __(10)__ prime ore *(di)* __(11)__ mattino. In quelle ore il punto da cui le meteore sembrano partire sarà più alto rispetto *(a)* __(12)__ sua posizione nelle ore precedenti. Potete cominciare a guardare anche prima *(di)* __(13)__ inizio di quella fascia oraria.\n\nIn condizioni ideali si vedono fino a circa cento meteore *(a)* __(14)__ ora. Questa notte __(15)__ Luna splenderà e renderà più difficile l’osservazione. __(16)__ più luminose tra le meteore resteranno comunque visibili, soprattutto lontano *(da)* __(17)__ zone più illuminate.\n\nSe stasera non le vedete, avete tempo fino *(a)* __(18)__ 24 agosto. *(Da)* __(19)__ 16 agosto la Luna sorgerà sempre più tardi nel corso *(di)* __(20)__ notte, rendendo più facile vedere le Perseidi."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| 1 | alle | 11 | del |\n| 2 | La | 12 | alla |\n| 3 | nell’ | 13 | dell’ |\n| 4 | della | 14 | all’ |\n| 5 | delle | 15 | la |\n| 6 | della | 16 | Le |\n| 7 | degli | 17 | dalle |\n| 8 | Le | 18 | al |\n| 9 | dal | 19 | Dal |\n| 10 | alle | 20 | della |",
+    "ANS_S1_NOTES": "- 1、5 «alle Perseidi»、«delle Perseidi» 中，Perseidi 是阴性复数名称，用 le，分别与 a、di 合并。\n- 2 «La stessa immagine» 用阴性单数 la。冠词后紧跟的是以辅音开头的 stessa，所以这里写 La。\n- 3、13、14 «nell’agosto del 2024»、«dell’inizio di quella fascia oraria»、«cento meteore all’ora» 中，agosto、inizio 和 ora 都以元音开头，合并后保留撇号。all’ora 表示「每小时」。\n- 4、6、20 «della cometa Swift-Tuttle»、«della precessione»、«della notte» 中，cometa、precessione 和 notte 都是阴性单数，di + la → della。\n- 7 «degli equinozi» 中，equinozi 是以元音开头的阳性复数名词，用 gli，di + gli → degli。\n- 8、16 «Le ore migliori» 和 «Le più luminose tra le meteore» 都用阴性复数 le。第二处省略了名词 meteore，冠词和形容词仍与它保持一致。\n- 9、10、11 «dal momento in cui scocca la mezzanotte» 和 «alle prime ore del mattino» 标出时段的起止。momento 和 mattino 是阳性单数，ore 是阴性复数。\n- 12 «alla sua posizione» 中，sua posizione 是阴性单数，用 la，a + la → alla。\n- 15 «la Luna splenderà» 中，Luna 是阴性单数，作主语时用 la。\n- 17 «dalle zone più illuminate» 中，zone 是阴性复数，da + le → dalle。\n- 18、19 «fino al 24 agosto» 表示「直到 8 月 24 日」，«Dal 16 agosto» 表示「从 8 月 16 日起」。这两个日期前都用 il，分别与 a、da 合并。"
+  },
+  "key": {
+    "S1.1": "alle",
+    "S1.2": "La",
+    "S1.3": "nell’",
+    "S1.4": "della",
+    "S1.5": "delle",
+    "S1.6": "della",
+    "S1.7": "degli",
+    "S1.8": "Le",
+    "S1.9": "dal",
+    "S1.10": "alle",
+    "S1.11": "del",
+    "S1.12": "alla",
+    "S1.13": "dell’",
+    "S1.14": "all’",
+    "S1.15": "la",
+    "S1.16": "Le",
+    "S1.17": "dalle",
+    "S1.18": "al",
+    "S1.19": "Dal",
+    "S1.20": "della"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "scie luminose",
+      "categoria": "locuzione nominale",
+      "zh": "发光的尾迹",
+      "en": "bright trails",
+      "esempio": "hanno lasciato scie luminose sopra i monti Bieszczady"
+    },
+    {
+      "parola": "granelli di sabbia",
+      "categoria": "locuzione nominale",
+      "zh": "沙粒",
+      "en": "grains of sand",
+      "esempio": "piccoli frammenti grandi come granelli di sabbia"
+    },
+    {
+      "parola": "picco",
+      "categoria": "sostantivo maschile",
+      "zh": "高峰",
+      "en": "peak",
+      "esempio": "il picco cadeva il 10 agosto"
+    },
+    {
+      "parola": "scocca la mezzanotte",
+      "categoria": "espressione",
+      "zh": "午夜钟声敲响",
+      "en": "midnight strikes",
+      "esempio": "dal momento in cui scocca la mezzanotte"
+    },
+    {
+      "parola": "sorgerà",
+      "categoria": "verbo",
+      "zh": "将升起",
+      "en": "will rise",
+      "esempio": "la Luna sorgerà sempre più tardi nel corso della notte"
+    }
+  ]
+}

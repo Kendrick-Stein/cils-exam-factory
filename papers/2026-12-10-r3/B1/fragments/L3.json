@@ -1,0 +1,61 @@
+{
+  "prova": "L3",
+  "slots": {
+    "T3_TITLE": "Quella mattina in classe",
+    "T3_PART_A": "Quella mattina arrivai a scuola un po' tardi perché mi aveva fermato la mia vecchia maestra. In classe il maestro non era ancora arrivato.",
+    "T3_PART_B": "Appena il maestro fu colpito, tutti tornarono ai loro posti e fecero silenzio. Lui raggiunse la cattedra e chiese due volte chi fosse stato.",
+    "T3_PART_C": "Mentre Crossi tremava, Franti salì su un banco e finse di portare due cesti, come faceva la madre di Crossi. Molti ragazzi scoppiarono a ridere.",
+    "T3_PART_D": "A quella richiesta si alzarono in quattro, a testa bassa. Il maestro li rimproverò per aver fatto del male a Crossi.",
+    "T3_PART_E": "A quella dichiarazione il maestro rispose che non era stato Garrone. Poi promise di non punire il responsabile e gli chiese di alzarsi.",
+    "T3_PART_F": "Mentre aspettavamo il maestro, alcuni ragazzi prendevano in giro Crossi per il suo braccio. Gli tiravano addosso bucce di castagne e lo imitavano.",
+    "T3_PART_G": "Dopo il rimprovero, il maestro lodò Garrone. Il ragazzo gli sussurrò qualcosa all'orecchio e il maestro, voltandosi verso i quattro, disse che li perdonava.",
+    "T3_PART_H": "Sentendo quelle risate, Crossi lanciò un calamaio contro Franti. Franti si abbassò e il calamaio colpì al petto il maestro che entrava.",
+    "T3_PART_I": "Sentita quella promessa, Crossi si alzò e raccontò piangendo che i compagni lo avevano picchiato e insultato. Il maestro chiese a chi lo aveva provocato di alzarsi.",
+    "T3_PART_J": "A quelle prese in giro Crossi non rispose. Guardò i compagni dal fondo del banco, sperando che smettessero, e cominciò a tremare.",
+    "T3_PART_K": "Alla seconda domanda, Garrone si alzò. Gli dispiaceva per Crossi e così disse al maestro che era stato lui a tirare."
+  },
+  "answer_slots": {
+    "ANS_L3_SEQUENCE": "A-F-J-C-H-B-K-E-I-D-G",
+    "ANS_L3_ROWS": "| 1 | A | «Quella mattina arrivai a scuola» apre il racconto e introduce l'assenza del maestro. |\n| 2 | F | «Mentre aspettavamo il maestro» riprende «il maestro non era ancora arrivato». |\n| 3 | J | «A quelle prese in giro» riprende «alcuni ragazzi prendevano in giro Crossi». «Quelle» 指前一段同学对克罗西的嘲弄。 |\n| 4 | C | «Mentre Crossi tremava» riprende «cominciò a tremare». |\n| 5 | H | «Sentendo quelle risate» rimanda ai ragazzi che «scoppiarono a ridere» dopo il gesto di Franti. |\n| 6 | B | «Appena il maestro fu colpito» riprende il momento in cui «il calamaio colpì al petto il maestro». |\n| 7 | K | «Alla seconda domanda» segue «chiese due volte chi fosse stato». |\n| 8 | E | «A quella dichiarazione» rimanda alle parole di Garrone, che «disse al maestro che era stato lui a tirare». «Dichiarazione» 指加罗内说是自己扔的。 |\n| 9 | I | «Sentita quella promessa» riprende «promise di non punire il responsabile». 听到老师保证不处罚后，克罗西才站起来。 |\n| 10 | D | «A quella richiesta» riprende «chiese a chi lo aveva provocato di alzarsi». 这次站起来的是挑衅克罗西的四个人。 |\n| 11 | G | «Dopo il rimprovero» riprende «Il maestro li rimproverò» e «i quattro» indica i ragazzi che si erano alzati. |"
+  },
+  "key": {
+    "L3.1": "A-F-J-C-H-B-K-E-I-D-G"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "prendere in giro",
+      "categoria": "locuzione verbale",
+      "zh": "取笑，嘲弄",
+      "en": "to make fun of",
+      "esempio": "Mentre aspettavamo il maestro, alcuni ragazzi prendevano in giro Crossi per il suo braccio."
+    },
+    {
+      "parola": "tremare",
+      "categoria": "verbo",
+      "zh": "发抖",
+      "en": "to tremble",
+      "esempio": "Guardò i compagni dal fondo del banco, sperando che smettessero, e cominciò a tremare."
+    },
+    {
+      "parola": "calamaio",
+      "categoria": "nome maschile",
+      "zh": "墨水瓶",
+      "en": "inkwell",
+      "esempio": "Sentendo quelle risate, Crossi lanciò un calamaio contro Franti."
+    },
+    {
+      "parola": "rimproverare",
+      "categoria": "verbo",
+      "zh": "责备",
+      "en": "to scold",
+      "esempio": "Il maestro li rimproverò per aver fatto del male a Crossi."
+    },
+    {
+      "parola": "sussurrare",
+      "categoria": "verbo",
+      "zh": "低声说，耳语",
+      "en": "to whisper",
+      "esempio": "Il ragazzo gli sussurrò qualcosa all'orecchio e il maestro, voltandosi verso i quattro, disse che li perdonava."
+    }
+  ]
+}

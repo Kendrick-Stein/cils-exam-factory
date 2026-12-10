@@ -1,0 +1,69 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "I mercati di Modena",
+    "S3_TEXT_WITH_GAPS": "__Il lunedì (0)__ a Modena c'è il mercato __(1)__, che torna ogni sette giorni. È al parco Novi Sad, vicino al centro e facile da raggiungere. Su centinaia di bancarelle i venditori __(2)__ la merce in bella vista, dagli alimentari ai vestiti. Qui si spende meno che al supermercato o al negozio sotto casa, quindi si può __(3)__.\n\nPer chi perde il lunedì c'è un'altra __(4)__ per fare acquisti. Da tempo il Consorzio Il Mercato __(5)__ mercati straordinari fuori dai giorni e dai luoghi abituali. Si compra a buon prezzo, con una scelta __(6)__ che comprende vestiti, alimentari, articoli per la casa, materiali per il fai da te e oggetti di epoche passate, cioè articoli di __(7)__.\n\nDurante questi mercati si __(8)__ il Mercantingioco, un gioco di strada con una lunga __(9)__ in città. I bambini preparano bancarelle per __(10)__ giocattoli e oggetti dimenticati o creati per l'occasione. Inventano, fanno proposte e __(11)__ i prezzi con i clienti. Così __(12)__ altri bambini, ragazzi e adulti con interessi, culture e abilità __(13)__, che cambiano da persona a persona. Passano insieme una __(14)__ di gioco prima di pranzo. Per informazioni e per __(15)__ online, c'è il sito di MEMO Modena.",
+    "S3_OPT0_A": "Il lunedì",
+    "S3_OPT0_B": "Il sabato",
+    "S3_OPT0_C": "La domenica",
+    "S3_OPT0_D": "Il venerdì",
+    "S3_OPTION_ROWS": "| 1. | mensile | settimanale | quotidiano | annuale |\n| 2. | imballano | custodiscono | consegnano | espongono |\n| 3. | risparmiare | ordinare | prenotare | guadagnare |\n| 4. | ricevuta | tessera | occasione | scadenza |\n| 5. | organizza | annulla | frequenta | recensisce |\n| 6. | limitata | uniforme | specializzata | ampia |\n| 7. | arredamento | antiquariato | abbigliamento | ferramenta |\n| 8. | rinvia | annulla | svolge | sospende |\n| 9. | storia | pausa | attesa | chiusura |\n| 10. | acquistare | prestare | regalare | vendere |\n| 11. | stampano | trattano | copiano | leggono |\n| 12. | evitano | accompagnano | incontrano | imitano |\n| 13. | diverse | uguali | simili | comuni |\n| 14. | serata | nottata | pomeriggio | mattina |\n| 15. | ritirarsi | iscriversi | esibirsi | conoscersi |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | «Torna ogni sette giorni» indica che il mercato è settimanale. |\n| S3.2 | D | «In bella vista» indica che la merce è messa in mostra sulle bancarelle. 这里的 *esporre* 指把商品摆出来供人挑选。 |\n| S3.3 | A | «Si spende meno che al supermercato» significa che si risparmia. |\n| S3.4 | C | «Per chi perde il lunedì» e «per fare acquisti» indicano che i mercati straordinari offrono un'altra possibilità. Qui *perdere il lunedì* significa perdere l'appuntamento del lunedì. |\n| S3.5 | A | I «mercati straordinari fuori dai giorni e dai luoghi abituali» offrono un'altra possibilità di fare acquisti. Il Consorzio li organizza. |\n| S3.6 | D | L'elenco «vestiti, alimentari, articoli per la casa, materiali per il fai da te e oggetti di epoche passate» mostra che la scelta è ampia. |\n| S3.7 | B | «Oggetti di epoche passate» indica gli articoli di antiquariato. *Antiquariato* 指古董及古董交易。 |\n| S3.8 | C | «Durante questi mercati» indica quando ha luogo il Mercantingioco. *Si svolge* 在这里是“举行”的意思。 |\n| S3.9 | A | «Un gioco di strada con una lunga storia in città» indica una pratica che esiste da molto tempo. |\n| S3.10 | D | I bambini «preparano bancarelle» e discutono «i prezzi con i clienti», quindi mettono in vendita gli oggetti. |\n| S3.11 | B | «Fanno proposte» e parlano dei «prezzi con i clienti» per arrivare a un accordo. *Trattare i prezzi* 指商议价格。 |\n| S3.12 | C | «Passano insieme» del tempo a giocare. Alle bancarelle i bambini incontrano persone di età diverse. |\n| S3.13 | A | «Cambiano da persona a persona» indica differenze negli interessi, nelle culture e nelle abilità. |\n| S3.14 | D | «Prima di pranzo» colloca il gioco nella mattina. |\n| S3.15 | B | «Online» e «il sito di MEMO Modena» indicano dove iscriversi per partecipare. |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "D",
+    "S3.3": "A",
+    "S3.4": "C",
+    "S3.5": "A",
+    "S3.6": "D",
+    "S3.7": "B",
+    "S3.8": "C",
+    "S3.9": "A",
+    "S3.10": "D",
+    "S3.11": "B",
+    "S3.12": "C",
+    "S3.13": "A",
+    "S3.14": "D",
+    "S3.15": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "bancarella",
+      "categoria": "nome femminile",
+      "zh": "市场摊位",
+      "en": "market stall",
+      "esempio": "Su centinaia di bancarelle i venditori espongono la merce in bella vista, dagli alimentari ai vestiti."
+    },
+    {
+      "parola": "risparmiare",
+      "categoria": "verbo",
+      "zh": "省钱",
+      "en": "to save money",
+      "esempio": "Qui si spende meno che al supermercato o al negozio sotto casa, quindi si può risparmiare."
+    },
+    {
+      "parola": "fai da te",
+      "categoria": "locuzione nominale",
+      "zh": "自己动手制作或修理",
+      "en": "do-it-yourself work",
+      "esempio": "Si compra a buon prezzo, con una scelta ampia che comprende vestiti, alimentari, articoli per la casa, materiali per il fai da te e oggetti di epoche passate, cioè articoli di antiquariato."
+    },
+    {
+      "parola": "trattare i prezzi",
+      "categoria": "espressione verbale",
+      "zh": "商议价格",
+      "en": "to negotiate prices",
+      "esempio": "Inventano, fanno proposte e trattano i prezzi con i clienti."
+    },
+    {
+      "parola": "iscriversi",
+      "categoria": "verbo pronominale",
+      "zh": "报名",
+      "en": "to sign up",
+      "esempio": "Per informazioni e per iscriversi online, c'è il sito di MEMO Modena."
+    }
+  ]
+}

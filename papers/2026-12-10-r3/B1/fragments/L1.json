@@ -1,0 +1,57 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "Come nasce un fumetto",
+    "T1_TEXT": "Nel 2007 lo sceneggiatore Antonio Serra raccontò come nascono i personaggi e le storie dei fumetti che scrive.\n\n**Come nasce un personaggio come Nathan Never o Legs?**\n\nSerra — Per arrivare a un personaggio, mi serve tempo per pensare. Quello che ho letto, quello che ho visto e le esperienze che ho fatto si mescolano e possono darmi uno spunto. Quando un'idea mi sembra davvero nuova, però, mi viene da ridere. Dico spesso che probabilmente qualcun altro ci ha già pensato.\n\n**Che cosa cambia quando lavori per una casa editrice?**\n\nSerra — Nel mio lavoro per Bonelli parto dalle richieste dell'editore. So già che tipo di fumetto devo preparare e dentro questi limiti posso usare la mia fantasia. È così che sono nati Nathan Never e Legs. Chi invece vuole proporre un progetto personale deve presentarsi dall'editore con un'idea già completa. A quel punto l'editore decide se pubblicarla.\n\n**Come fate a capire che cosa può piacere ai lettori?**\n\nSerra — Alla Bonelli ci fidiamo del gusto della redazione. Chi legge già Tex o Dylan Dog è spesso disposto a comprare il primo numero di una nuova serie. Poi sono i lettori a decidere se continuare a seguirla. Il successo può dipendere anche dal momento in cui il fumetto esce, perciò è difficile spiegare come arrivi.\n\n**Da dove viene l'idea per una nuova storia?**\n\nSerra — Nathan Never esce ogni mese e tutta la squadra lavora a quel ritmo. Un libro o un film possono darmi un'idea, ma per una serie parto soprattutto da quello che è successo nella storia precedente. Anche gli episodi che sembrano finire in un solo numero fanno parte di una storia più lunga. In caso di ritardo, invece, possiamo usare un episodio preparato a parte.\n\n**Come lavori con chi disegna il fumetto?**\n\nSerra — Conosco da anni i disegnatori e, quando penso alla storia, tengo conto di quello che ciascuno sa fare meglio. Una volta finito il lavoro, controllo che i disegni e il testo vadano d'accordo. Se il disegnatore ha avuto un'idea interessante per una scena, può succedere che sia io a cambiare il testo per adattarlo al disegno.\n\n**La tecnologia ha cambiato il vostro modo di lavorare?**\n\nSerra — Un tempo, se volevo che una scena fosse vista da un certo punto, dovevo spiegare tutto al disegnatore nei minimi particolari. Ora posso cercare un'immagine su Internet e mandargliela. Così gli faccio vedere direttamente come vorrei che venisse disegnata la scena. Secondo me, poter lavorare con le immagini ha migliorato anche la qualità dei fumetti.",
+    "L1_ITEMS": "**1. Per trovare uno spunto per un personaggio, Serra**  \nA) riparte dalle idee che altri autori hanno già usato.  \nB) sviluppa una proposta ricevuta da un disegnatore.  \nC) unisce ciò che ha letto, visto e vissuto.  \nD) parte dai gusti che gli indicano i lettori.\n\n**2. Quando lavora per Bonelli, Serra usa la sua fantasia**  \nA) all'interno dei limiti stabiliti dall'editore.  \nB) dopo aver fatto scegliere il tema ai lettori.  \nC) per cambiare il tipo di fumetto richiesto dall'editore.  \nD) prima di sapere che tipo di fumetto deve preparare.\n\n**3. Chi presenta all'editore un progetto personale deve**  \nA) portargli più proposte tra cui scegliere.  \nB) chiedergli di sviluppare la storia insieme.  \nC) mostrargli come inserire la storia in una serie già pubblicata.  \nD) arrivare con un'idea già sviluppata.\n\n**4. Secondo Serra, chi legge già Tex o Dylan Dog è spesso pronto a**  \nA) comprare subito tutti i numeri disponibili di una nuova serie.  \nB) provare una nuova serie comprando il numero iniziale.  \nC) abbonarsi a una nuova serie prima di averla letta.  \nD) aspettare il secondo numero prima di provare una nuova serie.\n\n**5. Quando scrive un nuovo episodio di una serie, Serra parte soprattutto**  \nA) dagli eventi dell'episodio precedente.  \nB) dalla trama di un libro che ha letto.  \nC) da una scena vista in un film.  \nD) da un episodio tenuto da parte per i ritardi.\n\n**6. Se un disegno propone un'idea interessante per una scena, Serra può**  \nA) chiedere al disegnatore di seguire il testo iniziale.  \nB) far ridisegnare la scena secondo il testo iniziale.  \nC) togliere la scena dalla storia.  \nD) modificare il testo per adattarlo al disegno.\n\n**7. Oggi, per mostrare al disegnatore come immagina una scena, Serra può**  \nA) scrivere una descrizione più lunga e dettagliata.  \nB) inviare un'immagine trovata su Internet.  \nC) mandare il disegno già pronto della scena.  \nD) riprendere una pagina del numero precedente."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | C | «Quello che ho letto, quello che ho visto e le esperienze che ho fatto si mescolano e possono darmi uno spunto.» «Si mescolano» 指这些素材结合在一起。 |\n| L1.2 | A | «So già che tipo di fumetto devo preparare e dentro questi limiti posso usare la mia fantasia.» «Dentro questi limiti» 指在出版社规定的范围内。 |\n| L1.3 | D | «Deve presentarsi dall'editore con un'idea già completa.» «Già» 表明见出版商之前，构想就已经成熟。 |\n| L1.4 | B | «Chi legge già Tex o Dylan Dog è spesso disposto a comprare il primo numero di una nuova serie.» 读者愿意先买第一期，再决定是否继续追读。 |\n| L1.5 | A | «Per una serie parto soprattutto da quello che è successo nella storia precedente.» «Soprattutto» 指主要来源，上一个故事里的情节。 |\n| L1.6 | D | «Può succedere che sia io a cambiare il testo per adattarlo al disegno.» «Sia io» 强调改动的是 Serra 写的文字，目的是配合画面。 |\n| L1.7 | B | «Ora posso cercare un'immagine su Internet e mandargliela.» «Mandargliela» 指把找到的图片发给画师。 |"
+  },
+  "key": {
+    "L1.1": "C",
+    "L1.2": "A",
+    "L1.3": "D",
+    "L1.4": "B",
+    "L1.5": "A",
+    "L1.6": "D",
+    "L1.7": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "spunto",
+      "categoria": "sostantivo maschile",
+      "zh": "灵感，构思的起点",
+      "en": "spark of an idea",
+      "esempio": "Quello che ho letto, quello che ho visto e le esperienze che ho fatto si mescolano e possono darmi uno spunto."
+    },
+    {
+      "parola": "redazione",
+      "categoria": "sostantivo femminile",
+      "zh": "编辑部",
+      "en": "editorial team",
+      "esempio": "Alla Bonelli ci fidiamo del gusto della redazione."
+    },
+    {
+      "parola": "a parte",
+      "categoria": "locuzione avverbiale",
+      "zh": "单独地，另外",
+      "en": "separately",
+      "esempio": "In caso di ritardo, invece, possiamo usare un episodio preparato a parte."
+    },
+    {
+      "parola": "tenere conto di",
+      "categoria": "locuzione verbale",
+      "zh": "考虑到，把……纳入考虑",
+      "en": "to take into account",
+      "esempio": "Conosco da anni i disegnatori e, quando penso alla storia, tengo conto di quello che ciascuno sa fare meglio."
+    },
+    {
+      "parola": "nei minimi particolari",
+      "categoria": "locuzione avverbiale",
+      "zh": "极其详细地，连最小的细节都包括",
+      "en": "in minute detail",
+      "esempio": "Un tempo, se volevo che una scena fosse vista da un certo punto, dovevo spiegare tutto al disegnatore nei minimi particolari."
+    }
+  ]
+}

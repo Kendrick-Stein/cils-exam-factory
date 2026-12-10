@@ -1,0 +1,47 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Racconta di una volta in cui hai provato per la prima volta un'attività insieme a un parente più grande di te. Spiega che cosa avete fatto, come ti ha aiutato questa persona e come ti sei sentito alla fine.",
+    "W2_PROMPT": "Tu e un tuo amico avete un esame venerdì. Scrivi un'email al tuo amico per proporgli un picnic dopo l'esame.",
+    "W2_REQ_1": "dire in quale giorno e a che ora vorresti fare il picnic",
+    "W2_REQ_2": "indicare dove incontrarvi",
+    "W2_REQ_3": "chiedere al tuo amico di portare qualcosa da bere"
+  },
+  "answer_slots": {
+    "MODEL_W1": "La primavera scorsa ho provato a fare il pane con mia nonna. Lei lo preparava ogni sabato, ma io fino a quel giorno avevo solo guardato. Quando ho messo le mani nella ciotola, l'impasto mi si è attaccato alle dita e ho pensato di aver sbagliato qualcosa. Mia nonna mi ha fatto vedere come lavorarlo con un po' di farina. Dopo qualche minuto riuscivo già a dargli una forma. Mentre il pane cuoceva, abbiamo preparato la tavola per la cena. Quando l'abbiamo assaggiato, ero così felice che ho voluto portarne un pezzo a casa. Da allora ogni tanto faccio il pane da solo.",
+    "MODEL_W1_PHRASES": "- «ho provato a fare il pane»（我试着做了面包。pro­vare a 后面接动词原形。）\n- «fino a quel giorno avevo solo guardato»（在那天之前，我一直只是在旁边看。avevo guardato 表示比叙述中的那一天更早。）\n- «mi ha fatto vedere come lavorarlo»（她给我示范了怎么揉面。lo 指前文的 l'impasto。）\n- «Da allora ogni tanto faccio il pane da solo.»（从那以后，我偶尔会自己做面包。）",
+    "MODEL_W2": "Ciao Luca,\n\nche ne dici di fare un picnic dopo l'esame di venerdì? Possiamo trovarci sabato alle dodici all'ingresso del parco vicino alla stazione. Lì ci sono dei tavoli all'ombra, così possiamo mangiare anche se fa caldo. Io porto i panini. Puoi portare qualcosa da bere per tutti e due? Fammi sapere se puoi venire.\n\nA presto,\nMarco",
+    "MODEL_W2_PHRASES": "- «che ne dici di fare un picnic»（去野餐怎么样？用 che ne dici di 加动词原形来提议。）\n- «Possiamo trovarci sabato alle dodici»（我们可以周六十二点碰面。trovarci 在这里指“我们见面”。）\n- «Puoi portare qualcosa da bere»（你能带点喝的吗？用 Puoi 加动词原形来提出请求。）\n- «Fammi sapere se puoi venire.»（告诉我你能不能来。se 在这里表示“是否”。）"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "impasto",
+      "categoria": "sostantivo maschile",
+      "zh": "面团",
+      "en": "dough",
+      "esempio": "Quando ho messo le mani nella ciotola, l'impasto mi si è attaccato alle dita e ho pensato di aver sbagliato qualcosa."
+    },
+    {
+      "parola": "assaggiare",
+      "categoria": "verbo",
+      "zh": "品尝",
+      "en": "to taste",
+      "esempio": "Quando l'abbiamo assaggiato, ero così felice che ho voluto portarne un pezzo a casa."
+    },
+    {
+      "parola": "da allora",
+      "categoria": "locuzione avverbiale",
+      "zh": "从那以后",
+      "en": "since then",
+      "esempio": "Da allora ogni tanto faccio il pane da solo."
+    },
+    {
+      "parola": "all'ombra",
+      "categoria": "locuzione avverbiale",
+      "zh": "在阴凉处",
+      "en": "in the shade",
+      "esempio": "Lì ci sono dei tavoli all'ombra, così possiamo mangiare anche se fa caldo."
+    }
+  ]
+}

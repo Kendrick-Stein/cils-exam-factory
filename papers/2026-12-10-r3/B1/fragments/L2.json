@@ -1,0 +1,64 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "Regolamento degli orti comunali di Bologna",
+    "T2_TEXT": "Il regolamento di Bologna, nella versione del 2016, stabilisce le regole per assegnare gli orti comunali. Con questa iniziativa il Comune vuole creare occasioni di incontro e dare ai cittadini, in particolare alle persone anziane, la possibilità di organizzare attività nel tempo libero. Il Comune sceglie i terreni da coltivare e ne affida la gestione ai Quartieri. L'assegnazione degli orti non può avere scopo di lucro.\n\nPer chiedere un orto occorre abitare nel comune di Bologna. Chi cambia residenza dopo aver ricevuto l'orto può ottenere un'eccezione se dimostra di poter continuare a occuparsene. Il richiedente deve essere in grado di coltivare l'orto personalmente e non deve avere a disposizione un altro terreno da coltivare, nemmeno se lo usa gratuitamente. Non può neppure coltivare terreni di familiari o di altre persone. Deve firmare una dichiarazione su questi requisiti e allegarla alla domanda.\n\nChi ha un orto può farsi aiutare da una persona del proprio nucleo familiare. Se in seguito non riesce a occuparsene, può chiedere aiuto a un'altra persona per un massimo di dodici mesi. Chi aiuta deve identificarsi presso i gestori degli orti e rispettare gli stessi obblighi di chi ha ricevuto l'orto.\n\nI Quartieri possono riservare alcuni orti ad attività didattiche o culturali per far conoscere le tecniche di coltivazione. Possono anche riservarne alcuni a famiglie numerose o a persone che partecipano a progetti sociali o educativi. È inoltre possibile destinare alcuni orti alla coltivazione in comune.\n\nLa domanda si presenta online, anche con l'aiuto degli sportelli di Quartiere, in qualsiasi periodo dell'anno. L'assegnazione segue l'ordine di arrivo delle domande, con precedenza per chi abita nel Quartiere e per gli uomini dai sessantacinque anni e le donne dai sessanta. A ogni nucleo familiare si può assegnare al massimo un orto. L'assegnazione è intestata alla persona che ha presentato la domanda. Il terreno viene dato in uso gratuito.",
+    "L2_ITEMS": "1. Il progetto vuole offrire ai cittadini occasioni per incontrarsi. — Vero ○ Falso ○\n2. Il Comune affida la gestione dei terreni a imprese private. — Vero ○ Falso ○\n3. Chi si trasferisce dopo aver ricevuto un orto può chiedere di conservarlo se dimostra di potersene occupare. — Vero ○ Falso ○\n4. Chi ha già a disposizione un altro terreno da coltivare può ottenere un orto comunale se usa gratis quel terreno. — Vero ○ Falso ○\n5. Alla domanda bisogna allegare una dichiarazione firmata dal richiedente. — Vero ○ Falso ○\n6. In caso di difficoltà, l'aiuto di una persona esterna al nucleo familiare può durare fino a diciotto mesi. — Vero ○ Falso ○\n7. Chi aiuta a coltivare l'orto deve rispettare gli stessi obblighi della persona a cui è stato assegnato. — Vero ○ Falso ○\n8. I Quartieri possono destinare alcuni orti ad attività che insegnano come coltivare. — Vero ○ Falso ○\n9. Gli orti devono essere coltivati individualmente. — Vero ○ Falso ○\n10. Le domande si possono presentare solo in primavera. — Vero ○ Falso ○\n11. Per gli uomini la precedenza legata all'età scatta a sessant'anni. — Vero ○ Falso ○\n12. Si può assegnare un solo orto per nucleo familiare. — Vero ○ Falso ○\n13. L'orto viene assegnato a nome della persona che ha fatto domanda. — Vero ○ Falso ○\n14. Chi riceve un orto deve pagare per usare il terreno. — Vero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Vero | «creare occasioni di incontro»。项目希望让居民有机会见面交流。 |\n| L2.2 | Falso | «ne affida la gestione ai Quartieri»。负责管理的是各区。 |\n| L2.3 | Vero | «Chi cambia residenza dopo aver ricevuto l'orto può ottenere un'eccezione se dimostra di poter continuare a occuparsene»。获分配后搬家，能证明仍可照料菜园，就可能获准保留。 |\n| L2.4 | Falso | «non deve avere a disposizione un altro terreno da coltivare, nemmeno se lo usa gratuitamente»。nemmeno 表示即使免费使用，也不符合要求。 |\n| L2.5 | Vero | «Deve firmare una dichiarazione su questi requisiti e allegarla alla domanda»。allegarla 指把签好的声明附在申请上。 |\n| L2.6 | Falso | «può chiedere aiuto a un'altra persona per un massimo di dodici mesi»。家庭以外的人最多帮忙十二个月。 |\n| L2.7 | Vero | «rispettare gli stessi obblighi di chi ha ricevuto l'orto»。帮忙的人也要遵守同样的规定。 |\n| L2.8 | Vero | «riservare alcuni orti ad attività didattiche o culturali per far conoscere le tecniche di coltivazione»。部分菜园可以用于教授种植方法。 |\n| L2.9 | Falso | «È inoltre possibile destinare alcuni orti alla coltivazione in comune»。in comune 表示共同种植。 |\n| L2.10 | Falso | «in qualsiasi periodo dell'anno»。一年中的任何时候都能申请。 |\n| L2.11 | Falso | «per gli uomini dai sessantacinque anni e le donne dai sessanta»。男性从六十五岁起享有年龄优先，女性从六十岁起。 |\n| L2.12 | Vero | «A ogni nucleo familiare si può assegnare al massimo un orto»。每户最多分到一块。 |\n| L2.13 | Vero | «L'assegnazione è intestata alla persona che ha presentato la domanda»。intestata 表示登记在申请人名下。 |\n| L2.14 | Falso | «Il terreno viene dato in uso gratuito»。使用这块地无需付费。 |"
+  },
+  "key": {
+    "L2.1": "V || Vero",
+    "L2.2": "F || Falso",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "V || Vero",
+    "L2.6": "F || Falso",
+    "L2.7": "V || Vero",
+    "L2.8": "V || Vero",
+    "L2.9": "F || Falso",
+    "L2.10": "F || Falso",
+    "L2.11": "F || Falso",
+    "L2.12": "V || Vero",
+    "L2.13": "V || Vero",
+    "L2.14": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "assegnazione",
+      "categoria": "sostantivo femminile",
+      "zh": "分配",
+      "en": "allocation",
+      "esempio": "L'assegnazione è intestata alla persona che ha presentato la domanda."
+    },
+    {
+      "parola": "dichiarazione",
+      "categoria": "sostantivo femminile",
+      "zh": "声明",
+      "en": "declaration",
+      "esempio": "Deve firmare una dichiarazione su questi requisiti e allegarla alla domanda."
+    },
+    {
+      "parola": "identificarsi",
+      "categoria": "verbo riflessivo",
+      "zh": "表明身份",
+      "en": "to identify oneself",
+      "esempio": "Chi aiuta deve identificarsi presso i gestori degli orti e rispettare gli stessi obblighi di chi ha ricevuto l'orto."
+    },
+    {
+      "parola": "riservare",
+      "categoria": "verbo transitivo",
+      "zh": "预留",
+      "en": "to set aside",
+      "esempio": "I Quartieri possono riservare alcuni orti ad attività didattiche o culturali per far conoscere le tecniche di coltivazione."
+    },
+    {
+      "parola": "precedenza",
+      "categoria": "sostantivo femminile",
+      "zh": "优先权",
+      "en": "priority",
+      "esempio": "L'assegnazione segue l'ordine di arrivo delle domande, con precedenza per chi abita nel Quartiere e per gli uomini dai sessantacinque anni e le donne dai sessanta."
+    }
+  ]
+}

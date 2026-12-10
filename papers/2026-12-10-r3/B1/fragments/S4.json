@@ -1,0 +1,51 @@
+{
+  "prova": "S4",
+  "slots": {
+    "S4_ITEMS": "**1. Farmacia del Parco. Le confermiamo l’appuntamento di giovedì alle 17 per il controllo della pressione. Quando arriva, dia il suo nome al banco. Se ha bisogno di cambiare orario, ci chiami entro mercoledì.**\n\nA) È un avviso che invita a prenotare un controllo in farmacia.  \nB) È un promemoria per ritirare un prodotto ordinato in farmacia.  \nC) È un messaggio della farmacia che conferma un appuntamento.  \nD) È una comunicazione della farmacia che sposta un appuntamento.\n\n**2. Può lasciare qui le valigie fino alle 20. Al banco le diamo un biglietto numerato. Lo conservi e lo mostri al momento del ritiro. Tenga con sé i documenti e gli oggetti di valore.**\n\nA) È un avviso che spiega come usare il deposito bagagli.  \nB) È un avviso che spiega come cercare una valigia smarrita.  \nC) È un avviso che spiega dove spedire una valigia.  \nD) È un avviso che spiega come caricare le valigie sul pullman.\n\n**3. Buongiorno, vorrei ordinare una torta al cioccolato per otto persone, con la scritta «Buon compleanno, Leo!». Passerei a ritirarla sabato verso le undici. Mi dite quanto costa e come posso pagare?**\n\nA) È un messaggio della pasticceria per confermare il ritiro di una torta.  \nB) È un messaggio di un cliente per cambiare la decorazione di una torta già ordinata.  \nC) È un messaggio della pasticceria per comunicare il prezzo di una torta.  \nD) È un messaggio di un cliente per ordinare una torta di compleanno.\n\n**4. Ciao! Ho visto il tuo annuncio in biblioteca. Io vorrei fare pratica con il francese e posso aiutarti con l’italiano. Ti va di vederci al bar venerdì e parlare mezz’ora in ciascuna lingua?**\n\nA) È una proposta per iscriversi insieme a un corso di francese.  \nB) È una proposta per fare uno scambio linguistico.  \nC) È una richiesta di tradurre un annuncio in francese.  \nD) È una richiesta di consigliare un insegnante di italiano.\n\n**5. Ciao a tutti! Il parcheggio vicino al sentiero sarà chiuso domenica. Per la camminata, invece che al parcheggio vicino al sentiero, ci troviamo davanti al municipio. L’orario resta alle nove. Da lì andremo a piedi all’inizio del sentiero.**\n\nA) È un messaggio che rimanda la camminata a un altro giorno.  \nB) È un messaggio che anticipa l’ora di ritrovo per la camminata.  \nC) È un messaggio che cambia il punto di ritrovo per la camminata.  \nD) È un messaggio che invita a raggiungere direttamente l’inizio del sentiero.\n\n**6. Da lunedì a mercoledì il bus 12 passerà da via Verdi a causa dei lavori in via Roma. La fermata davanti al teatro sarà chiusa. Per salire, usate la fermata provvisoria davanti al mercato.**\n\nA) È un avviso che comunica la sospensione di tutte le corse del bus 12.  \nB) È un avviso che comunica nuovi orari per le corse del bus 12.  \nC) È un avviso che invita a prendere un’altra linea per arrivare al teatro.  \nD) È un avviso che segnala una deviazione temporanea del bus 12.\n\n**7. Buongiorno, il romanzo che ho preso in prestito va restituito martedì, ma sarò fuori città per lavoro. Posso tenerlo fino a venerdì? Se qualcuno lo ha già prenotato, chiederò a mia sorella di riportarlo martedì.**\n\nA) È una richiesta alla biblioteca di tenere un libro qualche giorno in più.  \nB) È una richiesta alla biblioteca di prenotare un libro per venerdì.  \nC) È una richiesta alla biblioteca di verificare se un libro è già stato restituito.  \nD) È una richiesta alla biblioteca di preparare un libro per il ritiro.\n\n**8. Buonasera, sono Marta della piscina. Abbiamo trovato le sue chiavi nello spogliatoio. Le abbiamo messe in una busta con il suo nome. Può passare in segreteria a prenderle domani dopo le dieci.**\n\nA) È un messaggio di una cliente che chiede di cercare le sue chiavi.  \nB) È un messaggio della piscina che indica dove ritirare le chiavi ritrovate.  \nC) È un messaggio della piscina che chiede di riconsegnare le chiavi dello spogliatoio.  \nD) È un messaggio di una cliente che chiede di prestarle le chiavi dello spogliatoio.\n\n**9. Avvisiamo i residenti che venerdì dalle otto a mezzogiorno mancherà l’acqua in tutto il palazzo per una riparazione. Vi invitiamo a riempire qualche bottiglia prima delle otto, se pensate di averne bisogno.**\n\nA) È un avviso che chiede ai residenti di segnalare eventuali perdite d’acqua.  \nB) È un avviso che comunica la fine di una riparazione alle tubature.  \nC) È un avviso che fissa un appuntamento per controllare i rubinetti degli appartamenti.  \nD) È un avviso che informa i residenti di un’interruzione dell’acqua.\n\n**10. Gentile signora Riva, abbiamo ricevuto il suo messaggio sulla lampada che non si accende. Se ci porta la lampada e lo scontrino, possiamo darle subito un altro esemplare dello stesso modello.**\n\nA) È una richiesta del negozio di aspettare che la lampada venga riparata.  \nB) È una conferma del negozio che il prezzo della lampada è stato rimborsato.  \nC) È una proposta del negozio di sostituire la lampada difettosa.  \nD) È una richiesta del negozio di descrivere il problema della lampada."
+  },
+  "answer_slots": {
+    "ANS_S4_ROWS": "| S4.1 | C | «Le confermiamo l’appuntamento di giovedì alle 17». 药店确认的是已经预约好的时间；如需改时间，才要打电话。 |\n| S4.2 | A | «Può lasciare qui le valigie fino alle 20» e «lo mostri al momento del ritiro». 这里可以寄存行李，取回时要出示号码票。 |\n| S4.3 | D | «Vorrei ordinare una torta» e «Buon compleanno, Leo!». 顾客是在订生日蛋糕，并询问价格和付款方式。 |\n| S4.4 | B | «Vorrei fare pratica con il francese e posso aiutarti con l’italiano» e «mezz’ora in ciascuna lingua». 两人各练半小时，互相帮助。 |\n| S4.5 | C | «Invece che al parcheggio vicino al sentiero, ci troviamo davanti al municipio» e «L’orario resta alle nove». 集合地点从步道附近的停车场改到市政厅门口，时间仍为九点。 |\n| S4.6 | D | «Da lunedì a mercoledì il bus 12 passerà da via Verdi» e «fermata provvisoria». 公交临时改道，乘客要到临时站点上车。 |\n| S4.7 | A | «Il romanzo che ho preso in prestito va restituito martedì» e «Posso tenerlo fino a venerdì?». 书已借到，读者想延长借期。 |\n| S4.8 | B | «Abbiamo trovato le sue chiavi» e «Può passare in segreteria a prenderle». 游泳馆已经找到了钥匙，并告知领取地点。 |\n| S4.9 | D | «Venerdì dalle otto a mezzogiorno mancherà l’acqua in tutto il palazzo». mancherà l’acqua 表示这段时间会停水。 |\n| S4.10 | C | «Possiamo darle subito un altro esemplare dello stesso modello». 店家提出给顾客换一盏同型号的灯。 |"
+  },
+  "key": {
+    "S4.1": "C",
+    "S4.2": "A",
+    "S4.3": "D",
+    "S4.4": "B",
+    "S4.5": "C",
+    "S4.6": "D",
+    "S4.7": "A",
+    "S4.8": "B",
+    "S4.9": "D",
+    "S4.10": "C"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "al momento del ritiro",
+      "categoria": "locuzione temporale",
+      "zh": "领取时",
+      "en": "at the time of collection",
+      "esempio": "Lo conservi e lo mostri al momento del ritiro."
+    },
+    {
+      "parola": "fare pratica",
+      "categoria": "locuzione verbale",
+      "zh": "练习",
+      "en": "to practise",
+      "esempio": "Io vorrei fare pratica con il francese e posso aiutarti con l’italiano."
+    },
+    {
+      "parola": "fermata provvisoria",
+      "categoria": "locuzione nominale",
+      "zh": "临时公交站",
+      "en": "temporary bus stop",
+      "esempio": "Per salire, usate la fermata provvisoria davanti al mercato."
+    },
+    {
+      "parola": "scontrino",
+      "categoria": "nome maschile",
+      "zh": "购物小票",
+      "en": "sales receipt",
+      "esempio": "Se ci porta la lampada e lo scontrino, possiamo darle subito un altro esemplare dello stesso modello."
+    }
+  ]
+}
