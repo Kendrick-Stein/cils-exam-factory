@@ -1,0 +1,50 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1A_PROMPT": "Il tuo comune valuta se aprire alcune biblioteche di quartiere anche la domenica, riducendo in cambio l’orario in una mattina feriale. Scrivi un breve saggio in cui analizzi gli effetti della proposta su utenti con esigenze diverse, prendi posizione e indichi come verificare l’utilità del nuovo orario.",
+    "W1B_PROMPT": "In molti condomìni le comunicazioni passano ormai attraverso gruppi di messaggistica. Scrivi un breve saggio in cui discuti quando questi strumenti favoriscono la collaborazione e quando rischiano di escludere alcuni residenti. Sostieni la tua posizione con esempi e proponi un criterio per scegliere il canale adatto.",
+    "W2A_PROMPT": "Hai prenotato a tuo nome una sala del centro civico per un incontro pubblico. Il centro ti ha appena comunicato che la sala non sarà disponibile, mentre i partecipanti hanno già ricevuto l’invito. Scrivi alla segreteria per spiegare il problema, chiedere una soluzione compatibile con le esigenze dell’incontro e indicare entro quando ti occorre una risposta motivando la scadenza.",
+    "W2B_PROMPT": "Stai frequentando un corso serale presso un istituto di formazione. Per una temporanea modifica dei turni di lavoro non potrai sostenere la prova finale nella data prevista. Scrivi alla coordinatrice del corso per spiegare la situazione, chiedere una modalità di recupero e precisare quali impegni puoi assumerti."
+  },
+  "answer_slots": {
+    "MODEL_W1A": "La proposta di aprire le biblioteche di quartiere la domenica pone una questione di accesso ai servizi. Chi lavora tutta la settimana o condivide una stanza rumorosa avrebbe finalmente a disposizione un luogo tranquillo per leggere e studiare. Per chi frequenta la biblioteca al mattino, invece, rinunciare a una fascia feriale potrebbe significare perdere l’unico orario compatibile con i propri impegni.\n\nSarei favorevole a una sperimentazione di tre mesi, a condizione che ogni sede scelga la mattina da ridurre dopo aver consultato gli utenti abituali. In un quartiere frequentato da genitori con bambini piccoli, per esempio, il mercoledì potrebbe risultare più utile del lunedì. Andrebbe inoltre garantito un turno sostenibile per il personale.\n\nPer valutare l’esito della prova, il comune dovrebbe rilevare le presenze nelle fasce interessate e chiedere ai visitatori domenicali se avrebbero potuto recarsi in biblioteca in altri giorni. Una breve indagine tra gli utenti della mattina soppressa aiuterebbe a capire quanti abbiano trovato un orario alternativo. Solo così il comune potrebbe stabilire a chi giova davvero il cambiamento.",
+    "MODEL_W1A_PHRASES": "«a condizione che ogni sede scelga»（用虚拟式提出支持方案的前提）；«rilevare le presenze nelle fasce interessate»（用可观测的指标说明如何评估试行效果）。",
+    "MODEL_W1B": "Nel mio condominio, quando si è guastato il cancello, un messaggio ha permesso di avvisare in pochi minuti chi stava per rientrare. La stessa rapidità può creare difficoltà quando una conversazione riguarda spese comuni: chi legge soltanto a fine giornata trova decine di interventi e fatica a capire quali proposte siano ancora in discussione.\n\nIl problema diventa più serio per chi non usa lo smartphone o ha bisogno di tempo per esaminare un preventivo. Se l’amministratore tratta il silenzio nel gruppo come un assenso, la comodità di alcuni finisce per limitare la partecipazione degli altri. Anche chi è iscritto alla chat può perdere un’informazione importante in mezzo a scambi di poco conto.\n\nSceglierei quindi il canale in base alle conseguenze della comunicazione. Per segnalare un guasto o coordinare un piccolo aiuto tra vicini, la chat è pratica. Quando occorre prendere una decisione che impegna tutti, l’amministratore dovrebbe inviare i documenti attraverso il recapito concordato con ciascun residente e indicare un termine per le osservazioni. Ognuno avrebbe così la possibilità di intervenire.",
+    "MODEL_W1B_PHRASES": "«tratta il silenzio nel gruppo come un assenso»（指出把沉默视为同意的风险）；«in base alle conseguenze della comunicazione»（按沟通事项的影响提出选择渠道的标准）。",
+    "MODEL_W2A": "Gentile Segreteria,\n\nVi scrivo in merito alla prenotazione a mio nome della sala del centro civico per l’incontro pubblico di sabato alle 17. Ho ricevuto la comunicazione di indisponibilità quando gli inviti erano già stati inviati ai partecipanti.\n\nVi chiedo se sia possibile assegnarci, allo stesso orario, un’altra sala accessibile a persone con mobilità ridotta e dotata di almeno trenta posti. Se il centro non dispone di uno spazio idoneo, vi sarei grata se poteste indicarmi una struttura comunale nelle vicinanze.\n\nAvrei bisogno di un riscontro entro giovedì a mezzogiorno, così da poter comunicare per tempo il nuovo indirizzo a tutti gli iscritti.\n\nCordiali saluti,\n\nElena Riva",
+    "MODEL_W2A_PHRASES": "«Vi chiedo se sia possibile assegnarci»（礼貌请求对方安排替代场地）；«entro giovedì a mezzogiorno, così da poter comunicare per tempo»（明确回复期限，并交代原因）。",
+    "MODEL_W2B": "Gentile coordinatrice,\n\nLe scrivo in merito alla prova finale del corso serale di contabilità, prevista per il 18 giugno. Il mio datore di lavoro mi ha assegnato un turno straordinario proprio quella sera e, data la temporanea riduzione del personale, non mi è stato possibile concordare uno scambio con un collega.\n\nLe chiedo se potrei sostenere la prova in una sessione di recupero. Dalla settimana successiva posso rendermi disponibile anche al mattino, compatibilmente con gli orari della commissione. Mi impegno a consegnare l’esercitazione conclusiva entro la scadenza originaria e, qualora fosse necessario, posso trasmettere un’attestazione del turno di lavoro.\n\nLa ringrazio per l’attenzione.\n\nCordiali saluti,\n\nLuca Ferri",
+    "MODEL_W2B_PHRASES": "«compatibilmente con gli orari della commissione»（说明个人可配合考委会的时间）；«qualora fosse necessario, posso trasmettere un’attestazione»（用正式的条件表达说明可提交证明）。"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "a condizione che",
+      "categoria": "locuzione congiuntiva",
+      "zh": "条件是，只要（后接虚拟式）",
+      "en": "provided that",
+      "esempio": "Sarei favorevole a una sperimentazione di tre mesi, a condizione che ogni sede scelga la mattina da ridurre dopo aver consultato gli utenti abituali."
+    },
+    {
+      "parola": "scambi di poco conto",
+      "categoria": "espressione nominale",
+      "zh": "无关紧要的交流",
+      "en": "inconsequential exchanges",
+      "esempio": "Anche chi è iscritto alla chat può perdere un’informazione importante in mezzo a scambi di poco conto."
+    },
+    {
+      "parola": "avere bisogno di un riscontro",
+      "categoria": "espressione verbale",
+      "zh": "需要得到回复",
+      "en": "to need a response",
+      "esempio": "Avrei bisogno di un riscontro entro giovedì a mezzogiorno, così da poter comunicare per tempo il nuovo indirizzo a tutti gli iscritti."
+    },
+    {
+      "parola": "compatibilmente con",
+      "categoria": "locuzione prepositiva",
+      "zh": "在与……相协调的前提下",
+      "en": "subject to",
+      "esempio": "Dalla settimana successiva posso rendermi disponibile anche al mattino, compatibilmente con gli orari della commissione."
+    }
+  ]
+}

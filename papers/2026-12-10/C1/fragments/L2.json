@@ -1,0 +1,57 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "Abilitazione alla professione di guida turistica — Requisiti di ammissione e svolgimento dell’esame",
+    "T2_TEXT": "**Articolo 2 — Requisiti per l’ammissione**\n\n1. Ai fini dell’ammissione all’esame, i requisiti indicati di seguito devono essere posseduti alla data di scadenza del termine fissato dal bando per la presentazione delle domande.\n\n   a) È ammesso chi ha la cittadinanza italiana o quella di un altro Stato membro dell’Unione europea. Per chi ha la cittadinanza di uno Stato non appartenente all’Unione europea è richiesto il rispetto delle disposizioni vigenti in materia di immigrazione e di lavoro, fatti salvi eventuali accordi internazionali in materia.\n\n   b) Il candidato deve avere raggiunto la maggiore età.\n\n   c) È richiesto il godimento dei diritti civili e politici.\n\n   d) Costituiscono causa di esclusione la condanna passata in giudicato e l’applicazione della pena su richiesta delle parti, quando riguardano un reato doloso per il quale la legge prevede la reclusione o l’arresto.\n\n   e) Sono altresì ostative le condanne, anche non definitive, e l’applicazione della pena su richiesta delle parti per reati commessi con abuso di una professione, arte, industria, commercio o mestiere, oppure con violazione dei doveri inerenti a tali attività. La disposizione riguarda i reati che comportano l’interdizione o la sospensione dall’attività ai sensi degli articoli 31 e 35 del Codice penale.\n\n   f) Il requisito di studio è soddisfatto dal diploma di istruzione secondaria di secondo grado o da altro diploma dichiarato equipollente o equivalente dalle autorità competenti. In alternativa è sufficiente una laurea triennale, specialistica, magistrale o del vecchio ordinamento.\n\n2. Per il candidato privo della cittadinanza italiana e che non sia titolare dello status di rifugiato o di protezione sussidiaria, il godimento dei diritti civili e politici è riferito al Paese di cittadinanza.\n\n3. L’ammissione dei candidati alle prove d’esame avviene con riserva.\n\n**Articolo 3 — Prove d’esame**\n\n1. L’esame è diretto ad accertare la professionalità del candidato ai fini dell’abilitazione all’esercizio della professione di guida turistica.\n\n2. L’esame si articola in tre prove, rispettivamente scritta, orale e tecnico-pratica. Per ciascuna prova il punteggio massimo è di 40 punti. La soglia di superamento è fissata a 25 punti per ciascuna prova.\n\n3. La prova scritta si svolge in lingua italiana e prevede quesiti a risposta multipla. Le materie sono storia dell’arte, geografia, storia, archeologia, diritto del turismo, accessibilità e inclusività dell’offerta turistica, nonché disciplina dei beni culturali e del paesaggio.\n\n4. L’accesso sia alla prova orale sia alla prova tecnico-pratica è subordinato al conseguimento di almeno 25 punti nella prova scritta.\n\n5. La prova orale valuta la capacità di comunicazione, la conoscenza delle materie e il livello di approfondimento dei contenuti. A tal fine si svolge un colloquio in italiano sulle materie già oggetto della prova scritta. Nel corso dell’orale si verifica inoltre che la conoscenza della lingua straniera indicata dal candidato all’atto della presentazione della domanda raggiunga almeno il livello B2.\n\n6. La prova tecnico-pratica consiste nella simulazione di una visita guidata, da svolgere in italiano e nella lingua straniera prescelta. Sono valutate le competenze pratiche del candidato, la capacità di condurre una visita e quella di fornire informazioni pertinenti.\n\n7. Il conseguimento dell’abilitazione è subordinato al superamento di tutte le prove previste.\n\n8. Per lo svolgimento della prova scritta si utilizzano esclusivamente strumenti informatici e piattaforme digitali. La prova può tenersi anche in sedi decentrate ed essere articolata in più sessioni successive, non contestuali. In ogni caso devono essere assicurate la trasparenza e l’omogeneità delle prove somministrate, così da garantire a tutti i partecipanti il medesimo grado di selettività.",
+    "L2_ITEMS": "1. Un requisito mancante alla scadenza del bando può essere acquisito in tempo utile per l’ammissione purché sia posseduto il giorno della prima prova. — Vero ○ Falso ○\n2. La cittadinanza di uno Stato esterno all’Unione europea è compatibile con l’ammissione all’esame. — Vero ○ Falso ○\n3. Avere raggiunto la maggiore età non basta a soddisfare i requisiti relativi all’età e ai diritti se il candidato non gode dei diritti politici. — Vero ○ Falso ○\n4. Ai fini della lettera d), una condanna per un reato doloso punibile con la reclusione è ostativa anche se non è passata in giudicato. — Vero ○ Falso ○\n5. Una condanna non definitiva può essere ostativa se riguarda un reato commesso con abuso di una professione che comporta la sospensione dall’attività ai sensi delle norme richiamate. — Vero ○ Falso ○\n6. Il candidato in possesso di una laurea triennale deve far valere anche un diploma di scuola secondaria di secondo grado per soddisfare il requisito di studio. — Vero ○ Falso ○\n7. Per un cittadino di un altro Stato dell’Unione europea, privo sia della cittadinanza italiana sia dello status di rifugiato o di protezione sussidiaria, conta il godimento dei diritti civili e politici nel Paese di cittadinanza. — Vero ○ Falso ○\n8. L’ammissione alle prove ha carattere definitivo. — Vero ○ Falso ○\n9. Un punteggio di 25 su 40 è sufficiente per superare ciascuna delle tre prove. — Vero ○ Falso ○\n10. L’accessibilità dell’offerta turistica viene trattata nel colloquio ma è esclusa dalle materie dello scritto. — Vero ○ Falso ○\n11. Un candidato che ottiene 24 punti allo scritto non può accedere a nessuna delle altre due prove. — Vero ○ Falso ○\n12. Il candidato può attendere l’esito dello scritto prima di indicare la lingua straniera da sottoporre a verifica all’orale. — Vero ○ Falso ○\n13. Nella simulazione della visita guidata il candidato deve usare sia l’italiano sia la lingua straniera prescelta. — Vero ○ Falso ○\n14. Se la prova scritta si svolge in più sedi, per garantire lo stesso grado di selettività le sessioni devono tenersi in contemporanea. — Vero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | F / Falso | «alla data di scadenza del termine»。须在报名截止日具备资格，之后补足无效。 |\n| L2.2 | V / Vero | «Per chi ha la cittadinanza di uno Stato non appartenente all’Unione europea è richiesto il rispetto delle disposizioni vigenti»。非欧盟国籍者符合移民和劳动规定即可满足该项要求，相关国际协定仍适用。 |\n| L2.3 | V / Vero | «deve avere raggiunto la maggiore età»；«il godimento dei diritti civili e politici»。成年与享有公民及政治权利是两项独立要求。 |\n| L2.4 | F / Falso | «la condanna passata in giudicato»。就 d 项的判决而言，须已生效。 |\n| L2.5 | V / Vero | «le condanne, anche non definitive»；«la sospensione dall’attività»。因滥用职业而实施的犯罪若依法导致停业，未生效判决也可构成排除事由。 |\n| L2.6 | F / Falso | «In alternativa è sufficiente una laurea triennale»。三年制大学学位可单独满足学历要求。 |\n| L2.7 | V / Vero | «è riferito al Paese di cittadinanza»。符合题述条件的其他欧盟国家公民，其权利状况按国籍国认定。 |\n| L2.8 | F / Falso | «avviene con riserva»。获准参加考试时仍保留资格审查的余地。 |\n| L2.9 | V / Vero | «il punteggio massimo è di 40 punti»；«a 25 punti per ciascuna prova»。三项考试均为满分 40 分，25 分即通过。 |\n| L2.10 | F / Falso | «accessibilità e inclusività dell’offerta turistica»。旅游服务的无障碍性明确列入笔试科目。 |\n| L2.11 | V / Vero | «sia alla prova orale sia alla prova tecnico-pratica»；«almeno 25 punti nella prova scritta»。笔试 24 分，两项后续考试均不能参加。 |\n| L2.12 | F / Falso | «all’atto della presentazione della domanda»。外语须在提交申请时选定。 |\n| L2.13 | V / Vero | «da svolgere in italiano e nella lingua straniera prescelta»。模拟导览须使用两种语言。 |\n| L2.14 | F / Falso | «più sessioni successive, non contestuali»。允许分批举行，同等选拔标准并不要求同时开考。 |"
+  },
+  "key": {
+    "L2.1": "F || Falso",
+    "L2.2": "V || Vero",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "V || Vero",
+    "L2.6": "F || Falso",
+    "L2.7": "V || Vero",
+    "L2.8": "F || Falso",
+    "L2.9": "V || Vero",
+    "L2.10": "F || Falso",
+    "L2.11": "V || Vero",
+    "L2.12": "F || Falso",
+    "L2.13": "V || Vero",
+    "L2.14": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "fatti salvi",
+      "categoria": "locuzione prepositiva",
+      "zh": "在不影响……效力的前提下",
+      "en": "without prejudice to",
+      "esempio": "Il nuovo regolamento si applica a tutti gli iscritti, fatti salvi i diritti già acquisiti."
+    },
+    {
+      "parola": "condanna passata in giudicato",
+      "categoria": "locuzione nominale",
+      "zh": "已发生法律效力的有罪判决",
+      "en": "final criminal conviction",
+      "esempio": "Il giudice ha richiamato una condanna passata in giudicato nel motivare la propria decisione."
+    },
+    {
+      "parola": "con riserva",
+      "categoria": "locuzione avverbiale",
+      "zh": "有条件地，保留进一步核查",
+      "en": "provisionally, subject to verification",
+      "esempio": "La segreteria ha accettato l’iscrizione con riserva in attesa del certificato."
+    },
+    {
+      "parola": "è subordinato al conseguimento di",
+      "categoria": "costruzione verbale",
+      "zh": "以取得……为条件",
+      "en": "is conditional on obtaining",
+      "esempio": "Il rilascio dell’attestato è subordinato al conseguimento di un punteggio minimo nella verifica finale."
+    }
+  ]
+}

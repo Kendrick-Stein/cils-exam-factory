@@ -1,0 +1,56 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "La cultura nel potere delle nazioni",
+    "S1_TEXT_WITH_GAPS": "Per ogni spazio inserisci una sola parola.\n\nLa forza di un paese si misura, __fra (0)__ l’altro, dalla sua capacità di attrarre. Un tempo contavano, per un verso, le risorse produttive e, per l’__(1)__, le alleanze militari. Oggi, fermo __(2)__ che questi fattori conservano un peso, il quadro sarebbe incompleto se si trascurasse la cultura. Conviene osservare come viaggiano le opere, non foss’altro __(3)__ per capire quali pubblici riescano a raggiungere.\n\nA mano a __(4)__ che la circolazione delle immagini accelera, l’arte di raccontarsi acquista importanza. Nella misura __(5)__ cui suscita curiosità, un racconto può arrivare lontano senza imporre una scelta. A prescindere __(6)__ fatto che il pubblico conosca la lingua, resta possibile riconoscere un gesto. Non stupisce, __(7)__ resto, che certi riferimenti attraversino le frontiere.\n\nPer la Corea del Sud non si può fare a __(8)__ di citare il cinema e la moda. Il successo è andato di pari __(9)__ con gli investimenti pubblici destinati a promuovere quelle opere, al __(10)__ che nell’immaginario di ascoltatori lontani una canzone può ormai evocare un intero paese. Alla luce __(11)__ questi risultati, si riconosce un ruolo alla diplomazia culturale.\n\nQuanto __(12)__ Giappone, è grazie __(13)__ cultura che la sua immagine è cambiata. Basti pensare al sushi, tanto __(14)__ fare un esempio, oppure al passaggio dai manga __(15)__ cerimonia del tè. Sta di __(16)__ che anche i gesti quotidiani alimentano questa influenza.\n\nL’arte e la musica italiane parlano già al mondo, anche a chi non ne conosce la storia per filo e per __(17)__. Che cosa ne sarebbe del nostro modo di vivere, a __(18)__ andare, se perdesse la capacità di incuriosire? In fin __(19)__ conti, la cultura orienta chi la produce e chi la incontra, ragion per __(20)__ è una forma di potere."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | altro | S1.11 | di |\n| S1.2 | restando | S1.12 | al |\n| S1.3 | che | S1.13 | alla |\n| S1.4 | mano | S1.14 | per |\n| S1.5 | in | S1.15 | alla |\n| S1.6 | dal | S1.16 | fatto |\n| S1.7 | del | S1.17 | segno |\n| S1.8 | meno | S1.18 | lungo |\n| S1.9 | passo | S1.19 | dei |\n| S1.10 | punto | S1.20 | cui |",
+    "ANS_S1_NOTES": "**S1.1** «Per l’altro» riprende «per un verso» e introduce il secondo criterio di confronto. 一方面……另一方面……。\n\n**S1.2** «fermo restando che». 承认前提后转入主张。\n\n**S1.3** «non foss’altro che per». 引出至少一个足以成立的理由。\n\n**S1.4** «a mano a mano che». 表示渐进变化。\n\n**S1.5** «nella misura in cui». 引出发挥影响的条件。\n\n**S1.6** «a prescindere dal fatto che». 表示不受该条件影响。\n\n**S1.7** «del resto». 承接上文并补充说明，相当于“况且”。\n\n**S1.8** La locuzione «non poter fare a meno di» indica che è inevitabile citare questi esempi. 不能不提。\n\n**S1.9** «di pari passo con». 表示同步发展。\n\n**S1.10** «al punto che». 引出达到的结果。\n\n**S1.11** «alla luce di questi risultati». 固定搭配 «alla luce di» 意为“根据……”。\n\n**S1.12** «quanto al Giappone». 引入新的论题。\n\n**S1.13** «grazie alla cultura». 引出促成变化的因素。\n\n**S1.14** «tanto per fare un esempio». 引出例子。\n\n**S1.15** «dai manga alla cerimonia». 标记范围的终点。\n\n**S1.16** «Sta di fatto che» introduce un dato che vale a prescindere dal peso attribuito alla tecnologia. 事实是。\n\n**S1.17** «per filo e per segno». 意为“详详细细地”。\n\n**S1.18** «a lungo andare». 表示长时间积累的后果。\n\n**S1.19** «in fin dei conti». 引出最终判断。\n\n**S1.20** La locuzione «ragion per cui» introduce la conclusione che deriva dalla capacità della cultura di orientare. 因此。"
+  },
+  "key": {
+    "S1.1": "altro",
+    "S1.2": "restando",
+    "S1.3": "che",
+    "S1.4": "mano",
+    "S1.5": "in",
+    "S1.6": "dal",
+    "S1.7": "del",
+    "S1.8": "meno",
+    "S1.9": "passo",
+    "S1.10": "punto",
+    "S1.11": "di",
+    "S1.12": "al",
+    "S1.13": "alla",
+    "S1.14": "per",
+    "S1.15": "alla",
+    "S1.16": "fatto",
+    "S1.17": "segno",
+    "S1.18": "lungo",
+    "S1.19": "dei",
+    "S1.20": "cui"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "fermo restando che",
+      "categoria": "locuzione",
+      "zh": "在承认……的前提下",
+      "en": "provided that",
+      "esempio": "Possiamo fissare la data, fermo restando che occorre verificare la sala."
+    },
+    {
+      "parola": "di pari passo",
+      "categoria": "locuzione",
+      "zh": "同步地",
+      "en": "in step",
+      "esempio": "La domanda è cresciuta di pari passo con l’offerta."
+    },
+    {
+      "parola": "in fin dei conti",
+      "categoria": "locuzione",
+      "zh": "归根结底",
+      "en": "after all",
+      "esempio": "In fin dei conti abbiamo trovato una soluzione condivisa."
+    }
+  ]
+}

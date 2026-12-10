@@ -1,0 +1,56 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "Una stretta di mano",
+    "S2_TEXT_WITH_GAPS": "Ieri mattina Carlo Nobis *(litigare)* __litigò (0)__ con Betti, figlio di un carbonaio. Aveva torto e non riusciva più a *(ribattere)* __(1)__ a Betti. Chiamò straccione il padre di Betti. Al suo posto, Garrone non avrebbe mai *(dire)* __(2)__ quella parola. Betti *(arrossire, al passato remoto)* __(3)__ di colpo, poi tacque. Una volta *(rientrare)* __(4)__ a casa, il bambino raccontò tutto al padre.\n\nIl carbonaio si presentò alla lezione per protestare. Sulla soglia, il padre di Carlo udì il proprio nome. Entrò senza aver ancora *(togliere)* __(5)__ del tutto il mantello al figlio. Il maestro gli spiegò che Carlo aveva *(insultare)* __(6)__ il padre di Betti.\n\n«Possibile che proprio tu *(pronunciare)* __(7)__ quelle parole poco fa?» Carlo tacque a testa bassa. Il padre lo *(prendere, al passato remoto)* __(8)__ per un braccio, lo avvicinò a Betti e pretese che Carlo gli *(chiedere)* __(9)__ scusa allora stesso. Il carbonaio cercò di *(intervenire)* __(10)__, invano.\n\n«Carlo, ascolta e *(ripetere, all’imperativo)* __(11)__ con me. Ti chiedo scusa per aver *(offendere)* __(12)__ tuo padre. Il mio è onorato di stringere la mano a tuo padre». Carlo ripeté con gli occhi *(abbassare)* __(13)__. Il signore porse la mano al carbonaio. Appena gliela ebbe *(stringere)* __(14)__ con forza, il carbonaio spinse suo figlio fra le braccia di Carlo.\n\n«Chiedo che da ora i ragazzi *(stare)* __(15)__ vicini». Il maestro indicò il banco di Carlo e li fece *(sedere)* __(16)__. Il signore uscì. Il carbonaio esitò, come se avesse *(volere)* __(17)__ parlare e all’ultimo momento ci avesse ripensato. Sfiorò la fronte di Carlo e sparì dopo essersi *(voltare)* __(18)__ sulla soglia.\n\n«Ragazzi, vorrei che nessuno di voi avesse già *(dimenticare)* __(19)__ ciò che avete appena *(vedere)* __(20)__. È la lezione più bella dell’anno», concluse il maestro."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | ribattere | Infinito presente | S2.11 | ripeti | Imperativo |\n| S2.2 | detto | Participio passato | S2.12 | offeso | Participio passato |\n| S2.3 | arrossì | Passato remoto | S2.13 | abbassati | Participio passato |\n| S2.4 | rientrato | Participio passato | S2.14 | stretta | Participio passato |\n| S2.5 | tolto | Participio passato | S2.15 | stiano | Congiuntivo presente |\n| S2.6 | insultato | Participio passato | S2.16 | sedere | Infinito presente |\n| S2.7 | abbia pronunciato | Congiuntivo passato | S2.17 | voluto | Participio passato |\n| S2.8 | prese | Passato remoto | S2.18 | voltato | Participio passato |\n| S2.9 | chiedesse | Congiuntivo imperfetto | S2.19 | dimenticato | Participio passato |\n| S2.10 | intervenire | Infinito presente | S2.20 | visto | Participio passato |",
+    "ANS_S2_NOTES": "**S2.1** — `riuscire a` 后接不定式，`a Betti` 已点明反驳的对象。\n\n**S2.2** — «non avrebbe mai»：助动词已给出，填过去分词构成过去条件式。\n\n**S2.3** — «di colpo, poi tacque»：两件事先后发生，叙事用远过去时第三人称单数。\n\n**S2.4** — «Una volta … a casa, il bambino»：回家先于讲述，过去分词与阳性单数主语一致。\n\n**S2.5** — `senza aver ancora` 后接过去分词，`togliere` 的不规则过去分词是 `tolto`。\n\n**S2.6** — «Carlo aveva»：助动词 `aveva` 加过去分词构成愈过去时。\n\n**S2.7** — «Possibile che … poco fa?»：刚刚发生的动作先于表示怀疑的主句，使用过去虚拟式。\n\n**S2.8** — «pre- … per un braccio, lo spinse»：按给定首音节和相邻叙事动词填远过去时。\n\n**S2.9** — «pretese che Carlo … scusa allora stesso»：过去的命令指向当时紧接着的动作，用虚拟式未完成过去时第三人称单数。\n\n**S2.10** — «cercò di»：`cercare di` 后接不定式。\n\n**S2.11** — `ascolta` 和 `ripeti` 是对卡洛发出的两个并列指令，用 `tu` 的肯定命令式。\n\n**S2.12** — «per aver … tuo padre»：`aver` 加过去分词构成过去不定式，表示道歉前的冒犯。\n\n**S2.13** — «con gli occhi»：作形容词用的过去分词与阳性复数名词 `occhi` 一致。\n\n**S2.14** — «Appena gliela ebbe … con forza»：`ebbe` 加过去分词构成先过去时，分词与 `gliela` 中指代 `la mano` 的阴性单数宾语一致。\n\n**S2.15** — «Chiedo che da ora i ragazzi»：当下的请求从此刻起生效，用虚拟式现在时第三人称复数。\n\n**S2.16** — «li fece»：使役结构 `fare` 后接不定式。\n\n**S2.17** — `come se avesse` 后填过去分词 `voluto`，与 `avesse` 构成愈过去虚拟式，表示先前想开口的假想。\n\n**S2.18** — «il carbonaio … dopo essersi»：`essersi` 加过去分词构成过去不定式，分词与阳性单数主语一致。\n\n**S2.19** — «avesse già …»：愈过去虚拟式的助动词已给出，应补过去分词。\n\n**S2.20** — «avete appena»：助动词已给出，填 `vedere` 的不规则过去分词。"
+  },
+  "key": {
+    "S2.1": "ribattere",
+    "S2.2": "detto",
+    "S2.3": "arrossì",
+    "S2.4": "rientrato",
+    "S2.5": "tolto",
+    "S2.6": "insultato",
+    "S2.7": "abbia pronunciato",
+    "S2.8": "prese",
+    "S2.9": "chiedesse",
+    "S2.10": "intervenire",
+    "S2.11": "ripeti",
+    "S2.12": "offeso",
+    "S2.13": "abbassati",
+    "S2.14": "stretta",
+    "S2.15": "stiano",
+    "S2.16": "sedere",
+    "S2.17": "voluto",
+    "S2.18": "voltato",
+    "S2.19": "dimenticato",
+    "S2.20": "visto"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "a testa bassa",
+      "categoria": "locuzione avverbiale",
+      "zh": "低着头",
+      "en": "with one's head down",
+      "esempio": "Marta attraversò il corridoio a testa bassa dopo il rimprovero."
+    },
+    {
+      "parola": "stringere la mano",
+      "categoria": "locuzione verbale",
+      "zh": "与人握手",
+      "en": "to shake someone's hand",
+      "esempio": "Prima della partita, Elena si avvicinò all’avversaria per stringerle la mano."
+    },
+    {
+      "parola": "fra le braccia",
+      "categoria": "locuzione preposizionale",
+      "zh": "在怀里；到怀里",
+      "en": "in or into someone's arms",
+      "esempio": "Al suo ritorno, il nipotino le corse fra le braccia."
+    }
+  ]
+}

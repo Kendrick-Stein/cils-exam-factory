@@ -1,0 +1,62 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "Un nematode in orbita per studiare la microgravità",
+    "S3_TEXT_WITH_GAPS": "La microgravità mette a __prova (0)__ il corpo umano. Per __(1)__ gli effetti sul fisico, gli astronauti si allenano prima, durante e dopo il volo. Per studiare gli effetti in altri organismi, i ricercatori fanno __(2)__ a modelli biologici. Tra questi c’è il nematode *Caenorhabditis elegans*, lungo un millimetro, che __(3)__ con l’uomo molti geni e vie biologiche.\n\nL’11 aprile alcuni esemplari sono partiti alla __(4)__ della Stazione spaziale internazionale. Un braccio robotico __(5)__ il Petri Pod all’esterno della stazione, dove resterà circa quindici settimane. Il laboratorio autonomo pesa tre chili e misura 10×10×30 centimetri. Oltre a __(6)__ acqua e cibo ai vermi, mantiene temperatura, pressione e composizione dell’aria entro __(7)__ adeguati. Piccole fotocamere consentono il monitoraggio a __(8)__ di centinaia di chilometri, inviando a Terra immagini a fluorescenza e in luce bianca.\n\nLa microgravità __(9)__ sui muscoli, sulle ossa, sui fluidi corporei e sul sistema nervoso. La trasparenza del verme rende __(10)__ l’osservazione delle strutture interne durante il ciclo vitale. In voli precedenti questi nematodi hanno portato a __(11)__ interi cicli vitali. Le variazioni del metabolismo e delle vie molecolari legate ai muscoli __(12)__ in parte quelle osservate negli astronauti. È emersa anche l’ipotesi che lo scarso contatto con l’ambiente possa __(13)__ all’insorgenza di alterazioni neuromuscolari. Le variazioni che interessano dopamina e calcio sono un __(14)__ per __(15)__ gli effetti della microgravità da quelli dell’isolamento sensoriale.",
+    "S3_OPT0_A": "prova",
+    "S3_OPT0_B": "fuoco",
+    "S3_OPT0_C": "punto",
+    "S3_OPT0_D": "disagio",
+    "S3_OPTION_ROWS": "| 1. | accentuare | attenuare | assecondare | prolungare |\n| 2. | cenno | fronte | capo | ricorso |\n| 3. | scambia | trasmette | condivide | combina |\n| 4. | volta | ricerca | guida | presenza |\n| 5. | ricaverà | circoscriverà | collocherà | disterà |\n| 6. | conservare | fornire | ricavare | attingere |\n| 7. | ritmi | scarti | traguardi | limiti |\n| 8. | distanza | turno | bordo | ritroso |\n| 9. | verte | incide | fa leva | si fonda |\n| 10. | superflua | obbligatoria | agevole | comprovata |\n| 11. | termine | regime | riparo | confronto |\n| 12. | quantificano | prescrivono | ereditano | ricalcano |\n| 13. | assistere | concorrere | sottostare | ritardare |\n| 14. | verdetto | movente | pretesto | indizio |\n| 15. | distinguere | scambiare | dedurre | far discendere |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | «gli effetti sul fisico»、«si allenano» — 训练是为了减轻影响。 |\n| S3.2 | D | «studiare gli effetti in altri organismi» — *fare ricorso a* 表示借助生物模型开展研究。 |\n| S3.3 | C | «con l’uomo molti geni» — *condividere con* 表示具有共同的基因。 |\n| S3.4 | A | «sono partiti alla … della Stazione» — *alla volta di* 表示前往。 |\n| S3.5 | C | «all’esterno della stazione, dove resterà» — 机械臂把设备放置在站外。 |\n| S3.6 | B | «acqua e cibo ai vermi» — *fornire qualcosa a qualcuno* 表示向某个对象提供所需物品。 |\n| S3.7 | D | «mantiene temperatura, pressione e composizione dell’aria entro … adeguati» — *entro limiti* 表示维持在一定范围内。 |\n| S3.8 | A | «a … di centinaia di chilometri» — *a distanza di* 表示相隔多远。 |\n| S3.9 | B | «sui muscoli, sulle ossa, sui fluidi corporei» — *incidere su* 表示对这些身体部位和体液产生影响。 |\n| S3.10 | C | «la trasparenza del verme»、«l’osservazione delle strutture interne» — 虫体透明，内部结构容易观察。 |\n| S3.11 | A | «hanno portato a … interi cicli vitali» — *portare a termine* 表示完成。 |\n| S3.12 | D | «in parte quelle osservate negli astronauti» — *ricalcare* 表示变化与宇航员身上的变化部分相似。 |\n| S3.13 | B | «possa … all’insorgenza di alterazioni» — *concorrere a* 表示促成。 |\n| S3.14 | D | «È emersa anche l’ipotesi»、«Le variazioni che interessano dopamina e calcio» — 这些变化为假设提供线索。 |\n| S3.15 | A | «gli effetti della microgravità da quelli dell’isolamento sensoriale» — *distinguere X da Y* 表示区分两类影响。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "D",
+    "S3.3": "C",
+    "S3.4": "A",
+    "S3.5": "C",
+    "S3.6": "B",
+    "S3.7": "D",
+    "S3.8": "A",
+    "S3.9": "B",
+    "S3.10": "C",
+    "S3.11": "A",
+    "S3.12": "D",
+    "S3.13": "B",
+    "S3.14": "D",
+    "S3.15": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "fare ricorso a",
+      "categoria": "locuzione verbale",
+      "zh": "借助；诉诸",
+      "en": "to make use of; to resort to",
+      "esempio": "Per datare le fotografie, l’archivista ha fatto ricorso ai registri comunali."
+    },
+    {
+      "parola": "alla volta di",
+      "categoria": "locuzione prepositiva",
+      "zh": "朝……出发；前往",
+      "en": "bound for; heading toward",
+      "esempio": "Prima dell’alba, il traghetto è salpato alla volta di Procida."
+    },
+    {
+      "parola": "portare a termine",
+      "categoria": "locuzione verbale",
+      "zh": "完成；做完",
+      "en": "to complete; to see through",
+      "esempio": "La restauratrice ha portato a termine il lavoro prima della riapertura del teatro."
+    },
+    {
+      "parola": "concorrere all’insorgenza di",
+      "categoria": "costruzione verbale",
+      "zh": "促成……的出现",
+      "en": "to contribute to the onset of",
+      "esempio": "Gli investigatori hanno valutato se più guasti potessero concorrere all’insorgenza del problema."
+    }
+  ]
+}

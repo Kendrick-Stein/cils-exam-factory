@@ -1,0 +1,59 @@
+{
+  "prova": "L3",
+  "slots": {
+    "T3_TITLE": "Il primo calcio di Pinocchio\n\nNella tabella accanto ai brani annota il numero d’ordine di ciascuna parte. Sul foglio delle risposte riporta lo stesso ordine scrivendo una lettera per posizione.",
+    "T3_PART_A": "La casa di Geppetto era una stanzetta a pianterreno, rischiarata appena da un sottoscala. A occuparla bastavano una sedia malandata, un letto scomodo e un tavolino tutto sciupato.",
+    "T3_PART_B": "Quegli occhi, appena usciti di sotto agli arnesi, si mossero. Con meraviglia Geppetto si accorse che si erano voltati verso di lui e ora lo fissavano senza tregua.",
+    "T3_PART_C": "La bocca, prima ancora d’essere compiuta, scoppiò a ridere di lui. Geppetto le intimò di smetterla. Poiché il riso continuava, ripeté l’ordine a gran voce, stavolta con tono minaccioso.",
+    "T3_PART_D": "In quella stanza Geppetto, appena entrato, prese gli arnesi e mise mano al pezzo di legno. Prima di mettersi a intagliare sul serio volle dare un nome al burattino.",
+    "T3_PART_E": "Dalle spalle passò allo stomaco, poi alle braccia e infine alle mani. Aveva appena finito quelle mani quando si sentì portar via dal capo la sua parrucca gialla.",
+    "T3_PART_F": "Deciso il nome, Geppetto si mise a intagliare di buon impegno. Dal legno cavò dapprima i capelli, sotto i capelli la fronte e, da ultimo, gli occhi.",
+    "T3_PART_G": "Quella beffa gli mise addosso una tristezza mai provata. Rimproverò a Pinocchio di mancare di rispetto a suo padre prima ancora d’essere finito e si asciugò una lacrima.",
+    "T3_PART_H": "A quella domanda seguì il silenzio. Geppetto passò dunque al naso, che, appena intagliato, prese ad allungarsi e nel giro di pochi minuti parve non dovesse finire mai.",
+    "T3_PART_I": "Per mettere un freno a quella crescita, Geppetto si affannò a spuntare il naso. A ogni taglio quello si faceva più lungo. Geppetto passò allora a scolpire la bocca.",
+    "T3_PART_J": "A quel calcio Geppetto disse fra sé che se l’era meritato. Avrebbe dovuto pensarci prima di mettersi a fabbricare il burattino. A quel punto era ormai troppo tardi.",
+    "T3_PART_K": "Al burattino mancavano ancora le gambe e i piedi. Geppetto fece le une e gli altri, e appena ebbe finito i piedi si buscò un calcio sulla punta del naso.",
+    "T3_PART_L": "Sulla parete di fondo, dietro quel povero mobilio, si vedeva un caminetto acceso e, lì accanto, una pentola che pareva bollire. Era tutto dipinto, persino quel fumo così vero.",
+    "T3_PART_M": "Al secondo ordine il riso cessò, e la bocca gli mostrò tutta la lingua. Geppetto finse di non accorgersene e tirò avanti col mento, col collo e con le spalle.",
+    "T3_PART_N": "Scelse Pinocchio, convinto che quel nome gli avrebbe portato fortuna. Aveva conosciuto Pinocchio padre, Pinocchia madre e Pinocchi figli, che a sentir lui se la passavano bene. Il più ricco chiedeva l’elemosina.",
+    "T3_PART_O": "Sotto quello sguardo fisso Geppetto finì per offendersi. Domandò a quegli occhiacci di legno che cosa avessero da guardare e attese invano che qualcuno gli rispondesse.",
+    "T3_PART_P": "Alzò gli occhi e vide la parrucca gialla tra le dita di Pinocchio. Gli ordinò di restituirla subito. Il burattino se la calcò in testa e quasi ci soffocò."
+  },
+  "answer_slots": {
+    "ANS_L3_SEQUENCE": "A-L-D-N-F-B-O-H-I-C-M-E-P-G-K-J",
+    "ANS_L3_ROWS": "| 1 | A | Parte data. 已给定的位置。 |\n| 2 | L | «una sedia malandata» → «quel povero mobilio»，用指示词回指前段列举的简陋家具。 |\n| 3 | D | «Sulla parete di fondo» → «In quella stanza»，室内描写结束，叙事转入杰佩托进屋动手。 |\n| 4 | N | «dare un nome al burattino» → «Scelse Pinocchio»，先提出取名，再给出选定的名字。 |\n| 5 | F | «Scelse Pinocchio» → «Deciso il nome»，定名之后才正式雕刻。 |\n| 6 | B | «da ultimo, gli occhi» → «Quegli occhi»，刚刻好的眼睛随即动起来。 |\n| 7 | O | «lo fissavano senza tregua» → «Sotto quello sguardo fisso»，持续的凝视惹恼了杰佩托。 |\n| 8 | H | «Domandò» → «A quella domanda seguì il silenzio»，先交代问话无人应答。接着 «prese ad allungarsi» → 第9段 «quella crescita»，鼻子变长引出修剪。 |\n| 9 | I | Parte data. 已给定的位置。 |\n| 10 | C | «scolpire la bocca» → «prima ancora d’essere compiuta»，嘴还没刻完就笑了起来。 |\n| 11 | M | «ripeté l’ordine» → «Al secondo ordine»，第二次喝止后，嘴停下笑声并伸出舌头。 |\n| 12 | E | «con le spalle» → «Dalle spalle»，雕刻顺序从肩膀接到躯干、手臂和双手。 |\n| 13 | P | «portar via dal capo la sua parrucca gialla» → «tra le dita di Pinocchio»，假发被扯走后，杰佩托抬头看见它在谁手里。 |\n| 14 | G | «se la calcò in testa» → «Quella beffa»，木偶把假发戴到自己头上，引出杰佩托的伤心和责备。 |\n| 15 | K | «prima ancora d’essere finito» → «mancavano ancora le gambe e i piedi»，责备中的“还没做完”接到尚未雕刻的部位。 |\n| 16 | J | «si buscò un calcio» → «A quel calcio»，挨踢后，杰佩托自认早该想到后果。 |"
+  },
+  "key": {
+    "L3.1": "A-L-D-N-F-B-O-H-I-C-M-E-P-G-K-J"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "mettere mano a",
+      "categoria": "locuzione verbale",
+      "zh": "着手处理，动手做",
+      "en": "to set to work on",
+      "esempio": "Appena arrivò in bottega, Ada mise mano alla cornice da restaurare."
+    },
+    {
+      "parola": "passarsela bene",
+      "categoria": "locuzione verbale",
+      "zh": "过得不错，日子过得顺遂",
+      "en": "to be doing well",
+      "esempio": "Da quando si è trasferito in campagna, Luca se la passa bene."
+    },
+    {
+      "parola": "mettere un freno a",
+      "categoria": "locuzione verbale",
+      "zh": "遏制，限制",
+      "en": "to curb",
+      "esempio": "Per mettere un freno alle spese, Marta cominciò ad annotare ogni acquisto."
+    },
+    {
+      "parola": "buscarsi un calcio",
+      "categoria": "locuzione verbale colloquiale",
+      "zh": "挨一脚",
+      "en": "to get kicked",
+      "esempio": "Si avvicinò al mulo da dietro e si buscò un calcio nello stinco."
+    }
+  ]
+}

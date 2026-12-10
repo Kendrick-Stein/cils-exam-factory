@@ -1,0 +1,192 @@
+exam: cils
+level: C1
+session: '2026-12-10'
+title: CILS TRE — C1 · Esercitazione
+status: published
+sources:
+- id: T1
+  url: https://it.wikisource.org/wiki/I_promessi_sposi_(1840)/Capitolo_I
+  title: Alessandro Manzoni, I promessi sposi, capitolo I
+  publisher: Wikisource, edizione del 1840
+  accessed: '2026-12-10'
+  origin: live
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: Estratto narrativo con tagli, ammodernamenti ortografici e raccordi
+    per mantenere autonoma la scena.
+  published: '1840'
+  words_used: 623
+  author: Alessandro Manzoni
+  edition: I promessi sposi, edizione del 1840, capitolo I
+- id: T2
+  url: https://www.ministeroturismo.gov.it/wp-content/uploads/2026/05/Bando-abilitazione-Guide-Turistiche_2026-3.pdf
+  title: Bando di esame per il conseguimento dell’abilitazione all’esercizio della
+    professione di guida turistica
+  publisher: Ministero del Turismo
+  accessed: '2026-08-07'
+  origin: pool/6d22fbaee378.md
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: Selezione delle clausole del bando, riordino tipografico e parafrasi
+    delle disposizioni.
+  words_used: 592
+- id: T3
+  url: https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio_(1892)/Capitolo_3
+  title: Carlo Collodi, Le avventure di Pinocchio, capitolo III
+  publisher: Wikisource, edizione del 1892
+  accessed: '2026-12-10'
+  origin: live
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: Adattamento narrativo, suddivisione in sedici parti e richiami coesivi
+    per la ricostruzione.
+  published: '1892'
+  words_used: 463
+  author: Carlo Collodi
+  edition: Le avventure di Pinocchio, Bemporad, 1892, capitolo III
+- id: T4
+  url: https://www.treccani.it/magazine/atlante/cultura/il-potere-del-futuro-parlera-la-lingua-della-cultura.html
+  title: Il potere del futuro parlerà la lingua della cultura
+  publisher: Treccani
+  accessed: '2026-08-07'
+  origin: pool/93576394e54d.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Parafrasi degli esempi e della tesi; inserimento di locuzioni per la
+    verifica dei connettivi.
+  published: '2025-08-12'
+  words_used: 296
+- id: T5
+  url: https://it.wikisource.org/wiki/Cuore_(1889)/Novembre/Il_carbonaio_e_il_signore
+  title: Edmondo De Amicis, Il carbonaio e il signore
+  publisher: Wikisource, edizione del 1889
+  accessed: '2026-12-10'
+  origin: live
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: Racconto condensato e adattato alla verifica delle forme verbali.
+  published: '1889'
+  words_used: 263
+  author: Edmondo De Amicis
+  edition: Cuore, edizione del 1889, Novembre
+- id: T6
+  url: https://www.media.inaf.it/2026/04/20/vermi-nello-spazio/
+  title: Vermi nello spazio
+  publisher: Media INAF
+  accessed: '2026-08-06'
+  origin: pool/7ae239ade5dc.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: Sintesi divulgativa in formulazione originale dei fatti presentati;
+    selezione di collocazioni.
+  published: '2026-04-20'
+  words_used: 236
+- id: T7
+  url: https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-75
+  title: Costituzione della Repubblica italiana, articolo 75
+  publisher: Senato della Repubblica
+  accessed: '2026-12-10'
+  origin: live
+  used_in: Analisi delle strutture di comunicazione, Prova n. 4
+  adapted: true
+  adaptation: Rielaborazione esplicativa delle disposizioni costituzionali in sette
+    frasi collegate per le trasformazioni sintattiche.
+  published: '1948'
+  words_used: 131
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/C1.md
+  stages:
+  - stage: scaffold
+    at: '2026-12-10'
+  - stage: corpus
+    at: '2026-12-10'
+  - stage: authoring
+    at: '2026-12-10'
+  - stage: assembly
+    at: '2026-12-10'
+  - stage: blind_validation
+    at: '2026-12-10T03:59:36+00:00'
+    agreement: 83/83
+    flags: 9
+    result: fail
+  - stage: reconcile
+    at: '2026-12-10T04:02:46+00:00'
+    round: 1
+    fixed_items:
+    - L3
+    - S1.11
+    - S2.1
+    - S2.5
+    - S2.11
+    - S2.17
+    - S3.2
+    - S3.8
+    - S3.10
+  - stage: assembly
+    at: '2026-12-10T04:02:46+00:00'
+  - stage: blind_validation
+    at: '2026-12-10T04:03:56+00:00'
+    agreement: 83/83
+    flags: 4
+    result: fail
+  - stage: reconcile
+    at: '2026-12-10T04:06:22+00:00'
+    round: 2
+    fixed_items:
+    - S1.7
+    - S1.17
+    - S3.5
+    - S3.13
+  - stage: assembly
+    at: '2026-12-10T04:06:22+00:00'
+  - stage: blind_validation
+    at: '2026-12-10T04:07:31+00:00'
+    agreement: 83/83
+    flags: 4
+    result: fail
+  - stage: format_audit
+    at: '2026-12-10T04:07:49+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:07:49+00:00'
+    result: pass
+    issues: 0
+  - stage: reconcile
+    at: '2026-12-10T04:24:40+00:00'
+    round: 3
+    fixed_items:
+    - S1.1
+    - S1.8
+    - S1.16
+    - S1.20
+  - stage: assembly
+    at: '2026-12-10T04:24:40+00:00'
+  - stage: blind_validation
+    at: '2026-12-10T04:25:08+00:00'
+    agreement: 83/83
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-12-10T04:25:26+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:25:26+00:00'
+    result: pass
+    issues: 0
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 83
+  final_agreement: 83
+  agreement: 83/83
+  flags: 0
+  mismatches: 0
+  result: pass
