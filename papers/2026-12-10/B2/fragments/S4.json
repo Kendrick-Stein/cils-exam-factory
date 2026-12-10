@@ -1,0 +1,51 @@
+{
+  "prova": "S4",
+  "slots": {
+    "S4_ITEMS": "**1. Buongiorno, sono Elena della ciclofficina. La bicicletta è pronta per il ritiro. Prima di passare, mi richiami per dirmi se viene oggi o domani? Così la portiamo dal deposito al banco e la trova già lì.**\n\nA) È un avviso per comunicare che il ritiro della bicicletta è stato rinviato.  \nB) È un messaggio per chiedere al cliente di indicare il giorno del ritiro.  \nC) È una richiesta di autorizzazione a portare la bicicletta in deposito.  \nD) È una conferma dell'orario di ritiro già concordato con il cliente.\n\n**2. Da lunedì i lavori sulla rampa impediranno di entrare in biblioteca da via Roma. Per raggiungere le sale di lettura, usate il portone su piazza Verdi. Il prestito e la restituzione dei libri seguiranno gli orari consueti.**\n\nA) È un avviso per comunicare la sospensione del prestito durante i lavori.  \nB) È una comunicazione per annunciare lo spostamento del banco prestiti.  \nC) È un invito a restituire i libri prima dell'inizio dei lavori.  \nD) È un avviso per indicare da quale ingresso accedere durante i lavori.\n\n**3. Ciao Luca, ho visto che hai prenotato la sala riunioni per giovedì alle dieci. A quell'ora il tecnico può collegarsi per una verifica urgente. Ti andrebbe di spostare la tua riunione alle undici? La sala a quell'ora risulta libera.**\n\nA) È una richiesta di cambiare l'orario di una riunione già prenotata.  \nB) È un invito a partecipare a distanza alla verifica del tecnico.  \nC) È una conferma dello spostamento della riunione alle undici.  \nD) È una richiesta di trovare un'altra sala per la riunione delle dieci.\n\n**4. Gentile signora Bassi, le scrivo a proposito della visita guidata di sabato. Nel promemoria le abbiamo indicato per errore il civico 18. Il ritrovo è al civico 81 della stessa via, davanti all'ingresso del museo.**\n\nA) È una richiesta di confermare la propria presenza alla visita guidata.  \nB) È una proposta di cambiare il giorno della visita al museo.  \nC) È una rettifica dell'indirizzo di ritrovo comunicato ai partecipanti.  \nD) È una spiegazione su come raggiungere il museo dal luogo di ritrovo.\n\n**5. Per il mercatino di domenica mancano ancora due persone al banco dei libri, dalle nove alle undici. Si tratta di sistemare i volumi e segnare le vendite. Chi può coprire il turno scriva a Marta entro venerdì.**\n\nA) È una comunicazione per assegnare i turni a chi si è già offerto.  \nB) È un appello per trovare persone disponibili a coprire un turno.  \nC) È una richiesta di portare altri libri da vendere al mercatino.  \nD) È un avviso per informare i clienti sugli orari di vendita dei libri.\n\n**6. Buonasera, vi scrivo per il pacco consegnato ieri. Avevo ordinato due tazze, ma una è arrivata con il manico rotto. Allego una foto. Potete spedirmi una tazza in sostituzione e indicarmi come restituire quella danneggiata?**\n\nA) È una richiesta di sostituzione di un articolo arrivato danneggiato.  \nB) È una richiesta di rimborso per un ordine annullato dal venditore.  \nC) È un sollecito per ricevere un pacco in ritardo.  \nD) È una conferma di ricezione di un articolo inviato in sostituzione.\n\n**7. Gentile abbonata, il concerto di questa sera inizierà all'orario previsto. A causa di un guasto, l'ascensore per la galleria è fuori servizio. Se ha bisogno di un accesso senza scale, si rivolga alla biglietteria per verificare la disponibilità di posti in platea.**\n\nA) È un avviso per comunicare che il concerto inizierà in ritardo.  \nB) È una conferma del trasferimento in platea di tutti gli abbonati.  \nC) È un invito a ritirare in biglietteria i biglietti per la galleria.  \nD) È un avviso che indica a chi rivolgersi per cercare un posto raggiungibile senza scale.\n\n**8. Ciao Giulia, ho lasciato sul tuo tavolo la bozza del programma per la festa di quartiere. Prima che la mandi in stampa, puoi controllare se i nomi dei gruppi e gli orari corrispondono a quelli che ci hanno dato?**\n\nA) È una richiesta di mandare in stampa il programma della festa.  \nB) È un invito a proporre nuovi gruppi per la festa di quartiere.  \nC) È una richiesta di verificare i dati riportati nella bozza.  \nD) È una conferma che i gruppi hanno approvato il programma definitivo.\n\n**9. A chi usa la cucina comune: da qualche giorno restano piatti sporchi nel lavello fino alla sera. Per lasciare il lavello libero a chi arriva dopo, lavate i vostri piatti e riponeteli nell'armadio prima di uscire.**\n\nA) È un richiamo a lavare e riporre le stoviglie dopo averle usate.  \nB) È un avviso per comunicare la chiusura serale della cucina.  \nC) È una richiesta di iscriversi ai turni di pulizia della cucina.  \nD) È una proposta di spostare le stoviglie in un altro armadio.\n\n**10. Buongiorno, sono l'insegnante del corso di fotografia. Per l'uscita di domenica propongo due percorsi: lungo il fiume o nel centro storico. Prima di scegliere l'itinerario, vorrei sapere quale preferite. Rispondete entro giovedì indicando una delle due mete.**\n\nA) È una comunicazione per annunciare l'itinerario già scelto per l'uscita.  \nB) È una richiesta di suggerire nuove mete da aggiungere alle due proposte.  \nC) È un invito a confermare la partecipazione entro il giorno dell'uscita.  \nD) È una richiesta di esprimere una preferenza fra due percorsi possibili."
+  },
+  "key": {
+    "S4.1": "B",
+    "S4.2": "D",
+    "S4.3": "A",
+    "S4.4": "C",
+    "S4.5": "B",
+    "S4.6": "A",
+    "S4.7": "D",
+    "S4.8": "C",
+    "S4.9": "A",
+    "S4.10": "D"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "ritiro",
+      "categoria": "sostantivo maschile",
+      "zh": "领取，取走",
+      "en": "collection, pickup",
+      "esempio": "La bicicletta è pronta per il ritiro."
+    },
+    {
+      "parola": "civico",
+      "categoria": "sostantivo maschile",
+      "zh": "门牌号",
+      "en": "street number",
+      "esempio": "Nel promemoria le abbiamo indicato per errore il civico 18."
+    },
+    {
+      "parola": "coprire il turno",
+      "categoria": "locuzione verbale",
+      "zh": "顶班，补上空缺班次",
+      "en": "to cover the shift",
+      "esempio": "Chi può coprire il turno scriva a Marta entro venerdì."
+    },
+    {
+      "parola": "fuori servizio",
+      "categoria": "locuzione aggettivale",
+      "zh": "停止使用的，发生故障的",
+      "en": "out of service",
+      "esempio": "A causa di un guasto, l'ascensore per la galleria è fuori servizio."
+    }
+  ],
+  "answer_slots": {
+    "ANS_S4_ROWS": "| S4.1 | B | «Mi richiami per dirmi se viene oggi o domani?» chiede al cliente di indicare il giorno in cui passerà. 自行车已修好，来电是为了确认哪天来取。 |\n| S4.2 | D | «Usate il portone su piazza Verdi» indica l'ingresso da usare durante i lavori. «Gli orari consueti» 表明借还书时间照旧。 |\n| S4.3 | A | «Ti andrebbe di spostare la tua riunione alle undici?» propone di modificare una prenotazione già fatta. 这是征求同意，改期尚未确认。 |\n| S4.4 | C | «Abbiamo indicato per errore il civico 18» e «Il ritrovo è al civico 81» correggono il numero civico comunicato. 街道不变，门牌号由 18 改为 81。 |\n| S4.5 | B | «Mancano ancora due persone» e «Chi può coprire il turno scriva a Marta» servono a trovare persone disponibili. 这里是在招募能顶班的人，尚未分派班次。 |\n| S4.6 | A | «Potete spedirmi una tazza in sostituzione» chiede di ricevere un articolo integro al posto di quello rotto. 发件人要求换货。 |\n| S4.7 | D | «Si rivolga alla biglietteria per verificare la disponibilità di posti in platea» indica a chi chiedere un posto raggiungibile senza scale. 售票处会查询是否有座位，尚未确认换座。 |\n| S4.8 | C | «Puoi controllare se i nomi dei gruppi e gli orari corrispondono a quelli che ci hanno dato?» chiede un controllo dei dati prima della stampa. 先核对名称和时间，再由发件人送印。 |\n| S4.9 | A | «Lavate i vostri piatti e riponeteli nell'armadio prima di uscire» richiama chi usa la cucina a riordinare dopo l'uso. 使用者离开前需洗好并收起自己的餐具。 |\n| S4.10 | D | «Prima di scegliere l'itinerario, vorrei sapere quale preferite» chiede di esprimere una preferenza fra le due mete proposte. 回复用于选择路线。 |"
+  }
+}

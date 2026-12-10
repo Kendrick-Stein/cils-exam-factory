@@ -1,0 +1,57 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "COME CHIEDERE L’ACCESSO AI DOCUMENTI DELL’UNIVERSITÀ",
+    "T2_TEXT": "**Accesso civico generalizzato**\n\nQuando l’Università riceve una domanda di accesso civico generalizzato, il responsabile del procedimento ne invia una copia agli eventuali controinteressati. La comunicazione avviene per raccomandata con avviso di ricevimento oppure per via telematica, se i destinatari hanno acconsentito a quest’ultima modalità. Sono controinteressati i soggetti che, in caso di accesso, potrebbero subire un danno concreto nella tutela dei dati personali o della libertà e della riservatezza della corrispondenza. La stessa definizione vale per chi rischia un danno ai propri interessi economici e commerciali, compresi quelli legati al diritto d’autore, alla proprietà intellettuale e ai segreti commerciali.\n\nI controinteressati hanno dieci giorni, a partire dal momento in cui ricevono la comunicazione, per presentare un’opposizione motivata. Possono trasmetterla anche per via telematica e si consiglia di usare l’apposito modulo. Di norma l’Università conclude il procedimento con una decisione espressa e motivata entro trenta giorni da quando riceve la domanda. Se ci sono controinteressati, per stabilire il termine di conclusione del procedimento si fa riferimento all’articolo 20 del Regolamento di Ateneo.\n\nIl richiedente può chiedere il riesame se l’accesso gli è stato negato in tutto o in parte, oppure se l’Università non ha risposto entro il termine previsto. Anche i controinteressati possono chiedere il riesame quando la domanda è stata accolta nonostante la loro opposizione motivata. Il termine per presentare la richiesta di riesame è di quindici giorni dal ricevimento della comunicazione della decisione finale. Per il riesame ci si rivolge al responsabile della prevenzione della corruzione e della trasparenza (RPCT), preferibilmente usando il modulo dedicato. Il responsabile ha venti giorni dal ricevimento della richiesta di riesame per decidere e deve motivare la sua decisione.\n\n**Accesso documentale**\n\nPer chiedere l’accesso documentale occorre avere un interesse diretto, concreto e attuale, legato al documento richiesto e a una situazione giuridicamente tutelata. La procedura informale è possibile se dalla natura del documento risulta subito chiaro che il richiedente ha titolo per accedervi e che non ci sono controinteressati all’accesso documentale. In presenza di entrambe le condizioni si può fare richiesta anche a voce, rivolgendosi alla struttura competente a produrre il documento oppure a quella che lo conserva stabilmente.\n\nPer l’accesso formale è preferibile compilare il modulo apposito e indirizzarlo alla struttura competente a produrre o a conservare stabilmente il documento. In alternativa, si può inviare la domanda all’indirizzo di posta elettronica certificata dell’Università. Oltre all’invio per via telematica, sono possibili la raccomandata con avviso di ricevimento, il fax e la consegna a mano con ricevuta.\n\nNella domanda formale vanno indicati il nome e il cognome del richiedente, il recapito per la risposta e gli estremi del documento oppure le informazioni che permettono di individuarlo. Occorre anche precisare quale interesse dà diritto all’accesso e in che modo si intende esercitarlo. La domanda deve riportare la data e la sottoscrizione del richiedente.",
+    "L2_ITEMS": "1. Il responsabile del procedimento invia agli eventuali controinteressati una copia della domanda di accesso civico generalizzato. Vero ○ Falso ○\n2. Il responsabile può comunicare la domanda per via telematica anche se i destinatari non hanno dato il loro consenso a questo canale. Vero ○ Falso ○\n3. Chi rischia un danno concreto ai propri interessi legati al diritto d’autore può rientrare tra i controinteressati all’accesso generalizzato. Vero ○ Falso ○\n4. Per i controinteressati, i dieci giorni per opporsi decorrono dalla data in cui l’Università riceve la domanda di accesso. Vero ○ Falso ○\n5. Per presentare un’opposizione, i controinteressati devono utilizzare il modulo predisposto. Vero ○ Falso ○\n6. Il termine ordinario di trenta giorni per concludere il procedimento di accesso generalizzato decorre dal momento in cui l’Università riceve la domanda. Vero ○ Falso ○\n7. Chi ha chiesto l’accesso generalizzato può domandare il riesame se il termine per rispondere è scaduto senza che l’Università abbia risposto. Vero ○ Falso ○\n8. I controinteressati che si sono opposti con una motivazione possono chiedere il riesame quando l’Università respinge la domanda di accesso. Vero ○ Falso ○\n9. Il responsabile della trasparenza ha quindici giorni per decidere, a partire da quando riceve la richiesta di riesame. Vero ○ Falso ○\n10. Per l’accesso documentale serve un interesse diretto, concreto e attuale, collegato al documento e a una situazione tutelata dalla legge. Vero ○ Falso ○\n11. Quando è chiaro che il richiedente ha titolo per accedere al documento, la procedura informale è ammessa anche se ci sono controinteressati. Vero ○ Falso ○\n12. Se ricorrono le condizioni per la procedura informale, la domanda può essere fatta a voce alla struttura che conserva stabilmente il documento. Vero ○ Falso ○\n13. Per la domanda di accesso documentale formale è ammessa la raccomandata con avviso di ricevimento, mentre il fax è escluso. Vero ○ Falso ○\n14. Nella domanda formale si possono indicare informazioni che consentono di identificare il documento al posto dei suoi estremi. Vero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Vero | «il responsabile del procedimento ne invia una copia agli eventuali controinteressati». 负责该程序的人员向可能涉及的利害关系人发送申请副本。 |\n| L2.2 | Falso | «per via telematica, se i destinatari hanno acconsentito a quest’ultima modalità». 电子送达须经收件人同意。 |\n| L2.3 | Vero | «un danno ai propri interessi economici e commerciali, compresi quelli legati al diritto d’autore». 著作权相关利益受到具体损害的风险属于认定范围。 |\n| L2.4 | Falso | «dieci giorni, a partire dal momento in cui ricevono la comunicazione». 十天从利害关系人收到通知时起算。 |\n| L2.5 | Falso | «si consiglia di usare l’apposito modulo». 使用表格是建议。 |\n| L2.6 | Vero | «l’Università conclude il procedimento […] entro trenta giorni da quando riceve la domanda». 一般办结期限从大学收到查阅申请时起算。 |\n| L2.7 | Vero | «può chiedere il riesame […] se l’Università non ha risposto entro il termine previsto». 逾期未答复时，申请人可以申请复核。 |\n| L2.8 | Falso | «quando la domanda è stata accolta nonostante la loro opposizione motivata». 利害关系人提出有理由的异议后，查阅申请仍获准时可以申请复核。 |\n| L2.9 | Falso | «ha venti giorni dal ricevimento della richiesta di riesame per decidere». 负责人收到复核申请后有二十天作出决定。 |\n| L2.10 | Vero | «un interesse diretto, concreto e attuale, legato al documento richiesto e a una situazione giuridicamente tutelata». 利益须与所请求的文件及受法律保护的情形相关。 |\n| L2.11 | Falso | «il richiedente ha titolo per accedervi e che non ci sono controinteressati all’accesso documentale». 简易程序同时要求申请人有资格且不存在利害关系人。 |\n| L2.12 | Vero | «si può fare richiesta anche a voce, rivolgendosi alla struttura competente a produrre il documento oppure a quella che lo conserva stabilmente». 符合简易程序条件时，可向长期保管文件的部门口头提出申请。 |\n| L2.13 | Falso | «sono possibili la raccomandata con avviso di ricevimento, il fax e la consegna a mano con ricevuta». 传真属于允许的提交方式。 |\n| L2.14 | Vero | «gli estremi del documento oppure le informazioni che permettono di individuarlo». 能够识别该文件的信息可以替代其正式标识。 |"
+  },
+  "key": {
+    "L2.1": "V || Vero",
+    "L2.2": "F || Falso",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "F || Falso",
+    "L2.6": "V || Vero",
+    "L2.7": "V || Vero",
+    "L2.8": "F || Falso",
+    "L2.9": "F || Falso",
+    "L2.10": "V || Vero",
+    "L2.11": "F || Falso",
+    "L2.12": "V || Vero",
+    "L2.13": "F || Falso",
+    "L2.14": "V || Vero"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "avviso di ricevimento",
+      "categoria": "locuzione nominale maschile",
+      "zh": "签收回执",
+      "en": "acknowledgment of receipt",
+      "esempio": "La comunicazione avviene per raccomandata con avviso di ricevimento oppure per via telematica, se i destinatari hanno acconsentito a quest’ultima modalità."
+    },
+    {
+      "parola": "opposizione motivata",
+      "categoria": "locuzione nominale femminile",
+      "zh": "说明理由的异议",
+      "en": "objection stating the grounds",
+      "esempio": "I controinteressati hanno dieci giorni, a partire dal momento in cui ricevono la comunicazione, per presentare un’opposizione motivata."
+    },
+    {
+      "parola": "riesame",
+      "categoria": "sostantivo maschile",
+      "zh": "复核",
+      "en": "review of a decision",
+      "esempio": "Il richiedente può chiedere il riesame se l’accesso gli è stato negato in tutto o in parte, oppure se l’Università non ha risposto entro il termine previsto."
+    },
+    {
+      "parola": "sottoscrizione",
+      "categoria": "sostantivo femminile",
+      "zh": "签名",
+      "en": "signature",
+      "esempio": "La domanda deve riportare la data e la sottoscrizione del richiedente."
+    }
+  ]
+}

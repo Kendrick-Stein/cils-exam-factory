@@ -1,0 +1,58 @@
+{
+  "prova": "S4",
+  "slots": {
+    "S4_ITEMS": "**1. Buongiorno, ho lasciato uno zaino verde vicino al bar del terminal prima di prendere il volo per Bari. Potete controllare se qualcuno lo ha portato al vostro sportello degli oggetti smarriti?**\n\nA) È una richiesta al personale del bar per prenotare un tavolo.  \nB) È una segnalazione al banco della compagnia per un bagaglio danneggiato.  \nC) È una richiesta all'ufficio dell'aeroporto per ritrovare un oggetto.  \nD) È una domanda al banco informazioni per trovare il bar del terminal.\n\n**2. Da lunedì le lezioni serali di italiano si terranno nell'aula 8 al primo piano. L'orario resta quello di sempre. Per raggiungere la nuova aula, usate le scale accanto alla segreteria.**\n\nA) È un avviso agli iscritti al corso per comunicare un cambio di aula.  \nB) È un avviso agli iscritti al corso per comunicare un cambio di orario.  \nC) È un messaggio per chiedere alla segreteria di assegnare un'aula al corso.  \nD) È un annuncio per invitare gli studenti a iscriversi a un nuovo corso.\n\n**3. Ciao a tutti! Alla prova di giovedì lavoriamo sull'ultima canzone del concerto. Portate lo spartito con le correzioni che abbiamo segnato insieme. All'inizio proviamo solo le ultime due pagine, poi cantiamo il pezzo intero.**\n\nA) È un invito al pubblico per assistere al concerto di giovedì.  \nB) È una richiesta al coro di inviare le correzioni prima della prova.  \nC) È un messaggio al coro per proporre una canzone da aggiungere al concerto.  \nD) È un messaggio al coro su cosa preparare per la prossima prova.\n\n**4. Se il regalo che hai acquistato non va bene, puoi riportarlo in negozio entro trenta giorni. Porta lo scontrino e lascia il prodotto nella sua confezione. Potrai scegliere un altro articolo dello stesso prezzo.**\n\nA) È un'offerta per acquistare un secondo articolo a prezzo ridotto.  \nB) È un avviso ai clienti sulle condizioni per cambiare un articolo.  \nC) È una richiesta di un cliente per ricevere un rimborso in denaro.  \nD) È un avviso ai clienti sui tempi per ritirare un articolo ordinato.\n\n**5. Buongiorno, qui è il negozio di biciclette. Abbiamo sistemato il freno anteriore. Anche la ruota dietro è da cambiare e il ricambio costa venticinque euro. Ci faccia sapere se possiamo montarlo.**\n\nA) È una telefonata al cliente per avere il suo consenso a un altro intervento.  \nB) È una telefonata al cliente per fissare il ritiro della bicicletta riparata.  \nC) È una telefonata al negozio per chiedere un preventivo per il freno.  \nD) È una telefonata al fornitore per ordinare una ruota di ricambio.\n\n**6. Il romanzo che hai prenotato è arrivato in biblioteca. Lo teniamo da parte fino a sabato. Per il ritiro ti basta mostrare la tessera al banco dei prestiti durante l'orario di apertura.**\n\nA) È un promemoria per chi deve restituire un romanzo entro sabato.  \nB) È una risposta a chi ha chiesto di prolungare il prestito di un romanzo.  \nC) È un avviso per chi può andare a prendere il romanzo prenotato.  \nD) È un invito a iscriversi in biblioteca per ottenere la tessera.\n\n**7. Mercoledì, dalle nove alle undici, mancherà l'acqua in tutti gli appartamenti per un lavoro sui tubi. Se pensate di averne bisogno in quelle ore, riempite qualche bottiglia la sera prima.**\n\nA) È una richiesta all'idraulico per fissare un intervento in un appartamento.  \nB) È un avviso ai residenti su un'interruzione temporanea dell'acqua.  \nC) È un messaggio all'amministratore per segnalare che manca già l'acqua.  \nD) È un avviso ai residenti con un nuovo orario per il ritiro delle bottiglie.\n\n**8. Oggi torno a casa dopo le sei. Se passa prima, può lasciare il pacco alla signora Neri, sul mio stesso pianerottolo. Lei lo sa già e può firmare al posto mio.**\n\nA) È un messaggio alla vicina per chiederle quando può passare a casa.  \nB) È un messaggio al corriere per spostare la consegna a un altro giorno.  \nC) È un messaggio al mittente per confermare che il pacco è arrivato.  \nD) È un messaggio al corriere con indicazioni su chi può ricevere il pacco.\n\n**9. Le ricordiamo che la visita di controllo è fissata per martedì alle dieci. La dottoressa le chiede di portare i risultati degli esami del mese scorso per confrontarli con quelli nuovi.**\n\nA) È un messaggio del laboratorio per avvisare che i risultati sono pronti.  \nB) È una richiesta del paziente per anticipare la visita di controllo.  \nC) È un promemoria dello studio medico su cosa portare alla visita.  \nD) È un avviso dello studio medico per comunicare un cambio di orario.\n\n**10. Ciao Luca, venerdì alle tre devo accompagnare mia figlia dal dentista. Puoi stare tu all'ingresso dell'ufficio per un'ora? Basta accogliere chi arriva e avvisare al telefono il collega che lo aspetta.**\n\nA) È una richiesta a un collega di sostituire per un'ora chi accoglie i visitatori.  \nB) È una richiesta a un collega di accompagnare la bambina dal dentista.  \nC) È un avviso ai visitatori per comunicare un cambiamento all'orario di apertura.  \nD) È un messaggio a un collega per chiedergli di rinviare gli appuntamenti di venerdì."
+  },
+  "answer_slots": {
+    "ANS_S4_ROWS": "| S4.1 | C | «Ho lasciato uno zaino verde» e «sportello degli oggetti smarriti». 旅客请机场失物招领处查找遗落的背包。 |\n| S4.2 | A | «Nell'aula 8 al primo piano» e «L'orario resta quello di sempre». 变动的是教室，上课时间照旧。 |\n| S4.3 | D | «Alla prova di giovedì» e «Portate lo spartito con le correzioni». Qui «prova» 指排练，合唱团成员要带上改过的乐谱。 |\n| S4.4 | B | «Puoi riportarlo in negozio entro trenta giorni» e «Potrai scegliere un altro articolo dello stesso prezzo». 可以换成同价商品。 |\n| S4.5 | A | «Abbiamo sistemato il freno anteriore» e «Ci faccia sapere se possiamo montarlo». 前刹车已经修好，车店在等顾客同意更换后轮。 |\n| S4.6 | C | «Il romanzo che hai prenotato è arrivato» e «Per il ritiro ti basta mostrare la tessera». 预约的书已到，可以凭证领取。 |\n| S4.7 | B | «Dalle nove alle undici, mancherà l'acqua in tutti gli appartamenti». «Mancherà» 表示将来，周三九点到十一点会停水。 |\n| S4.8 | D | «Può lasciare il pacco alla signora Neri» e «può firmare al posto mio». 发件人请快递员把包裹交给可以代签的邻居。 |\n| S4.9 | C | «La visita di controllo è fissata per martedì» e «portare i risultati degli esami del mese scorso». 诊所提醒患者复诊时带上上个月的检查结果。 |\n| S4.10 | A | «Puoi stare tu all'ingresso dell'ufficio per un'ora?» e «accogliere chi arriva». 请同事临时代班一小时，负责接待来访者。 |"
+  },
+  "key": {
+    "S4.1": "C",
+    "S4.2": "A",
+    "S4.3": "D",
+    "S4.4": "B",
+    "S4.5": "A",
+    "S4.6": "C",
+    "S4.7": "B",
+    "S4.8": "D",
+    "S4.9": "C",
+    "S4.10": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "sportello",
+      "categoria": "nome maschile",
+      "zh": "服务窗口",
+      "en": "service counter",
+      "esempio": "Allo sportello della stazione puoi chiedere informazioni sui treni."
+    },
+    {
+      "parola": "spartito",
+      "categoria": "nome maschile",
+      "zh": "乐谱",
+      "en": "sheet music",
+      "esempio": "Ho lasciato lo spartito sul pianoforte dopo la lezione."
+    },
+    {
+      "parola": "scontrino",
+      "categoria": "nome maschile",
+      "zh": "购物小票",
+      "en": "receipt",
+      "esempio": "Tengo lo scontrino nel portafoglio nel caso in cui debba cambiare le scarpe."
+    },
+    {
+      "parola": "ricambio",
+      "categoria": "nome maschile",
+      "zh": "替换零件",
+      "en": "replacement part",
+      "esempio": "Per riparare la lavatrice, il tecnico deve ordinare un ricambio."
+    },
+    {
+      "parola": "pianerottolo",
+      "categoria": "nome maschile",
+      "zh": "楼梯平台",
+      "en": "landing",
+      "esempio": "Sul pianerottolo del secondo piano ci sono tre porte."
+    }
+  ]
+}

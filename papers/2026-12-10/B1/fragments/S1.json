@@ -1,0 +1,70 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Storia Pop, cento video per raccontare il passato",
+    "S1_TEXT_WITH_GAPS": "*Usa articoli determinativi, uniti alle preposizioni indicate.*\n\nLa Rai dedica Storia Pop *(a)* __alla (0)__ storia italiana. Prima *(di)* __(1)__ referendum istituzionale fu ritoccata una *(di)* __(2)__ foto *(di)* __(3)__ famiglia reale italiana. In quell’occasione le donne furono chiamate al voto e non poterono mettere il rossetto. Sono due *(di)* __(4)__ fatti che il pubblico potrà scoprire nella serie. La serie si distingue per __(5)__ suo formato breve.\n\nLa Rai ha presentato __(6)__ sua nuova serie *(in)* __(7)__ sede di via Alessandro Severo. *(da)* __(8)__ primo giugno i video saranno disponibili su RaiPlay e su YouTube. Rai Storia li pubblicherà *(su)* __(9)__ propri profili social. Andranno in onda anche *(su)* __(10)__ canale 54, prima dei programmi di prima serata, con cinque video a sera. In tutto saranno cento, venti per ciascuna *(di)* __(11)__ cinque divulgatrici. I primi video saranno dedicati *(a)* __(12)__ ottant’anni *(di)* __(13)__ Repubblica italiana.\n\nSecondo Fabrizio Zappi, direttore di Rai Cultura ed Educational, il formato *(di)* __(14)__ nuova serie risponde *(a)* __(15)__ esigenze mediatiche *(di)* __(16)__ più giovani. Il vicedirettore Marco Lanzarone spiega che il progetto nasce *(da)* __(17)__ domanda sull’interesse dei giovani per la storia.\n\nLe cinque autrici si rivolgono *(a)* __(18)__ loro pubblico in modi diversi. Carla Oppo vede la storia *(di)* __(19)__ Repubblica come un progetto ancora in corso. Charlotte Marincola la racconta attraverso immagini e oggetti concreti. Maria Sole Sanasi ha cercato di mostrare il legame tra i fatti e le persone che ne sono state protagoniste. Per Emanuela Lucchetti è stato importante cercare un legame tra passato e presente. Per Beatrice Flammini è importante far conoscere la storia *(di)* __(20)__ mondo antico."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| 1 | del | 11 | delle |\n| 2 | delle | 12 | agli |\n| 3 | della | 13 | della |\n| 4 | dei | 14 | della |\n| 5 | il | 15 | alle |\n| 6 | la | 16 | dei |\n| 7 | nella | 17 | dalla |\n| 8 | Dal | 18 | al |\n| 9 | sui | 19 | della |\n| 10 | sul | 20 | del |",
+    "ANS_S1_NOTES": "• In «una delle foto», si sceglie una foto all’interno di un gruppo. foto 的单复数形式相同，这里指多张照片中的一张，所以用 delle。\n\n• In «il suo formato» e «la sua nuova serie», l’articolo determinativo concorda con il nome. formato 是阳性单数，用 il；serie 在这里是阴性单数，用 la。\n\n• In «agli ottant’anni», il plurale maschile davanti a vocale richiede gli. ottant’anni 以元音开头，是阳性复数，a + gli 合成 agli。\n\n• In «dei più giovani», l’aggettivo indica un gruppo di persone. i più giovani 泛指较年轻的人，di + i 合成 dei。"
+  },
+  "key": {
+    "S1.1": "del",
+    "S1.2": "delle",
+    "S1.3": "della",
+    "S1.4": "dei",
+    "S1.5": "il",
+    "S1.6": "la",
+    "S1.7": "nella",
+    "S1.8": "Dal",
+    "S1.9": "sui",
+    "S1.10": "sul",
+    "S1.11": "delle",
+    "S1.12": "agli",
+    "S1.13": "della",
+    "S1.14": "della",
+    "S1.15": "alle",
+    "S1.16": "dei",
+    "S1.17": "dalla",
+    "S1.18": "al",
+    "S1.19": "della",
+    "S1.20": "del"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "ritoccata",
+      "categoria": "participio passato",
+      "zh": "经过修饰的",
+      "en": "retouched",
+      "esempio": "Prima del referendum istituzionale fu ritoccata una delle foto della famiglia reale italiana."
+    },
+    {
+      "parola": "sede",
+      "categoria": "sostantivo femminile",
+      "zh": "办公地点",
+      "en": "office premises",
+      "esempio": "La Rai ha presentato la sua nuova serie nella sede di via Alessandro Severo."
+    },
+    {
+      "parola": "divulgatrici",
+      "categoria": "sostantivo femminile plurale",
+      "zh": "知识传播者",
+      "en": "public educators",
+      "esempio": "In tutto saranno cento, venti per ciascuna delle cinque divulgatrici."
+    },
+    {
+      "parola": "in corso",
+      "categoria": "locuzione",
+      "zh": "仍在进行",
+      "en": "ongoing",
+      "esempio": "Carla Oppo vede la storia della Repubblica come un progetto ancora in corso."
+    },
+    {
+      "parola": "legame",
+      "categoria": "sostantivo maschile",
+      "zh": "联系",
+      "en": "connection",
+      "esempio": "Per Emanuela Lucchetti è stato importante cercare un legame tra passato e presente."
+    }
+  ]
+}

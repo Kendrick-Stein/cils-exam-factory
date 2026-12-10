@@ -1,0 +1,60 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "Il primo giorno a Corfù",
+    "S2_TEXT_WITH_GAPS": "Tempi: presente, passato prossimo, imperfetto.\n\nQuesto (essere) __è (0)__ il racconto del nostro primo giorno a Corfù. Il 7 i viaggiatori del nostro gruppo (partire, passato prossimo) __(1)__ all’alba e (arrivare, passato prossimo) __(2)__ puntuali alle nove del mattino, ora locale. Già dall’aereo l’isola non mi (sembrare, imperfetto) __(3)__ così bella come nei racconti di viaggio che conoscevo. Durante il tragitto in taxi io non (cambiare, passato prossimo) __(4)__ idea.\n\nIl nostro albergo ci (offrire, imperfetto) __(5)__ un taxi per 25 euro. Io non (accettare, passato prossimo) __(6)__ perché (sperare, imperfetto) __(7)__ di poter andare in albergo con i mezzi pubblici. Alla fine noi (rinunciare, passato prossimo) __(8)__ a questa idea e (prendere, passato prossimo) __(9)__ un taxi all’aeroporto. Quel taxi ci (costare, passato prossimo) __(10)__ 35 euro!"
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | sono partiti | passato prossimo | S2.6 | ho accettato | passato prossimo |\n| S2.2 | sono arrivati | passato prossimo | S2.7 | speravo | imperfetto |\n| S2.3 | sembrava | imperfetto | S2.8 | abbiamo rinunciato | passato prossimo |\n| S2.4 | ho cambiato | passato prossimo | S2.9 | abbiamo preso | passato prossimo |\n| S2.5 | offriva | imperfetto | S2.10 | è costato | passato prossimo |",
+    "ANS_S2_NOTES": "- **S2.1、S2.2**：主语 i viaggiatori 是阳性复数。两个动词都用 essere，过去分词配合主语。\n- **S2.3**：「l’isola」是主语，「mi」表示“在我看来”。这里用未完成过去时描述当时的印象。\n- **S2.4、S2.6**：「io」对应助动词 `ho`。句中已给出 `non`，空格内只填助动词和过去分词。\n- **S2.5、S2.7**：「Il nostro albergo」是第三人称单数，词尾为 `-iva`。「Io」是第一人称单数，词尾为 `-avo`，这里描述当时的希望。\n- **S2.8、S2.9**：「Alla fine noi」引出最后采取的行动。两空都用 `abbiamo`，`prendere` 的过去分词是 `preso`。\n- **S2.10**：「Quel taxi」是阳性单数主语。`costare` 的近过去时用助动词 `essere`，所以填 `è costato`。"
+  },
+  "key": {
+    "S2.1": "sono partiti",
+    "S2.2": "sono arrivati",
+    "S2.3": "sembrava",
+    "S2.4": "ho cambiato",
+    "S2.5": "offriva",
+    "S2.6": "ho accettato",
+    "S2.7": "speravo",
+    "S2.8": "abbiamo rinunciato",
+    "S2.9": "abbiamo preso",
+    "S2.10": "è costato"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "all’alba",
+      "categoria": "locuzione avverbiale",
+      "zh": "在黎明时",
+      "en": "at dawn",
+      "esempio": "I viaggiatori del nostro gruppo sono partiti all’alba."
+    },
+    {
+      "parola": "puntuali",
+      "categoria": "aggettivo",
+      "zh": "准时的",
+      "en": "on time",
+      "esempio": "I viaggiatori sono arrivati puntuali alle nove del mattino."
+    },
+    {
+      "parola": "tragitto",
+      "categoria": "nome maschile",
+      "zh": "路程",
+      "en": "journey",
+      "esempio": "Durante il tragitto in taxi non ho cambiato idea."
+    },
+    {
+      "parola": "mezzi pubblici",
+      "categoria": "locuzione nominale",
+      "zh": "公共交通工具",
+      "en": "public transport",
+      "esempio": "Speravo di poter andare in albergo con i mezzi pubblici."
+    },
+    {
+      "parola": "albergo",
+      "categoria": "nome maschile",
+      "zh": "酒店",
+      "en": "hotel",
+      "esempio": "Il nostro albergo ci offriva un taxi per 25 euro."
+    }
+  ]
+}

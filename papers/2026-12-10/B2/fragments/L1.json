@@ -1,0 +1,50 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "IL MISTERO DELLA SFERA DORATA",
+    "T1_TEXT": "Nell'agosto del 2023, durante la missione Seascape Alaska 5, un robot sottomarino esplorava il Pacifico nei pressi del Golfo dell'Alaska. A circa 3.300 metri di profondità le sue immagini mostrarono una massa dorata attaccata a una roccia. Era liscia e morbida, aveva un aspetto quasi metallico e presentava un piccolo foro al centro. Nemmeno gli specialisti che seguivano in diretta l'immersione seppero dire che cosa stessero guardando.\n\nPer poter esaminare da vicino quella che sarebbe diventata nota come la «sfera dorata», bisognava prima staccarla dalla roccia. Il robot, guidato a distanza, la prelevò servendosi di un braccio meccanico e di un dispositivo che funzionava per aspirazione. Il campione fu quindi portato a bordo della Okeanos Explorer, la nave oceanografica della NOAA da cui era condotta la missione, dove si fecero i primi esami.\n\nSi parlò di un uovo deposto da una specie sconosciuta, di una spugna e persino di una colonia batterica. Si prese in considerazione anche la possibilità che fosse ciò che restava di un organismo degli abissi ancora da identificare. La forma insolita dell'oggetto aveva alimentato anche congetture più fantasiose, compresa l'idea che la sfera potesse avere un'origine addirittura extraterrestre. L'esame a occhio nudo, però, non consentì di scegliere fra le ipotesi. Non si vedevano né una bocca né muscoli, e mancavano altre strutture anatomiche riconoscibili. L'identità della sfera rimase incerta per mesi.\n\nFu il microscopio a fornire i primi indizi utili. Nel campione gli studiosi riconobbero le nematocisti, strutture urticanti tipiche degli cnidari, il gruppo a cui appartengono, fra gli altri, meduse, coralli e anemoni di mare. Poi individuarono anche le spirocisti, caratteristiche di una classe all'interno di quel gruppo, gli Hexacorallia. La seconda osservazione consentì così di restringere ancora il campo delle possibili identificazioni.\n\nL'analisi del DNA aggiunse un dato più preciso. Nel materiale prelevato c'erano tracce genetiche di numerosi microbi, ma fra le sequenze ottenute dal campione compariva anche il DNA di una specie chiamata *Relicanthus daphneae*. Si tratta di un animale ancora poco conosciuto e difficile da classificare. Il risultato indicava dunque quale animale fosse legato al ritrovamento, ma restava da capire che parte avesse avuto nel lasciare quella massa sulla roccia.\n\nA proporre una spiegazione fu Estefanía Rodríguez, zoologa dell'American Museum of Natural History e studiosa di questa specie. Secondo lei, la sfera era una cuticola, cioè un rivestimento che l'animale produce per fissarsi al fondale roccioso. La sua capacità di aderire alla roccia permette infatti all'animale di restare attaccato al fondo. La zoologa ritiene che, quando si sposta, l'animale lasci lì il rivestimento e ne produca un altro nel nuovo punto in cui si ferma.\n\nSe le cose sono andate così, si capisce come mai sulla roccia ci fosse il rivestimento e mancasse l'animale. A sostegno di questa spiegazione ci sono anche alcune riprese dei fondali. Nei filmati si vedono segni sulla roccia che fanno pensare a più spostamenti dello stesso organismo. La massa recuperata al largo dell'Alaska sarebbe quindi una delle tracce che questo organismo può lasciare dietro di sé ogni volta che cambia posizione.",
+    "L1_ITEMS": "1. **Dalle reazioni degli specialisti durante la diretta emerge che**  \nA) il foro centrale permise loro di riconoscere l'oggetto.  \nB) l'aspetto della massa ricordò loro un organismo già noto.  \nC) le immagini della massa li lasciarono senza una risposta sulla sua natura.  \nD) gli specialisti scambiarono la massa per una parte della roccia.\n\n2. **Per prelevare la sfera, il robot ha**  \nA) impiegato un braccio meccanico insieme a un sistema di aspirazione.  \nB) staccato il pezzo di roccia a cui la sfera era attaccata.  \nC) infilato un gancio nel piccolo foro al centro dell'oggetto.  \nD) raccolto la sfera dopo che si era staccata da sola.\n\n3. **Le prime ipotesi rimasero aperte dopo l'esame a occhio nudo perché**  \nA) la forma della massa corrispondeva a quella di diversi tipi di uova.  \nB) si distinguevano strutture tipiche sia delle spugne sia delle colonie batteriche.  \nC) il prelievo aveva danneggiato le parti che gli studiosi volevano osservare.  \nD) il campione era privo di strutture anatomiche che aiutassero a identificarlo.\n\n4. **L'osservazione delle spirocisti fu importante perché**  \nA) mise in dubbio che il campione avesse a che fare con gli cnidari.  \nB) orientò la ricerca verso una classe precisa degli cnidari.  \nC) permise di riconoscere le nematocisti come strutture urticanti.  \nD) mostrò che il campione conteneva cellule di più classi di cnidari.\n\n5. **Dall'analisi del DNA è emerso che il campione**  \nA) conteneva soltanto materiale genetico di origine microbica.  \nB) conservava il DNA dell'animale e nessuna traccia genetica di microbi.  \nC) conteneva tracce genetiche sia di microbi sia del *Relicanthus daphneae*.  \nD) racchiudeva il DNA di un animale di cui non si riusciva a indicare la specie.\n\n6. **Secondo Rodríguez, lo scopo del rivestimento è permettere all'animale di**  \nA) mantenersi attaccato alle rocce del fondale.  \nB) spostarsi più facilmente fra le rocce del fondale.  \nC) difendersi dagli organismi presenti sul fondale.  \nD) deporre le proprie uova sulle rocce del fondale.\n\n7. **Dai segni visibili nelle riprese dei fondali si deduce che l'animale potrebbe**  \nA) aver cambiato posizione una sola volta.  \nB) aver occupato più punti nel corso del tempo.  \nC) essere rimasto nello stesso punto durante tutto il periodo.  \nD) aver condiviso lo stesso punto del fondale con altri esemplari."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | C | «Nemmeno gli specialisti […] seppero dire che cosa stessero guardando». 看见了物体的外形，但当时无法判断它是什么。 |\n| L1.2 | A | «La prelevò servendosi di un braccio meccanico e di un dispositivo che funzionava per aspirazione». 回收时同时用到了机械臂和抽吸装置。 |\n| L1.3 | D | «Non si vedevano né una bocca né muscoli, e mancavano altre strutture anatomiche riconoscibili». 肉眼检查没有发现可用于辨认的身体结构。 |\n| L1.4 | B | Le spirocisti sono «caratteristiche di una classe all'interno di quel gruppo». 这一发现把范围从刺胞动物缩小到其中一个纲。 |\n| L1.5 | C | C'erano «tracce genetiche di numerosi microbi» e «compariva anche il DNA di una specie chiamata *Relicanthus daphneae*». 两类遗传痕迹在同一样本中共存。 |\n| L1.6 | A | È «un rivestimento che l'animale produce per fissarsi al fondale roccioso». 这种覆盖层的作用是把动物固定在岩石上。 |\n| L1.7 | B | I segni «fanno pensare a più spostamenti dello stesso organismo». 这些痕迹提示同一个体可能多次换位置。 |"
+  },
+  "key": {
+    "L1.1": "C",
+    "L1.2": "A",
+    "L1.3": "D",
+    "L1.4": "B",
+    "L1.5": "C",
+    "L1.6": "A",
+    "L1.7": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "aspirazione",
+      "categoria": "sostantivo femminile",
+      "zh": "抽吸",
+      "en": "suction",
+      "esempio": "Il robot, guidato a distanza, la prelevò servendosi di un braccio meccanico e di un dispositivo che funzionava per aspirazione."
+    },
+    {
+      "parola": "congetture",
+      "categoria": "sostantivo femminile plurale",
+      "zh": "猜测",
+      "en": "conjectures",
+      "esempio": "La forma insolita dell'oggetto aveva alimentato anche congetture più fantasiose, compresa l'idea che la sfera potesse avere un'origine addirittura extraterrestre."
+    },
+    {
+      "parola": "a occhio nudo",
+      "categoria": "locuzione avverbiale",
+      "zh": "用肉眼",
+      "en": "with the naked eye",
+      "esempio": "L'esame a occhio nudo, però, non consentì di scegliere fra le ipotesi."
+    },
+    {
+      "parola": "rivestimento",
+      "categoria": "sostantivo maschile",
+      "zh": "覆盖层",
+      "en": "coating",
+      "esempio": "Secondo lei, la sfera era una cuticola, cioè un rivestimento che l'animale produce per fissarsi al fondale roccioso."
+    }
+  ]
+}

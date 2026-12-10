@@ -1,0 +1,61 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "Le casette dell’acqua",
+    "S3_TEXT_WITH_GAPS": "A Como c’è una casetta dell’**acqua** (0) in piazzale Duca D’Aosta. Il servizio è per __(1)__ i cittadini, senza eccezioni. Ci sono __(2)__ tipi di acqua: quella naturale, senza bollicine, e quella __(3)__, con le bollicine. Un litro __(4)__ quattro centesimi, sia per l’acqua naturale sia per quella con le bollicine. Con un __(5)__, cioè cento centesimi, puoi prendere 25 litri. Puoi pagare in contanti con le __(6)__ di metallo. La macchina non dà il __(7)__: se paghi di più, non ti dà soldi indietro. Puoi anche pagare con una tessera. La tessera è in vendita alla casetta: la puoi __(8)__ lì.",
+    "S3_OPT0_A": "acqua",
+    "S3_OPT0_B": "latte",
+    "S3_OPT0_C": "succo",
+    "S3_OPTION_ROWS": "| 1. | pochi | tutti | alcuni |\n| 2. | due | tre | quattro |\n| 3. | calda | salata | gasata |\n| 4. | pesa | costa | misura |\n| 5. | euro | centesimo | litro |\n| 6. | tessere | banconote | monete |\n| 7. | resto | biglietto | conto |\n| 8. | vendere | comprare | restituire |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | «senza eccezioni» 表示无一例外。tutti 与阳性复数名词 cittadini 搭配，用法是 tutti i cittadini。 |\n| S3.2 | A | «quella naturale» 和 «quella … con le bollicine» 一共列出两种水。due 是基数词。 |\n| S3.3 | C | «con le bollicine» 表示有气泡。gasata 用阴性单数形式，与 acqua 一致。 |\n| S3.4 | B | «quattro centesimi» 是价格。主语 «Un litro» 是单数，用 costare 的第三人称单数 costa。 |\n| S3.5 | A | «cioè cento centesimi» 说明这个金额是一欧元。un euro 中，euro 是阳性单数名词。 |\n| S3.6 | C | «pagare in contanti» 指付现金。25 升才需要一欧元，每升仅四分，因此这里用硬币付款。le monete 是阴性复数。 |\n| S3.7 | A | «se paghi di più, non ti dà soldi indietro» 说的是多付的钱不会退回。dare il resto 意为“找零”。 |\n| S3.8 | B | «La tessera è in vendita» 表示这张卡在出售。puoi 后接动词原形 comprare。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "A",
+    "S3.3": "C",
+    "S3.4": "B",
+    "S3.5": "A",
+    "S3.6": "C",
+    "S3.7": "A",
+    "S3.8": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "casetta",
+      "categoria": "nome femminile",
+      "zh": "小屋",
+      "en": "small hut",
+      "esempio": "La tessera è in vendita alla casetta."
+    },
+    {
+      "parola": "bollicine",
+      "categoria": "nome femminile plurale",
+      "zh": "小气泡",
+      "en": "small bubbles",
+      "esempio": "Ci sono due tipi di acqua: quella naturale, senza bollicine, e quella gasata, con le bollicine."
+    },
+    {
+      "parola": "centesimi",
+      "categoria": "nome maschile plurale",
+      "zh": "欧分",
+      "en": "cents",
+      "esempio": "Un litro costa quattro centesimi, sia per l’acqua naturale sia per quella con le bollicine."
+    },
+    {
+      "parola": "in contanti",
+      "categoria": "locuzione avverbiale",
+      "zh": "用现金",
+      "en": "in cash",
+      "esempio": "Puoi pagare in contanti con le monete."
+    },
+    {
+      "parola": "tessera",
+      "categoria": "nome femminile",
+      "zh": "卡",
+      "en": "card",
+      "esempio": "Puoi anche pagare con una tessera."
+    }
+  ]
+}

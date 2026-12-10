@@ -1,0 +1,54 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "Una domenica al Museo dei Girolamini",
+    "S3_TEXT_WITH_GAPS": "Domenica __3 (0)__ maggio 2026 torna la #domenicalmuseo. Quel giorno, nei musei statali, entrare è __(1)__: non si paga. Anche la Chiesa-Museo dei Girolamini partecipa. Si __(2)__ da Piazza dei Girolamini, su via dei Tribunali, a partire dalle 8.30. Per l’occasione il museo resta aperto __(3)__ alle 17.30, ma dopo le 16.45 non si può più entrare.\n\nI biglietti si possono __(4)__ dal sito di Musei Italiani o dall’app Musei Italiani. Chi preferisce prenderli sul posto può usare i totem __(5)__ del museo.\n\nPer proteggere le persone e le opere, cioè per motivi di __(6)__, la Biblioteca e la mostra *Rinascimento meridionale. La biblioteca di Andrea Matteo III Acquaviva* restano __(7)__ al pubblico durante la giornata gratuita. Biblioteca e mostra riaprono il 4 __(8)__ 2026, il giorno dopo.",
+    "S3_OPT0_A": "3",
+    "S3_OPT0_B": "4",
+    "S3_OPT0_C": "5",
+    "S3_OPTION_ROWS": "| 1. | caro | gratuito | vietato |\n| 2. | esce | torna | entra |\n| 3. | fino | prima | intorno |\n| 4. | scaricare | pagare | spedire |\n| 5. | digitali | cartacei | telefonici |\n| 6. | restauro | trasloco | sicurezza |\n| 7. | chiuse | aperte | affollate |\n| 8. | marzo | maggio | giugno |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | «Non si paga» indica che l’ingresso è gratuito. 中文：不收费，选表示“免费”的形容词。 |\n| S3.2 | C | «A partire dalle 8.30» indica da quando si può accedere al museo, mentre «da Piazza dei Girolamini» indica il punto d’ingresso. 中文：这里说的是从广场进入博物馆。 |\n| S3.3 | A | «Resta aperto … alle 17.30» indica l’ora di chiusura. 中文：fino alle 表示“直到几点”。 |\n| S3.4 | A | «Dal sito … o dall’app» indica da dove si ottengono i biglietti gratuiti. 中文：scaricare 表示从网站或应用下载。 |\n| S3.5 | A | «Prenderli sul posto» e «usare i totem» indicano l’uso dei terminali del museo. 中文：digitali 修饰复数名词 totem，指现场电子终端。 |\n| S3.6 | C | La chiusura vale «durante la giornata gratuita» e i due spazi riaprono «il giorno dopo». La frase «per proteggere le persone e le opere» chiarisce il motivo. 中文：per motivi di sicurezza 表示“出于安全原因”。 |\n| S3.7 | A | «Biblioteca e mostra riaprono» indica che durante la giornata gratuita sono chiuse. 中文：riaprono 意为“重新开放”，chiuse 与两个阴性名词一致。 |\n| S3.8 | B | La domenica al museo è il «3 maggio 2026» e la riapertura è «il giorno dopo». 中文：5 月 3 日的第二天是 5 月 4 日。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "C",
+    "S3.3": "A",
+    "S3.4": "A",
+    "S3.5": "A",
+    "S3.6": "C",
+    "S3.7": "A",
+    "S3.8": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "statali",
+      "categoria": "aggettivo plurale",
+      "zh": "国立的",
+      "en": "state-run",
+      "esempio": "nei musei statali"
+    },
+    {
+      "parola": "a partire dalle",
+      "categoria": "locuzione",
+      "zh": "从……点起",
+      "en": "starting at",
+      "esempio": "a partire dalle 8.30"
+    },
+    {
+      "parola": "sul posto",
+      "categoria": "locuzione avverbiale",
+      "zh": "在现场",
+      "en": "on site",
+      "esempio": "prenderli sul posto"
+    },
+    {
+      "parola": "riaprono",
+      "categoria": "verbo",
+      "zh": "重新开放",
+      "en": "reopen",
+      "esempio": "Biblioteca e mostra riaprono"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Racconta di una volta in cui hai preparato una sorpresa per qualcuno. Spiega per chi era la sorpresa, quale problema hai avuto durante i preparativi, come lo hai risolto e come ti sei sentito alla fine.",
+    "W2_PROMPT": "Un tuo amico ti ha prestato uno zaino per una gita. Scrivigli un’e-mail.",
+    "W2_REQ_1": "ringraziarlo per il prestito;",
+    "W2_REQ_2": "spiegargli perché lo zaino ti è stato utile durante la gita;",
+    "W2_REQ_3": "proporgli un giorno, un orario e un luogo per restituirglielo."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Sabato scorso ho aiutato mio fratello a preparare una torta per il compleanno di nostra madre. Volevamo farle una sorpresa, così abbiamo cominciato appena è uscita di casa. All'inizio è andato tutto bene, ma quando abbiamo acceso il forno ci siamo accorti che non funzionava. Mio fratello voleva comprare una torta già pronta. Io invece ho chiamato la vicina, che ci ha lasciato usare il suo forno. Mentre aspettavamo, abbiamo scritto un biglietto di auguri. Quando nostra madre è tornata, la cucina profumava ancora di cioccolato. Le abbiamo raccontato tutto e abbiamo riso insieme. Ero felice perché, nonostante un imprevisto, eravamo riusciti a farle una sorpresa.",
+    "MODEL_W1_PHRASES": "- **Volevamo farle una sorpresa** — 我们想给她一个惊喜。这里的 **le** 指妈妈。\n- **Appena è uscita di casa** — 她一出门（我们就开始了）。**appena** 表示紧接着发生。\n- **Ci siamo accorti che non funzionava** — 我们发现烤箱坏了。**accorgersi che** 表示“察觉到……”。\n- **Nonostante un imprevisto** — 尽管出了点意外。",
+    "MODEL_W2": "Ciao Luca,\n\ngrazie per avermi prestato lo zaino! Durante la gita ci ho messo il pranzo, due bottiglie d'acqua e anche la giacca. Era comodo da portare e avevo le mani libere per fare le foto.\n\nTi va di vederci giovedì alle sei davanti all'ingresso del parco? Così ti riporto lo zaino. Fammi sapere se per te va bene.\n\nA presto!\nGiulia",
+    "MODEL_W2_PHRASES": "- **Grazie per avermi prestato lo zaino** — 谢谢你把背包借给我。**prestare** 是“借给”。\n- **Ci ho messo il pranzo** — 我把午饭放进了背包。**ci** 在这里表示“放在里面”。\n- **Ti va di vederci giovedì?** — 你周四方便见个面吗？\n- **Fammi sapere se per te va bene** — 告诉我这样安排对你是否方便。"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "sorpresa",
+      "categoria": "nome femminile",
+      "zh": "惊喜",
+      "en": "surprise",
+      "esempio": "Volevamo farle una sorpresa, così abbiamo cominciato appena è uscita di casa."
+    },
+    {
+      "parola": "biglietto di auguri",
+      "categoria": "locuzione nominale",
+      "zh": "贺卡",
+      "en": "greeting card",
+      "esempio": "Mentre aspettavamo, abbiamo scritto un biglietto di auguri."
+    },
+    {
+      "parola": "imprevisto",
+      "categoria": "nome maschile",
+      "zh": "意外情况",
+      "en": "unexpected problem",
+      "esempio": "Ero felice perché, nonostante un imprevisto, eravamo riusciti a farle una sorpresa."
+    },
+    {
+      "parola": "zaino",
+      "categoria": "nome maschile",
+      "zh": "背包",
+      "en": "backpack",
+      "esempio": "Così ti riporto lo zaino."
+    }
+  ]
+}

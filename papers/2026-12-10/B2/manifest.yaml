@@ -1,0 +1,154 @@
+exam: cils
+level: B2
+session: '2026-12-10'
+title: CILS DUE — B2 · Esercitazione
+status: published
+sources:
+- url: https://www.focus.it/scienza/scienze/mistero-risolto-negli-abissi-ecco-cos-e-la-sfera-dorata-trovata-in-alaska
+  title: 'Risolto il mistero della “sfera dorata”: non era un uovo alieno, ma la traccia
+    di una rara creatura'
+  publisher: Focus
+  id: T1
+  accessed: '2026-08-08'
+  origin: pool/62c1decc61bb.md
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: I termini specialistici sono spiegati nel contesto; la catena ipotesi,
+    osservazione, conferma richiede inferenze tipiche della divulgazione B2.
+  words_used: 505
+- url: https://www.unipd.it/trasparenza/accesso-civico
+  title: Accesso civico
+  publisher: Università di Padova
+  id: T2
+  accessed: '2026-11-19'
+  origin: pool/b8a89a1639d2.md
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: La subordinazione e il lessico amministrativo («motivata opposizione»,
+    «riesame») richiedono l’esplicitazione dei soggetti e periodi più brevi per il
+    B2.
+  words_used: 467
+- url: https://turistipercaso.it/diari-di-viaggio/3-giorni-a-barcellona-con-gli-amici.html
+  title: 'Risate, inclusione e salti acrobatici: come trascorrere 3 giorni a Barcellona
+    con gli amici'
+  publisher: Turisti per Caso
+  id: T3
+  accessed: '2026-08-07'
+  origin: pool/8d0ecff906e7.md
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: Il racconto alterna imperfetto, passato e presente narrativo. I rimandi
+    ai luoghi e le battute colloquiali sostengono la ricostruzione cronologica al
+    B2.
+  words_used: 368
+- url: https://www.viaggiapiccoli.com/malta-mare-spiagge/
+  title: 'Malta mare e spiagge: le baie più belle dell’isola'
+  publisher: Viaggiapiccoli
+  id: T4
+  accessed: '2026-08-08'
+  origin: pool/91032868794d.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Periodi ipotetici, pronomi relativi e riferimenti spaziali sostengono
+    una descrizione di viaggio al livello B2.
+  words_used: 237
+- url: https://www.treccani.it/magazine/atlante/notizie/la-cultura-come-strumento-di-dialogo-e-confronto-intervista-ad-antonio-tajani.html
+  title: La cultura come strumento di dialogo e confronto. Intervista ad Antonio Tajani
+  publisher: Treccani
+  id: T5
+  accessed: '2026-08-07'
+  origin: pool/ab17e971057d.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: Il lessico astratto («attrattività», «italofonia») e i periodi densi
+    sono resi in un resoconto indiretto, che conserva il contenuto dell’intervista
+    e consente una lettura al B2.
+  words_used: 227
+- url: https://www.ansa.it/sito/notizie/cultura/arte/2026/07/25/mic-e-mitur-apertura-serale-straordinaria-grandi-monumenti-si-parte-da-roma-e-milano_b2722d2d-0663-457f-ae81-0313b62d0e4c.html
+  title: 'Mic e MiTur, apertura serale straordinaria grandi monumenti: si parte da
+    Roma e Milano'
+  publisher: ANSA
+  id: T6
+  accessed: '2026-08-06'
+  origin: pool/acfbd1054be2.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: Il lessico dei servizi culturali e gli obiettivi di gestione dei flussi
+    sostengono una prova lessicale B2 tratta da una breve notizia B1.
+  words_used: 214
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/B2.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-12-10'
+  - stage: corpus
+    at: '2026-12-10'
+  - stage: authoring
+    at: '2026-12-10T03:53:14+00:00'
+  - stage: blind_validation
+    at: '2026-12-10T03:55:12+00:00'
+    agreement: 87/87
+    flags: 6
+    result: fail
+  - stage: reconcile
+    at: '2026-12-10T03:57:18+00:00'
+    round: 1
+    fixed_items:
+    - L2.6
+    - L3
+    - S1.1
+    - S2.2
+    - S3.4
+    - S3.13
+  - stage: blind_validation
+    at: '2026-12-10T03:58:37+00:00'
+    agreement: 87/87
+    flags: 5
+    result: fail
+  - stage: reconcile
+    at: '2026-12-10T04:01:35+00:00'
+    round: 2
+    fixed_items:
+    - L2.6
+    - S2.3
+    - S2.4
+    - S2.5
+    - S2.9
+  - stage: blind_validation
+    at: '2026-12-10T04:02:56+00:00'
+    agreement: 87/87
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-12-10T04:02:56+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:02:56+00:00'
+    result: pass
+    issues: 0
+  - stage: format_audit
+    at: '2026-12-10T04:07:54+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:07:54+00:00'
+    result: pass
+    issues: 0
+  pdf_print_style: '@media print { hr:has(+ h1) { display: none } }'
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 87
+  final_agreement: 87
+  agreement: 87/87
+  flags: 0
+  mismatches: 0
+  result: pass

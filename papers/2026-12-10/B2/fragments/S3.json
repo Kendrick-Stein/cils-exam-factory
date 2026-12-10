@@ -1,0 +1,62 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "APERTURE SERALI A ROMA E MILANO",
+    "S3_TEXT_WITH_GAPS": "Sabato 1° agosto 2026 prese il __via (0)__ un'iniziativa del Ministero della cultura, del Ministero del turismo e del Comune di Milano. La sperimentazione si protrasse fino alla __(1)__ del mese, con aperture serali fino a quattro ore oltre l'orario __(2)__. A Roma il progetto riguardò due monumenti di __(3)__ statale, il Colosseo e il Pantheon. A Milano interessò un monumento civico, il Castello Sforzesco.\n\nLo scopo era agevolare i turisti e distribuire meglio il __(4)__ dei visitatori. Le aperture prolungate permettevano di visitare i monumenti nelle ore in cui il caldo era meno __(5)__ e in fasce orarie più facilmente __(6)__ con gli impegni di lavoro.\n\nAl Colosseo il prolungamento era __(7)__ ai soli venerdì e sabato, dalle 19:45 alle 23:30. Il Pantheon restava aperto dalle 19:00 alle 23:00, fatta __(8)__ per il giovedì. Al Castello Sforzesco l'estensione andava dalle 17:30 alle 19:30.\n\nPer tutto agosto, con un biglietto a __(9)__ ridotta, al Castello si poteva __(10)__ alle sale del Museo di Arte Antica e vedere la Pietà Rondanini, di cui Michelangelo è l'__(11)__. Lo stesso biglietto dava inoltre __(12)__ di visitare «Passione e Disegno». La mostra era __(13)__ nelle Salette della Grafica, dove il pubblico poteva __(14)__ capolavori che __(15)__ da Leonardo da Vinci a Keith Haring.",
+    "S3_OPT0_A": "via",
+    "S3_OPT0_B": "turno",
+    "S3_OPT0_C": "ritmo",
+    "S3_OPT0_D": "passo",
+    "S3_OPTION_ROWS": "| 1. | vigilia | fine | pausa | apertura |\n| 2. | notturno | saltuario | inaugurale | consueto |\n| 3. | proprietà | tradizione | memoria | capienza |\n| 4. | seguito | ritratto | flusso | profilo |\n| 5. | puntuale | intenso | disponibile | lieve |\n| 6. | coincidenti | intercambiabili | alternabili | conciliabili |\n| 7. | limitato | paragonato | affidato | imputato |\n| 8. | richiesta | verifica | eccezione | rinuncia |\n| 9. | tariffa | capienza | distanza | frequenza |\n| 10. | aderire | assistere | ricorrere | accedere |\n| 11. | erede | autore | ospite | allievo |\n| 12. | avviso | segno | diritto | conto |\n| 13. | attribuita | tradotta | restaurata | allestita |\n| 14. | ammirare | commissionare | restaurare | custodire |\n| 15. | circolavano | spaziavano | si ritiravano | si ispiravano |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | «Si protrasse fino alla fine del mese» indica che l'iniziativa durò fino all'ultimo giorno di agosto. «Fino alla fine del mese» 意为“持续到月底”。 |\n| S3.2 | D | «Fino a quattro ore oltre l'orario consueto» prende come riferimento l'orario normalmente in vigore. 「consueto」指平时的开放时间。 |\n| S3.3 | A | «Due monumenti di proprietà statale» e «un monumento civico» distinguono i siti in base all'ente a cui appartengono. 这里区分国有古迹与市属古迹。 |\n| S3.4 | C | In «distribuire meglio il flusso dei visitatori», «flusso» indica il movimento delle persone che arrivano nelle diverse fasce orarie. 「flusso dei visitatori」指游客人流。 |\n| S3.5 | B | «Nelle ore in cui il caldo era meno intenso» individua le ore in cui il caldo si faceva sentire di meno. 「intenso」描述炎热的程度。 |\n| S3.6 | D | «Conciliabili con gli impegni di lavoro» indica orari di visita che si possono far combaciare con i propri impegni. 「conciliabile con」意为“可与……协调”。 |\n| S3.7 | A | «Ai soli venerdì e sabato» delimita i giorni interessati dal prolungamento. 「limitato a」意为“仅限于”。 |\n| S3.8 | C | «Fatta eccezione per il giovedì» esclude quel giorno dall'orario prolungato del Pantheon. 「fatta eccezione per」意为“除……外”。 |\n| S3.9 | A | «Un biglietto a tariffa ridotta» indica un biglietto venduto a un prezzo inferiore. 「tariffa ridotta」指优惠票价。 |\n| S3.10 | D | «Accedere alle sale del Museo di Arte Antica» significa entrare negli spazi aperti alla visita. 「accedere a」意为“进入”。 |\n| S3.11 | B | «La Pietà Rondanini, di cui Michelangelo è l'autore» identifica l'artista che ha realizzato l'opera. 「autore」在这里指艺术品的创作者。 |\n| S3.12 | C | «Lo stesso biglietto dava inoltre diritto di visitare» indica che la visita alla mostra era compresa nel biglietto. 「dare diritto di」表示凭票即可参观。 |\n| S3.13 | D | «La mostra era allestita nelle Salette della Grafica» indica in quali sale erano esposte le opere. 「allestire una mostra」意为“布置展览”。 |\n| S3.14 | A | «Il pubblico poteva ammirare capolavori» descrive ciò che i visitatori facevano davanti alle opere esposte. 「ammirare」在此指观赏展品。 |\n| S3.15 | B | «Spaziavano da Leonardo da Vinci a Keith Haring» indica l'ampiezza della selezione attraverso due nomi. 「spaziare da … a …」意为“范围从……到……”。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "D",
+    "S3.3": "A",
+    "S3.4": "C",
+    "S3.5": "B",
+    "S3.6": "D",
+    "S3.7": "A",
+    "S3.8": "C",
+    "S3.9": "A",
+    "S3.10": "D",
+    "S3.11": "B",
+    "S3.12": "C",
+    "S3.13": "D",
+    "S3.14": "A",
+    "S3.15": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "si protrasse",
+      "categoria": "verbo pronominale",
+      "zh": "持续",
+      "en": "continued",
+      "esempio": "La sperimentazione si protrasse fino alla __(1)__ del mese"
+    },
+    {
+      "parola": "civico",
+      "categoria": "aggettivo",
+      "zh": "市属的",
+      "en": "municipal",
+      "esempio": "A Milano interessò un monumento civico, il Castello Sforzesco."
+    },
+    {
+      "parola": "agevolare",
+      "categoria": "verbo",
+      "zh": "为……提供便利",
+      "en": "to make things easier for",
+      "esempio": "Lo scopo era agevolare i turisti e distribuire meglio il __(4)__ dei visitatori."
+    },
+    {
+      "parola": "fasce orarie",
+      "categoria": "locuzione nominale",
+      "zh": "时段",
+      "en": "time slots",
+      "esempio": "in fasce orarie più facilmente __(6)__ con gli impegni di lavoro"
+    }
+  ]
+}

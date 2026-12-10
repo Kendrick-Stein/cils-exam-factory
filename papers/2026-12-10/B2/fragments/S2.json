@@ -1,0 +1,49 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "Una lingua come occasione di incontro",
+    "S2_TEXT_WITH_GAPS": "Nel presentare l’intervista per il centenario della Treccani, gli autori *(ricordare)* __ricordano (0)__ che l’incontro è legato anche all’uscita dell’Atlante geopolitico. Fu allora che Massimo Bray *(rivolgere)* __(1)__ alcune domande ad Antonio Tajani. Prima che il ministro *(rispondere)* __(2)__, Bray presentò un’attività che oggi l’istituto *(svolgere)* __(3)__ con il suo Osservatorio. I collaboratori *(registrare)* __(4)__ quotidianamente gli usi dell’italiano. I risultati sono consultabili nel Vocabolario, disponibile anche online per chiunque desideri conoscere gli usi e le trasformazioni della lingua. Questo lavoro permette di *(seguire)* __(5)__ i cambiamenti della lingua.\n\nBray chiede quale importanza l’italiano *(potere)* __(6)__ avere nella diplomazia culturale. Quell’anno il ministro *(decidere)* __(7)__ di sostenere l’italofonia. Dopo *(definire)* __(8)__ l’italiano uno strumento di dialogo, Tajani ne ricorda il legame con l’arte, con i sapori della cucina e con la storia di un paese conosciuto in tutto il mondo. Grazie all’italiano è possibile che persone diverse *(dialogare)* __(9)__ tra loro. Se la lingua non *(richiamare)* __(10)__ immagini condivise, *(essere)* __(11)__ più difficile spiegare il suo fascino.\n\nArte, paesaggi e cucina *(rendere)* __(12)__ riconoscibile l’Italia. Il recente riconoscimento UNESCO della cucina italiana *(citare)* __(13)__ come esempio. Non sorprende che il ministro *(considerare)* __(14)__ la lingua un mezzo che *(comunicare)* __(15)__ bellezza. Bray e Tajani *(descrivere)* __(16)__ aspetti della lingua e della cultura italiane. È importante che più persone *(imparare)* __(17)__ l’italiano e *(potere)* __(18)__ usarlo. Se si promuovesse l’italiano, il prestigio del Paese *(uscire)* __(19)__ rafforzato e le esportazioni *(beneficiare)* __(20)__ della sua diffusione.\n\n> *Forme richieste per i verbi tra parentesi*\n>\n> - *Indicativo, forma attiva: passato remoto (1), presente semplice (3, 4, 12, 15), passato prossimo (7, 16).*\n> - *Indicativo, forma passiva con essere: passato prossimo (13).*\n> - *Congiuntivo, forma semplice: imperfetto (2, 10), presente (6, 9, 14, 17, 18).*\n> - *Condizionale presente semplice (11, 19, 20). Infinito presente (5), infinito passato (8).*"
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | rivolse | indicativo passato remoto | S2.11 | sarebbe | condizionale presente |\n| S2.2 | rispondesse | congiuntivo imperfetto | S2.12 | rendono | indicativo presente |\n| S2.3 | svolge | indicativo presente | S2.13 | è stato citato | indicativo passato prossimo passivo |\n| S2.4 | registrano | indicativo presente | S2.14 | consideri | congiuntivo presente |\n| S2.5 | seguire | infinito presente | S2.15 | comunica | indicativo presente |\n| S2.6 | possa | congiuntivo presente | S2.16 | hanno descritto | indicativo passato prossimo |\n| S2.7 | ha deciso | indicativo passato prossimo | S2.17 | imparino | congiuntivo presente |\n| S2.8 | avere definito / aver definito | infinito passato | S2.18 | possano | congiuntivo presente |\n| S2.9 | dialoghino | congiuntivo presente | S2.19 | uscirebbe | condizionale presente |\n| S2.10 | richiamasse | congiuntivo imperfetto | S2.20 | beneficerebbero | condizionale presente |",
+    "ANS_S2_NOTES": "- **S2.1.** Il passato remoto di «rivolgere» presenta la radice irregolare «rivols-». 中文：简单过去时保留不规则词干。\n- **S2.8.** Dopo «dopo» l’infinito passato indica l’azione anteriore. Sono corrette sia «avere definito» sia «aver definito». 中文：先把意大利语称为对话工具，再指出它与艺术的联系。\n- **S2.10–11.** Nell’ipotesi si combinano il congiuntivo imperfetto e il condizionale presente. 中文：假设和结果用不同的语式。\n- **S2.13.** Nel passivo composto «stato» e «citato» concordano con «riconoscimento». 中文：两个分词都与阳性单数主语一致。"
+  },
+  "key": {
+    "S2.1": "rivolse",
+    "S2.2": "rispondesse",
+    "S2.3": "svolge",
+    "S2.4": "registrano",
+    "S2.5": "seguire",
+    "S2.6": "possa",
+    "S2.7": "ha deciso",
+    "S2.8": "avere definito || aver definito",
+    "S2.9": "dialoghino",
+    "S2.10": "richiamasse",
+    "S2.11": "sarebbe",
+    "S2.12": "rendono",
+    "S2.13": "è stato citato",
+    "S2.14": "consideri",
+    "S2.15": "comunica",
+    "S2.16": "hanno descritto",
+    "S2.17": "imparino",
+    "S2.18": "possano",
+    "S2.19": "uscirebbe",
+    "S2.20": "beneficerebbero"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "centenario",
+      "categoria": "nome maschile",
+      "zh": "百周年",
+      "en": "centenary",
+      "esempio": "per il centenario della Treccani"
+    },
+    {
+      "parola": "italofonia",
+      "categoria": "nome femminile",
+      "zh": "意大利语使用及其社群",
+      "en": "Italian-speaking world",
+      "esempio": "di sostenere l’italofonia"
+    }
+  ]
+}

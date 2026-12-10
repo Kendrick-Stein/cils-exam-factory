@@ -1,0 +1,58 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "Il prestito alla biblioteca Endidae",
+    "T2_TEXT": "Tutti possono prendere in prestito libri e altri materiali senza pagare. Prima, però, bisogna iscriversi alla biblioteca. Per farlo, compila e firma il modulo. Se hai meno di 18 anni, serve anche il permesso scritto di uno dei tuoi genitori. La tessera sanitaria serve anche come tessera della biblioteca. Portala con te quando ti iscrivi e quando prendi qualcosa in prestito.\n\nPuoi prendere fino a 5 libri e 6 materiali di altro tipo. Tra questi ultimi puoi prenderne al massimo 3 dello stesso tipo. Puoi tenere i libri per 30 giorni e gli altri materiali per 7 giorni. Se nessuno ha prenotato quello che hai preso, puoi tenerlo più a lungo. Per i libri hai 30 giorni in più, per gli altri materiali 7 giorni in più.\n\nPuoi leggere in biblioteca i dizionari, le enciclopedie, gli atlanti, i giornali quotidiani e le pubblicazioni ufficiali, ma non puoi portarli a casa. La stessa regola vale per l’ultimo numero delle riviste settimanali e mensili.",
+    "L2_ITEMS": "**1. Per prendere un libro in prestito bisogna iscriversi alla biblioteca.**  \nVero ○ Falso ○\n\n**2. Per iscriversi basta compilare il modulo senza firmarlo.**  \nVero ○ Falso ○\n\n**3. Chi ha 16 anni ha bisogno del permesso scritto di un genitore.**  \nVero ○ Falso ○\n\n**4. Dopo l’iscrizione bisogna portare la tessera sanitaria per prendere un libro in prestito.**  \nVero ○ Falso ○\n\n**5. Si possono prendere in prestito quattro materiali dello stesso tipo oltre ai libri.**  \nVero ○ Falso ○\n\n**6. Il prestito dei materiali diversi dai libri dura 30 giorni.**  \nVero ○ Falso ○\n\n**7. Se un’altra persona ha prenotato il libro, puoi tenerlo per altri 30 giorni.**  \nVero ○ Falso ○\n\n**8. Puoi leggere un quotidiano in biblioteca.**  \nVero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Vero | «Prima, però, bisogna iscriversi alla biblioteca». *Bisogna + 不定式*表示“必须做某事”。 |\n| L2.2 | Falso | «Compila e firma il modulo». 连词 *e* 连接两个都要做的动作，即填写和签名。 |\n| L2.3 | Vero | «Se hai meno di 18 anni, serve anche il permesso scritto di uno dei tuoi genitori». *Meno di* 表示“小于”，16 岁符合条件。 |\n| L2.4 | Vero | «Portala con te quando ti iscrivi e quando prendi qualcosa in prestito». *Portala* 中的 *la* 指前一句的 *tessera sanitaria*。 |\n| L2.5 | Falso | «Tra questi ultimi puoi prenderne al massimo 3 dello stesso tipo». *Questi ultimi* 指书以外的材料，*al massimo* 表示“最多”。 |\n| L2.6 | Falso | «Puoi tenere i libri per 30 giorni e gli altri materiali per 7 giorni». *Per + 时间段*表示持续时间，其他材料的借期是 7 天。 |\n| L2.7 | Falso | «Se nessuno ha prenotato quello che hai preso, puoi tenerlo più a lungo». *Se* 引出条件，*nessuno* 表示“没有人”。 |\n| L2.8 | Vero | «Puoi leggere in biblioteca […] i giornali quotidiani». *Puoi + 不定式*在这里表示“可以做某事”。 |"
+  },
+  "key": {
+    "L2.1": "V || Vero",
+    "L2.2": "F || Falso",
+    "L2.3": "V || Vero",
+    "L2.4": "V || Vero",
+    "L2.5": "F || Falso",
+    "L2.6": "F || Falso",
+    "L2.7": "F || Falso",
+    "L2.8": "V || Vero"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "in prestito",
+      "categoria": "locuzione",
+      "zh": "以借用的方式",
+      "en": "on loan",
+      "esempio": "Tutti possono prendere in prestito libri e altri materiali senza pagare."
+    },
+    {
+      "parola": "iscriversi",
+      "categoria": "verbo pronominale",
+      "zh": "登记，注册",
+      "en": "to register",
+      "esempio": "Prima, però, bisogna iscriversi alla biblioteca."
+    },
+    {
+      "parola": "modulo",
+      "categoria": "nome maschile",
+      "zh": "表格",
+      "en": "form",
+      "esempio": "Per farlo, compila e firma il modulo."
+    },
+    {
+      "parola": "tessera sanitaria",
+      "categoria": "nome femminile",
+      "zh": "医保卡",
+      "en": "health insurance card",
+      "esempio": "La tessera sanitaria serve anche come tessera della biblioteca."
+    },
+    {
+      "parola": "al massimo",
+      "categoria": "locuzione avverbiale",
+      "zh": "最多",
+      "en": "at most",
+      "esempio": "Tra questi ultimi puoi prenderne al massimo 3 dello stesso tipo."
+    }
+  ]
+}

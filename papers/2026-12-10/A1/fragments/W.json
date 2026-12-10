@@ -1,0 +1,44 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Descrivi la tua colazione a casa. Scrivi dove fai colazione, che cosa mangi e che cosa bevi.",
+    "W2_PROMPT": "Vuoi fare una torta, ma non hai una bilancia da cucina. Scrivi una breve e-mail alla tua vicina Sara per chiedere la sua bilancia in prestito. Chiedi quando puoi passare a prenderla."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Ogni mattina faccio colazione in cucina. Mi siedo vicino alla finestra. Mangio pane con la marmellata e bevo una tazza di latte. La domenica mangio anche una fetta di torta.\n\n**W.1（30 词）**：用一般现在时描述日常习惯。*Ogni mattina* 表示“每天早上”，*la domenica* 在这里表示“每逢星期日”。",
+    "MODEL_W1_PHRASES": "«faccio colazione»（吃早餐）、«vicino alla finestra»（在窗边）、«una tazza di latte»（一杯牛奶）、«una fetta di torta»（一块蛋糕）",
+    "MODEL_W2": "Ciao Sara,\n\nmi presti la tua bilancia da cucina per oggi? Quando posso passare a prenderla?\n\nGrazie!\nLuca\n\n**W.2（18 词，含称呼和署名）**：*Mi presti…?* 用来向对方借东西。*Prenderla* 里的 *la* 指阴性单数名词 *bilancia*。",
+    "MODEL_W2_PHRASES": "«mi presti»（你能借给我吗）、«per oggi»（今天用）、«posso passare a prenderla»（我可以过去取它）、«Grazie!»（谢谢！）"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "colazione",
+      "categoria": "sostantivo femminile",
+      "zh": "早餐",
+      "en": "breakfast",
+      "esempio": "Ogni mattina faccio colazione in cucina."
+    },
+    {
+      "parola": "finestra",
+      "categoria": "sostantivo femminile",
+      "zh": "窗户",
+      "en": "window",
+      "esempio": "Mi siedo vicino alla finestra."
+    },
+    {
+      "parola": "marmellata",
+      "categoria": "sostantivo femminile",
+      "zh": "果酱",
+      "en": "jam",
+      "esempio": "Mangio pane con la marmellata e bevo una tazza di latte."
+    },
+    {
+      "parola": "bilancia da cucina",
+      "categoria": "locuzione nominale",
+      "zh": "厨房秤",
+      "en": "kitchen scale",
+      "esempio": "mi presti la tua bilancia da cucina per oggi?"
+    }
+  ]
+}

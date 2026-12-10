@@ -1,0 +1,51 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Hai imparato a riparare la ruota di una bicicletta. Racconta dove hai imparato, chi ti ha aiutato e che cosa hai fatto alla fine.",
+    "W2_PROMPT": "Sabato vuoi andare a vedere il mercato dei libri usati. Scrivi un messaggio a un amico per invitarlo. Proponi un'ora e un posto per incontrarvi e chiedi se può venire."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Sabato scorso ho imparato a riparare la ruota della mia bicicletta nel cortile di casa. Mia zia mi ha aiutato. Prima ha trovato un buco nella camera d'aria. Poi ho messo una toppa e ho gonfiato la ruota. Alla fine ho fatto un giro nel cortile con mia zia.",
+    "MODEL_W1_PHRASES": "**W1.1（49 词）** · «ho imparato a riparare»（imparare a + 动词不定式） · «mi ha aiutato»（mi 放在助动词 ha 前） · «Poi ho messo»（用 poi 连接下一步） · «Alla fine ho fatto un giro»（用 alla fine 引出最后的动作）",
+    "MODEL_W2": "Ciao Luca, sabato vuoi venire con me al mercato dei libri usati? Possiamo incontrarci alle dieci davanti alla biblioteca. Mi fai sapere se puoi venire? A presto!",
+    "MODEL_W2_PHRASES": "**W2.1（27 词）** · «vuoi venire con me»（vuoi + 动词不定式，用来邀请） · «Possiamo incontrarci»（ci 接在动词不定式末尾） · «alle dieci»（用 alle 表示具体时间） · «Mi fai sapere se puoi venire?»（se 引出“是否能来”）"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "cortile",
+      "categoria": "sostantivo maschile",
+      "zh": "院子",
+      "en": "courtyard",
+      "esempio": "Alla fine ho fatto un giro nel cortile con mia zia."
+    },
+    {
+      "parola": "camera d'aria",
+      "categoria": "locuzione nominale femminile",
+      "zh": "内胎",
+      "en": "inner tube",
+      "esempio": "Prima ha trovato un buco nella camera d'aria."
+    },
+    {
+      "parola": "toppa",
+      "categoria": "sostantivo femminile",
+      "zh": "补片",
+      "en": "patch",
+      "esempio": "Poi ho messo una toppa e ho gonfiato la ruota."
+    },
+    {
+      "parola": "libri usati",
+      "categoria": "locuzione nominale maschile plurale",
+      "zh": "二手书",
+      "en": "used books",
+      "esempio": "Ciao Luca, sabato vuoi venire con me al mercato dei libri usati?"
+    },
+    {
+      "parola": "davanti alla biblioteca",
+      "categoria": "locuzione di luogo",
+      "zh": "在图书馆前面",
+      "en": "in front of the library",
+      "esempio": "Possiamo incontrarci alle dieci davanti alla biblioteca."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "A Darzo riaprono le vecchie miniere",
+    "T1_TEXT": "Darzo è un paese di circa 700 abitanti nel comune di Storo. Le sue miniere hanno aperto alla fine dell’Ottocento e sono rimaste in attività fino al 2009. Qui i minatori estraevano la barite, un minerale che la gente del posto chiama «l’oro bianco di Darzo». Oggi le miniere sono di nuovo aperte e, con le visite guidate, si possono conoscere i luoghi dove lavoravano i minatori.\n\nUno di loro, Salvatore Meneghini, ha cominciato a lavorare in miniera a 16 anni. Dopo 13 anni ha cambiato lavoro ed è passato alla teleferica. Ricorda che si alzava alle sei del mattino e che la giornata di lavoro finiva alle sette di sera.\n\nMolti minatori passavano le loro giornate in galleria o alla teleferica. Ora i visitatori possono entrare nelle officine, nella segheria e nella casa dei minatori. Questi edifici storici sono di nuovo aperti grazie ai lavori di ristrutturazione. Per questi lavori la Provincia, il comune di Storo e l’Associazione Miniere Darzo hanno collaborato a un investimento di 750 mila euro.\n\nEmanuele Armani, presidente dell’associazione, ricorda il suo motto: quando molte persone ricordano insieme, può nascere una nuova comunità.",
+    "L1_ITEMS": "**1. Le miniere di Darzo hanno smesso di funzionare**  \nA) alla fine dell’Ottocento.  \nB) nel 2009.  \nC) nel 2026.\n\n**2. Dopo 13 anni di lavoro in miniera, Salvatore Meneghini**  \nA) ha iniziato a fare la guida.  \nB) ha smesso di lavorare.  \nC) ha iniziato a lavorare alla teleferica.\n\n**3. Durante la visita si può entrare**  \nA) nella casa dei minatori.  \nB) nella sede del comune.  \nC) nella casa del presidente dell’associazione.\n\n**4. Secondo il motto dell’associazione, una nuova comunità può nascere quando le persone**  \nA) lavorano nello stesso posto.  \nB) ricordano insieme.  \nC) visitano la miniera per la prima volta."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | B | «sono rimaste in attività fino al 2009». `fino al` 表示时间终点，即矿山一直运营到 2009 年。 |\n| L1.2 | C | «Dopo 13 anni ha cambiato lavoro ed è passato alla teleferica». `dopo + 时间段` 表示这段时间过后。 |\n| L1.3 | A | «i visitatori possono entrare nelle officine, nella segheria e nella casa dei minatori». `nella` 是 `in + la`，这里表示进入某个场所。 |\n| L1.4 | B | «quando molte persone ricordano insieme, può nascere una nuova comunità». `quando` 引出新社群可能形成的情形。 |"
+  },
+  "key": {
+    "L1.1": "B",
+    "L1.2": "C",
+    "L1.3": "A",
+    "L1.4": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "minatori",
+      "categoria": "nome maschile plurale",
+      "zh": "矿工",
+      "en": "miners",
+      "esempio": "Qui i minatori estraevano la barite"
+    },
+    {
+      "parola": "visite guidate",
+      "categoria": "locuzione nominale femminile plurale",
+      "zh": "有导游带领的参观",
+      "en": "guided tours",
+      "esempio": "con le visite guidate, si possono conoscere i luoghi dove lavoravano i minatori"
+    },
+    {
+      "parola": "teleferica",
+      "categoria": "nome femminile",
+      "zh": "索道",
+      "en": "cableway",
+      "esempio": "Dopo 13 anni ha cambiato lavoro ed è passato alla teleferica."
+    },
+    {
+      "parola": "segheria",
+      "categoria": "nome femminile",
+      "zh": "锯木厂",
+      "en": "sawmill",
+      "esempio": "Ora i visitatori possono entrare nelle officine, nella segheria e nella casa dei minatori."
+    },
+    {
+      "parola": "ristrutturazione",
+      "categoria": "nome femminile",
+      "zh": "翻修",
+      "en": "renovation",
+      "esempio": "Questi edifici storici sono di nuovo aperti grazie ai lavori di ristrutturazione."
+    }
+  ]
+}

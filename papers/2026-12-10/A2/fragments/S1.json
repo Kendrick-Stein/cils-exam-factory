@@ -1,0 +1,60 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Castel Thun",
+    "S1_TEXT_WITH_GAPS": "__Il (0)__ castello della famiglia Thun sorge su una collina, poco sopra Vigo di Ton. Intorno al castello ci sono meleti e mura. L’edificio ha l’aspetto di una fortezza medievale ed è stato la casa dei Thun __(1)__ molti secoli.\n\nOggi hai la possibilità __(2)__ visitare le stanze e girare __(3)__ piedi nei cortili. Dai giardini puoi guardare verso __(4)__ Val di Non. Durante la visita puoi vedere tutti __(5)__ mobili originali esposti e tutti __(6)__ oggetti d’arte in mostra. Ci sono anche armi, porcellane e una ricca biblioteca. Il percorso ti aiuta __(7)__ capire com’era __(8)__ vita dei nobili di campagna tra __(9)__ Medioevo e l’età moderna e a conoscere __(10)__ vicino le loro abitudini."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | per | S1.6 | gli |\n| S1.2 | di | S1.7 | a |\n| S1.3 | a | S1.8 | la |\n| S1.4 | la | S1.9 | il |\n| S1.5 | i | S1.10 | da |",
+    "ANS_S1_NOTES": "- **S1.1** «è stato la casa dei Thun per molti secoli»。用 `per` 引出一个已结束阶段的持续时间。\n- **S1.2** «hai la possibilità di visitare»。名词 `possibilità` 后用 `di` 引出动词不定式。\n- **S1.3** «girare a piedi»。固定搭配 `a piedi` 表示步行。\n- **S1.4** «verso la Val di Non»。`Val di Non` 是山谷名，`val` 是阴性单数，定冠词用 `la`。\n- **S1.5** «tutti i mobili originali esposti»。这里用 `tutti` 加定冠词，表示展出的所有原有家具。`mobili` 是以普通辅音开头的阳性复数名词，定冠词用 `i`。\n- **S1.6** «tutti gli oggetti d’arte in mostra»。这里用 `tutti` 加定冠词，表示展出的所有艺术品。`oggetti` 是以元音开头的阳性复数名词，定冠词用 `gli`。\n- **S1.7** «ti aiuta a capire»。`aiutare qualcuno a fare qualcosa` 中，动词不定式前用 `a`。\n- **S1.8** «com’era la vita dei nobili di campagna»。这里指乡村贵族的生活，`vita` 是阴性单数，定冠词用 `la`。\n- **S1.9** «tra il Medioevo e l’età moderna»。历史时期名称 `Medioevo` 是阳性单数，定冠词用 `il`。\n- **S1.10** «conoscere da vicino le loro abitudini»。固定搭配 `da vicino` 在这里表示深入了解。"
+  },
+  "key": {
+    "S1.1": "per",
+    "S1.2": "di",
+    "S1.3": "a",
+    "S1.4": "la",
+    "S1.5": "i",
+    "S1.6": "gli",
+    "S1.7": "a",
+    "S1.8": "la",
+    "S1.9": "il",
+    "S1.10": "da"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "collina",
+      "categoria": "nome femminile",
+      "zh": "小山",
+      "en": "hill",
+      "esempio": "sorge su una collina"
+    },
+    {
+      "parola": "meleti",
+      "categoria": "nome maschile plurale",
+      "zh": "苹果园",
+      "en": "apple orchards",
+      "esempio": "ci sono meleti e mura"
+    },
+    {
+      "parola": "fortezza",
+      "categoria": "nome femminile",
+      "zh": "堡垒",
+      "en": "fortress",
+      "esempio": "una fortezza medievale"
+    },
+    {
+      "parola": "cortili",
+      "categoria": "nome maschile plurale",
+      "zh": "庭院",
+      "en": "courtyards",
+      "esempio": "nei cortili"
+    },
+    {
+      "parola": "abitudini",
+      "categoria": "nome femminile plurale",
+      "zh": "习惯",
+      "en": "habits",
+      "esempio": "le loro abitudini"
+    }
+  ]
+}

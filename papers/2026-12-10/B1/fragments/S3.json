@@ -1,0 +1,62 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "Green Kids Village a Folgaria",
+    "S3_TEXT_WITH_GAPS": "Sabato 1 agosto, Piazza Marconi, nel __centro (0)__ di Folgaria, ha ospitato il Green Kids Village. La giornata era rivolta alle __(1)__, con proposte pensate per adulti e bambini, e a chiunque volesse imparare a rispettare la __(2)__, con particolare attenzione alla protezione della montagna.\n\nDall'inizio alla fine della giornata, Alpe Cimbra ha proposto __(3)__ in cui i partecipanti potevano svolgere attività creative. Il programma prevedeva anche momenti di __(4)__ per far divertire il pubblico. Lo scopo era far capire ai partecipanti che anche il loro __(5)__ quotidiano conta quando si tratta di proteggere l'ambiente.\n\nDurante l'evento ha fatto __(6)__ a Folgaria anche il Summer Eco Tour, un villaggio __(7)__ che si sposta tra alcune note __(8)__ turistiche italiane. Le sue iniziative riguardano l'__(9)__ e il pubblico vi prende parte in modo __(10)__, svolgendo le attività in prima persona.\n\nTra le __(11)__ della giornata c'erano anche «I giochi di una volta». Il nome richiamava il __(12)__: si trattava di giochi __(13)__, già conosciuti molti anni fa. Con questi giochi gli organizzatori volevano far __(14)__ insieme grandi e piccoli. L'intera giornata univa il divertimento alla __(15)__ dell'ambiente.",
+    "S3_OPT0_A": "centro",
+    "S3_OPT0_B": "bosco",
+    "S3_OPT0_C": "porto",
+    "S3_OPT0_D": "campeggio",
+    "S3_OPTION_ROWS": "| 1 | squadre | famiglie | classi | comitive |\n| 2 | cultura | storia | cucina | natura |\n| 3 | laboratori | concerti | tornei | spettacoli |\n| 4 | riposo | studio | animazione | silenzio |\n| 5 | stipendio | comportamento | orario | abbigliamento |\n| 6 | coda | carriera | fatica | tappa |\n| 7 | itinerante | stabile | sotterraneo | galleggiante |\n| 8 | stagioni | tariffe | località | riviste |\n| 9 | elettronica | ecologia | astronomia | economia |\n| 10 | virtuale | indiretto | passivo | diretto |\n| 11 | proposte | pause | regole | spese |\n| 12 | futuro | presente | passato | domani |\n| 13 | recenti | tradizionali | inediti | futuristici |\n| 14 | cantare | leggere | disegnare | giocare |\n| 15 | tutela | descrizione | misurazione | decorazione |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | **famiglie**. «Proposte pensate per adulti e bambini» indica che la giornata si rivolge alle famiglie. |\n| S3.2 | D | **natura**. «Protezione della montagna» chiarisce che il rispetto riguarda la natura. |\n| S3.3 | A | **laboratori**. I partecipanti potevano «svolgere attività creative». 在这里，laboratori 指参与者亲自动手的工作坊。 |\n| S3.4 | C | **animazione**. Lo scopo di questi momenti era «far divertire il pubblico». 这里的 animazione 指活跃现场气氛的娱乐活动。 |\n| S3.5 | B | **comportamento**. «Proteggere l'ambiente» è lo scopo a cui possono contribuire le azioni di ogni giorno. |\n| S3.6 | D | **tappa**. Il Summer Eco Tour «si sposta» e in quella giornata è arrivato «a Folgaria». Fare tappa 指在行程中的某一站停留。 |\n| S3.7 | A | **itinerante**. Il villaggio «si sposta» tra più luoghi. Itinerante 指在不同地点巡回的。 |\n| S3.8 | C | **località**. Il villaggio «si sposta tra» luoghi turistici, come Folgaria. 这里的 località 指地点或城镇。 |\n| S3.9 | B | **ecologia**. Il nome «Summer Eco Tour» e lo scopo di «proteggere l'ambiente» indicano il tema delle iniziative. |\n| S3.10 | D | **diretto**. «Svolgendo le attività in prima persona» indica che il pubblico partecipa direttamente. In prima persona 指亲自参与。 |\n| S3.11 | A | **proposte**. «I giochi di una volta» erano un'attività offerta durante la giornata. |\n| S3.12 | C | **passato**. «Di una volta» e «molti anni fa» rimandano al passato. Di una volta 意为“从前的”。 |\n| S3.13 | B | **tradizionali**. Il titolo «I giochi di una volta» presenta giochi «già conosciuti molti anni fa». |\n| S3.14 | D | **giocare**. «Con questi giochi» indica che adulti e bambini erano invitati a giocare insieme. |\n| S3.15 | A | **tutela**. «Proteggere l'ambiente» chiarisce l'obiettivo della giornata. Tutela 在这里意为“保护”。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "D",
+    "S3.3": "A",
+    "S3.4": "C",
+    "S3.5": "B",
+    "S3.6": "D",
+    "S3.7": "A",
+    "S3.8": "C",
+    "S3.9": "B",
+    "S3.10": "D",
+    "S3.11": "A",
+    "S3.12": "C",
+    "S3.13": "B",
+    "S3.14": "D",
+    "S3.15": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "ha ospitato",
+      "categoria": "verbo",
+      "zh": "接待了；举办了",
+      "en": "hosted",
+      "esempio": "La biblioteca ha ospitato un incontro con una scrittrice."
+    },
+    {
+      "parola": "svolgere",
+      "categoria": "verbo",
+      "zh": "开展；进行",
+      "en": "to carry out",
+      "esempio": "Gli alunni possono svolgere questa attività in piccoli gruppi."
+    },
+    {
+      "parola": "in prima persona",
+      "categoria": "locuzione avverbiale",
+      "zh": "亲自",
+      "en": "personally",
+      "esempio": "Durante il laboratorio, i bambini hanno preparato il pane in prima persona."
+    },
+    {
+      "parola": "di una volta",
+      "categoria": "locuzione aggettivale",
+      "zh": "从前的；老式的",
+      "en": "from days gone by",
+      "esempio": "Mia nonna mi ha insegnato alcuni giochi di una volta."
+    }
+  ]
+}

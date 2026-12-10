@@ -1,0 +1,159 @@
+exam: cils
+level: B1
+session: '2026-12-10'
+title: CILS UNO — B1 · Esercitazione
+status: published
+sources:
+- id: T1
+  url: https://edu.inaf.it/gianni-rodari/
+  title: Gianni Rodari
+  publisher: EduINAF
+  accessed: '2026-12-10'
+  origin: live; pool/4bcc371bf850.md
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: Riunire la biografia per ragazzi e la parte per adulti; rendere espliciti
+    i legami tra scuola, giornale e scrittura senza aggiungere episodi.
+  words_used: 407
+- id: T2
+  url: https://www.comune.bologna.it/novita/comunicati-stampa/tutta-mia-la-notte-approvato-un-protocollo-dintenti-e-un-manifesto-condiviso-la-sicurezza
+  title: “Tutta mia la notte”, approvato un protocollo d’intenti e un Manifesto condiviso
+    per la sicurezza partecipata e la prevenzione della violenza di genere nei luoghi
+    dell’intrattenimento notturno
+  publisher: Comune di Bologna
+  accessed: '2026-08-07'
+  origin: pool/6e0feda9a583.md
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: Accorciare i periodi amministrativi; mantenere il calendario e gli impegni
+    della rete.
+  published: '2026-07-03'
+  words_used: 310
+- id: T3
+  url: https://turistipercaso.it/diari-di-viaggio/pomeriggio-a-ferrara.html
+  title: Pomeriggio a Ferrara
+  publisher: Turisti per Caso
+  accessed: '2026-12-10'
+  origin: live; pool/f89282d824b9.md
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: Selezionare una passeggiata, chiarire i rimandi e dividere in undici
+    parti. Percorso storico; omettere le tariffe del 2007.
+  published: '2007-05-04'
+  words_used: 259
+- id: T4
+  url: https://www.ansa.it/sito/notizie/cultura/tv/2026/05/25/storia-pop-100-pillole-rai-per-raccontare-il-passato-con-il-linguaggio_0ab765ec-c999-438b-8625-45ae21f1f320.html
+  title: Storia Pop, 100 pillole Rai per raccontare il passato con il linguaggio di
+    oggi
+  publisher: ANSA
+  accessed: '2026-08-02'
+  origin: pool/7aa7c4fc9ad1.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Mantenere i fatti sulla serie televisiva e ridurre citazioni ed elenchi
+    per il cloze.
+  published: '2026-05-25'
+  words_used: 246
+- id: T5
+  url: https://www.gamberorosso.it/notizie/vino/evoluzione-vendite-modello-bordeaux-intervista-sarzi-amade-massimo-bernardi/
+  title: 'Meno négociant, più incontri diretti: così la crisi ha cambiato il modello
+    Bordeaux. Intervista a Sarzi Amadé'
+  publisher: Gambero Rosso
+  accessed: '2026-08-06'
+  origin: pool/b9f5a61be0fd.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: Semplificare il lessico specialistico; collocare le forme verbali nella
+    cornice temporale del colloquio.
+  published: '2026-04-02'
+  words_used: 217
+- id: T6
+  url: https://www.visittrentino.info/it/guida/cosa-fare/eventi/summer-eco-tour-folgaria_e_133501352
+  title: Green Kids Village
+  publisher: Visit Trentino
+  accessed: '2026-08-06'
+  origin: pool/0306b636e74e.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: Presentare la giornata di agosto come evento passato, mantenendo località,
+    organizzatori e attività.
+  words_used: 185
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/B1.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-12-10'
+  - stage: corpus
+    at: '2026-12-10'
+  - stage: authoring
+    at: '2026-12-10T03:58:38+00:00'
+  - stage: assembly
+    at: '2026-12-10T03:58:38+00:00'
+  - stage: blind_validation
+    at: '2026-12-10T03:59:52+00:00'
+    agreement: 87/87
+    flags: 11
+    result: fail
+  - stage: reconcile
+    at: '2026-12-10T04:02:32+00:00'
+    round: 1
+    fixed_items:
+    - S1.1
+    - S1.3
+    - S1.7
+    - S1.12
+    - S1.13
+    - S1.14
+    - S1.15
+    - S1.16
+    - S1.20
+    - S2.8
+    - S2.9
+  - stage: blind_validation
+    at: '2026-12-10T04:03:04+00:00'
+    agreement: 87/87
+    flags: 1
+    result: fail
+  - stage: reconcile
+    at: '2026-12-10T04:04:37+00:00'
+    round: 2
+    fixed_items:
+    - S2.3
+  - stage: blind_validation
+    at: '2026-12-10T04:04:59+00:00'
+    agreement: 87/87
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-12-10T04:05:07+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:05:07+00:00'
+    result: pass
+    issues: 0
+  - stage: format_audit
+    at: '2026-12-10T04:07:54+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-10T04:07:54+00:00'
+    result: pass
+    issues: 0
+  pdf_print_style: '@media print { hr:has(+ h1) { display: none } }'
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 87
+  final_agreement: 87
+  agreement: 87/87
+  flags: 0
+  mismatches: 0
+  result: pass

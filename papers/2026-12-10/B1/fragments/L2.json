@@ -1,0 +1,57 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "«Tutta mia la notte», aperte le adesioni alla rete per una vita notturna più sicura",
+    "T2_TEXT": "Nei giorni scorsi la Giunta ha approvato il protocollo «Tutta mia la notte». L'accordo punta a prevenire la violenza di genere nei luoghi in cui ci si diverte di notte. L'obiettivo è creare una rete che riunisca locali notturni e manifestazioni culturali che si ripetono nel tempo.\n\nIl protocollo indica tre modi per rendere questi spazi più sicuri. Il primo è lavorare sulla prevenzione: il personale deve ricevere una formazione e le informazioni ufficiali devono essere chiare, così da scoraggiare molestie e abusi. Il secondo riguarda i momenti di pericolo. In questi casi bisogna intervenire subito, cercare di calmare la situazione e mettere al primo posto la sicurezza della vittima. Il terzo riguarda quello che succede dopo l'episodio. I locali devono offrire assistenza e mettere le persone in contatto diretto con i servizi del territorio, come i centri antiviolenza e quelli che lavorano con chi ha commesso violenza.\n\nCirca trenta persone che gestiscono locali hanno già partecipato a una prima formazione. Durante gli incontri hanno potuto spiegare le proprie esigenze e dare suggerimenti. Ora è disponibile online l'avviso pubblico per entrare nella rete e aderire al Manifesto «Tutta mia la notte». L'avviso resta aperto fino a giugno 2027. Le domande vengono esaminate a settembre, a gennaio e a giugno.\n\nIl Manifesto spiega come mettere in pratica il protocollo. I locali che lo firmano si impegnano a seguirne le indicazioni nella gestione quotidiana dei propri spazi. Per chi aderisce, la sicurezza comprende sia la vigilanza sia il modo in cui ci si prende cura delle persone. Il Manifesto propone una vita notturna aperta a tutti e basata sul rispetto, in cui anche chi frequenta questi luoghi può fare la propria parte. Il divertimento di notte ha valore sia per la cultura sia per l'economia. Per migliorare questo settore, il Manifesto considera importanti la sicurezza e il rispetto della dignità delle persone.",
+    "L2_ITEMS": "1. La Giunta ha approvato da poco il protocollo «Tutta mia la notte». — Vero ○ Falso ○\n2. La rete prevista dal protocollo è riservata ai soli locali notturni. — Vero ○ Falso ○\n3. Il protocollo prevede di preparare il personale a prevenire molestie e abusi. — Vero ○ Falso ○\n4. In una situazione di pericolo, il protocollo indica di aspettare prima di intervenire. — Vero ○ Falso ○\n5. Quando si interviene, la priorità è proteggere la vittima. — Vero ○ Falso ○\n6. Dopo un episodio, il protocollo affida alla Giunta il compito di mettere le persone in contatto con i servizi del territorio. — Vero ○ Falso ○\n7. Alla prima formazione hanno partecipato circa sessanta persone che gestiscono locali. — Vero ○ Falso ○\n8. Durante la formazione, i partecipanti hanno avuto la possibilità di proporre delle idee. — Vero ○ Falso ○\n9. Chi si interessa a entrare nella rete può consultare l'avviso pubblico su Internet. — Vero ○ Falso ○\n10. L'avviso pubblico resta aperto fino a luglio 2027. — Vero ○ Falso ○\n11. Gennaio è uno dei mesi in cui si esaminano le domande. — Vero ○ Falso ○\n12. Chi firma il Manifesto si impegna ad applicarne le indicazioni soltanto durante gli eventi speciali. — Vero ○ Falso ○\n13. Per il Manifesto, prendersi cura delle persone fa parte della sicurezza. — Vero ○ Falso ○\n14. Il Manifesto attribuisce alla vita notturna un valore soltanto culturale. — Vero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Vero | «Nei giorni scorsi la Giunta ha approvato il protocollo». “Nei giorni scorsi”表示前几天。 |\n| L2.2 | Falso | La rete riunisce «locali notturni e manifestazioni culturali che si ripetono nel tempo». 定期举办的文化活动也包括在内。 |\n| L2.3 | Vero | «Il personale deve ricevere una formazione» e l'obiettivo è «scoraggiare molestie e abusi». |\n| L2.4 | Falso | «In questi casi bisogna intervenire subito». “Subito”表示立刻。 |\n| L2.5 | Vero | Il protocollo chiede di «mettere al primo posto la sicurezza della vittima». |\n| L2.6 | Falso | «I locali devono offrire assistenza e mettere le persone in contatto diretto con i servizi del territorio». 负责联系当地服务机构的是这些场所。 |\n| L2.7 | Falso | Alla prima formazione hanno partecipato «circa trenta persone che gestiscono locali». |\n| L2.8 | Vero | Durante gli incontri i partecipanti hanno potuto «spiegare le proprie esigenze e dare suggerimenti». “Dare suggerimenti”就是提出建议。 |\n| L2.9 | Vero | «Ora è disponibile online l'avviso pubblico per entrare nella rete». |\n| L2.10 | Falso | «L'avviso resta aperto fino a giugno 2027». |\n| L2.11 | Vero | «Le domande vengono esaminate a settembre, a gennaio e a giugno». |\n| L2.12 | Falso | I firmatari si impegnano a seguire le indicazioni «nella gestione quotidiana dei propri spazi». “Quotidiana”指日常管理。 |\n| L2.13 | Vero | La sicurezza comprende «sia la vigilanza sia il modo in cui ci si prende cura delle persone». “Sia… sia…”表示两者都包括。 |\n| L2.14 | Falso | «Il divertimento di notte ha valore sia per la cultura sia per l'economia». 夜间娱乐也有经济价值。 |"
+  },
+  "key": {
+    "L2.1": "V || Vero",
+    "L2.2": "F || Falso",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "V || Vero",
+    "L2.6": "F || Falso",
+    "L2.7": "F || Falso",
+    "L2.8": "V || Vero",
+    "L2.9": "V || Vero",
+    "L2.10": "F || Falso",
+    "L2.11": "V || Vero",
+    "L2.12": "F || Falso",
+    "L2.13": "V || Vero",
+    "L2.14": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "scoraggiare",
+      "categoria": "verbo",
+      "zh": "阻止，劝阻",
+      "en": "to discourage, to deter",
+      "esempio": "Il comune ha messo dei cartelli per scoraggiare l'abbandono dei rifiuti nel parco."
+    },
+    {
+      "parola": "esigenze",
+      "categoria": "nome femminile plurale",
+      "zh": "需求",
+      "en": "needs",
+      "esempio": "La biblioteca ha cambiato gli orari per rispondere alle esigenze degli studenti."
+    },
+    {
+      "parola": "aderire",
+      "categoria": "verbo",
+      "zh": "加入，参加",
+      "en": "to join, to sign up for",
+      "esempio": "Anche il negozio sotto casa ha deciso di aderire all'iniziativa del quartiere."
+    },
+    {
+      "parola": "mettere in pratica",
+      "categoria": "locuzione verbale",
+      "zh": "付诸实践",
+      "en": "to put into practice",
+      "esempio": "Durante il tirocinio ho potuto mettere in pratica ciò che avevo imparato al corso."
+    }
+  ]
+}

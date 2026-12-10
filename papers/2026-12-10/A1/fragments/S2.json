@@ -1,0 +1,60 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "A Parigi con Giulia",
+    "S2_TEXT_WITH_GAPS": "Tempi: presente (Giulia oggi) e passato prossimo (il viaggio).\n\nParigi (essere) __è (0)__ la passione di mia figlia Giulia. Oggi Giulia (avere) __(1)__ nove anni e (amare) __(2)__ molto questa città.\n\nA sette anni Giulia (visitare) __(3)__ Parigi con me per la prima volta. Per quel viaggio io (organizzare) __(4)__ un giro un po’ diverso dal solito. Io (volere, passato prossimo) __(5)__ far vivere a Giulia la città come una vera parigina. Noi (passeggiare) __(6)__ molto e (mangiare) __(7)__ tante crêpes. A colazione, noi (visitare) __(8)__ le pasticcerie. Lì noi (trovare) __(9)__ croissant e meringhe profumate. Ancora oggi Giulia (parlare, presente) __(10)__ di Parigi con passione."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | ha | Presente | S2.6 | abbiamo passeggiato | Passato prossimo |\n| S2.2 | ama | Presente | S2.7 | abbiamo mangiato | Passato prossimo |\n| S2.3 | ha visitato | Passato prossimo | S2.8 | abbiamo visitato | Passato prossimo |\n| S2.4 | ho organizzato | Passato prossimo | S2.9 | abbiamo trovato | Passato prossimo |\n| S2.5 | ho voluto | Passato prossimo | S2.10 | parla | Presente |",
+    "ANS_S2_NOTES": "- S2.1、S2.2：「Oggi Giulia」指现在，主语 Giulia 是第三人称单数。\n- S2.3：「A sette anni」和「per la prima volta」引出第一次巴黎之旅。题首规定旅行部分用近过去时，主语 Giulia 对应 ha visitato。\n- S2.4、S2.5：组织行程和希望让 Giulia 体验巴黎生活都属于这次旅行，按题首要求用近过去时。主语 io 对应 ho organizzato 和 ho voluto。\n- S2.6、S2.7：散步和吃可丽饼都发生在这次旅行中。按题首要求用近过去时，主语 noi 对应 abbiamo passeggiato 和 abbiamo mangiato。\n- S2.8、S2.9：去糕点店和在那里找到点心也属于这次旅行。主语 noi 对应近过去时 abbiamo visitato 和 abbiamo trovato。\n- S2.10：「Ancora oggi」表示这种情况延续至今，括号要求用现在时。主语 Giulia 对应第三人称单数 parla。"
+  },
+  "key": {
+    "S2.1": "ha",
+    "S2.2": "ama",
+    "S2.3": "ha visitato",
+    "S2.4": "ho organizzato",
+    "S2.5": "ho voluto",
+    "S2.6": "abbiamo passeggiato",
+    "S2.7": "abbiamo mangiato",
+    "S2.8": "abbiamo visitato",
+    "S2.9": "abbiamo trovato",
+    "S2.10": "parla"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "passione",
+      "categoria": "nome femminile",
+      "zh": "热爱",
+      "en": "passion",
+      "esempio": "Parigi è la passione di mia figlia Giulia."
+    },
+    {
+      "parola": "viaggio",
+      "categoria": "nome maschile",
+      "zh": "旅行",
+      "en": "trip",
+      "esempio": "Per quel viaggio io ho organizzato un giro un po’ diverso dal solito."
+    },
+    {
+      "parola": "giro",
+      "categoria": "nome maschile",
+      "zh": "游览",
+      "en": "tour",
+      "esempio": "Per quel viaggio io ho organizzato un giro un po’ diverso dal solito."
+    },
+    {
+      "parola": "crêpes",
+      "categoria": "nome femminile plurale",
+      "zh": "可丽饼",
+      "en": "crêpes",
+      "esempio": "Noi abbiamo passeggiato molto e abbiamo mangiato tante crêpes."
+    },
+    {
+      "parola": "meringhe",
+      "categoria": "nome femminile plurale",
+      "zh": "蛋白霜饼",
+      "en": "meringues",
+      "esempio": "Lì noi abbiamo trovato croissant e meringhe profumate."
+    }
+  ]
+}

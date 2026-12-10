@@ -1,0 +1,51 @@
+{
+  "prova": "O",
+  "slots": {
+    "O1_DOMANDE": "**1. Quale attività nuova ti piacerebbe imparare?**  \n**2. Che cosa sai già fare bene in cucina?**  \n**3. Chi vorresti invitare a casa il prossimo fine settimana?**  \n**4. A che ora può venire questa persona e come può arrivare a casa tua?**  \n**5. Come sei arrivato a casa dopo aver perso un autobus o un treno? Puoi anche inventare l'episodio.**  \n**6. Che cosa farai se domani il tuo autobus non passa?**",
+    "O2_ARGOMENTI": "**1. Una volta in cui hai cambiato i tuoi programmi di viaggio all'ultimo momento. Puoi anche inventare l'episodio.**  \n**2. Una festa di quartiere a cui hai partecipato. Puoi anche inventare l'episodio.**"
+  },
+  "answer_slots": {
+    "MODEL_O1": "**1. Quale attività nuova ti piacerebbe imparare?**  \nCandidato: Mi piacerebbe imparare a cucire. Vorrei fare una borsa con una vecchia camicia.  \n*O1.1 · 语法：mi piacerebbe + 动词原形，表示愿望。*\n\n**2. Che cosa sai già fare bene in cucina?**  \nCandidato: So fare una torta di mele. La preparo spesso la domenica.  \n*O1.2 · 语法：sapere + 动词原形，表示掌握某项技能。*\n\n**3. Chi vorresti invitare a casa il prossimo fine settimana?**  \nCandidato: Vorrei invitare mia cugina. È da un mese che non la vedo.  \n*O1.3 · 语法：vorrei + 动词原形，表示愿望。*\n\n**4. A che ora può venire questa persona e come può arrivare a casa tua?**  \nCandidato: Può venire sabato alle quattro. Da casa sua può prendere il tram e scendere davanti alla farmacia.  \n*O1.4 · 语法：用 alle + 小时表示具体时间。*\n\n**5. Come sei arrivato a casa dopo aver perso un autobus o un treno? Puoi anche inventare l'episodio.**  \nCandidato: Ho perso l'ultimo autobus perché sono uscito tardi dal lavoro. Ho chiamato un amico e mi ha portato a casa in macchina.  \n*O1.5 · 语法：ho perso 用 avere 作助动词，sono uscito 用 essere 作助动词。*\n\n**6. Che cosa farai se domani il tuo autobus non passa?**  \nCandidato: Se l'autobus non passa, andrò al lavoro in bicicletta. Uscirò un po' prima del solito.  \n*O1.6 · 语法：se 从句可以用现在时，主句用简单将来时。*",
+    "MODEL_O1_PHRASES": "«Mi piacerebbe imparare a…»（我想学……） · «So fare…»（我会做……） · «Può venire alle quattro.»（对方可以四点来。） · «Un po' prima del solito»（比平时早一点）",
+    "MODEL_O2": "**Argomento n. 1 — Una volta in cui hai cambiato i tuoi programmi di viaggio all'ultimo momento. Puoi anche inventare l'episodio.**\n\nSabato scorso volevo andare al lago con mio fratello. Alla stazione abbiamo visto che il nostro treno aveva un'ora di ritardo. Vicino alla stazione c'era una fermata dell'autobus. Abbiamo guardato gli orari e abbiamo preso l'autobus per un paese vicino. Lì abbiamo fatto una passeggiata lungo il fiume e abbiamo mangiato i panini che avevamo nello zaino. Siamo tornati a casa prima di cena. La prossima volta andremo al lago!\n\n*O2.1 · 语法：volevo、c'era 用未完成过去时交代背景，abbiamo preso 用近过去时叙述发生的动作。*\n\n**Argomento n. 2 — Una festa di quartiere a cui hai partecipato. Puoi anche inventare l'episodio.**\n\nDomenica scorsa sono andata alla festa del mio quartiere con una vicina. Nella piazza c'erano dei tavoli e tutti potevano portare qualcosa da mangiare. Io ho portato una torta salata e la mia vicina ha portato del pane fatto in casa. Dopo pranzo un ragazzo ha suonato la chitarra. Una signora mi ha invitato a ballare e abbiamo ballato insieme. Adesso, quando la incontro per strada, ci fermiamo sempre a parlare.\n\n*O2.2 · 语法：c'erano 后接复数名词。quando la incontro 中的 la 指前面提到的那位女士。*",
+    "MODEL_O2_PHRASES": "«Alla stazione abbiamo visto che…»（在车站我们看到……） · «Abbiamo fatto una passeggiata…»（我们散了步……） · «Dopo pranzo…»（午饭后……） · «Quando la incontro…»（当我遇见她时……）"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "cucire",
+      "categoria": "verbo",
+      "zh": "缝纫",
+      "en": "to sew",
+      "esempio": "Mi piacerebbe imparare a cucire."
+    },
+    {
+      "parola": "tram",
+      "categoria": "nome maschile",
+      "zh": "有轨电车",
+      "en": "tram",
+      "esempio": "Da casa sua può prendere il tram e scendere davanti alla farmacia."
+    },
+    {
+      "parola": "fermata",
+      "categoria": "nome femminile",
+      "zh": "车站，停靠站",
+      "en": "stop",
+      "esempio": "Vicino alla stazione c'era una fermata dell'autobus."
+    },
+    {
+      "parola": "quartiere",
+      "categoria": "nome maschile",
+      "zh": "街区",
+      "en": "neighborhood",
+      "esempio": "Domenica scorsa sono andata alla festa del mio quartiere con una vicina."
+    },
+    {
+      "parola": "torta salata",
+      "categoria": "locuzione nominale",
+      "zh": "咸馅饼",
+      "en": "savory pie",
+      "esempio": "Io ho portato una torta salata e la mia vicina ha portato del pane fatto in casa."
+    }
+  ]
+}

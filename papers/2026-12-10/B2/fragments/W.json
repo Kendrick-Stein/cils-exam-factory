@@ -1,0 +1,47 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Fai parte di un gruppo di studenti che ha avviato a scuola un laboratorio per riparare piccoli oggetti di uso quotidiano. Scrivi un articolo per il blog della scuola. Racconta come avete organizzato il laboratorio e descrivi una riparazione a cui hai partecipato. Spiega perché, secondo te, vale la pena partecipare.",
+    "W2_PROMPT": "Ti sei iscritto a un corso di fotografia del sabato presso un centro culturale. Ora vorresti frequentare lo stesso corso nel gruppo del mercoledì. Scrivi un’email al responsabile dei corsi.",
+    "W2_REQ_1": "chiedere di cambiare gruppo e spiegare il motivo",
+    "W2_REQ_2": "chiedere se ci sono posti disponibili nel gruppo del mercoledì",
+    "W2_REQ_3": "chiedere se la quota che hai già versato sarà valida per il nuovo gruppo"
+  },
+  "answer_slots": {
+    "MODEL_W1": "Quando abbiamo proposto di aprire un piccolo laboratorio di riparazione a scuola, alcuni compagni temevano che diventasse un altro impegno fisso. Abbiamo quindi scelto di incontrarci durante la pausa del giovedì, lasciando a ciascuno la libertà di venire quando poteva.\n\nAl primo incontro ho portato uno zaino con una tasca scucita. Una compagna mi ha mostrato come tenere ferma la stoffa mentre cucivo e alla fine della pausa la tasca era di nuovo utilizzabile. La settimana dopo ho spiegato lo stesso metodo a un ragazzo di un’altra classe.\n\nSecondo me, il bello del laboratorio è che quello che impari torna utile anche a qualcun altro. Se avete qualcosa da sistemare, portatelo giovedì. Anche un piccolo guasto può essere un buon punto di partenza per imparare insieme.",
+    "MODEL_W1_PHRASES": "«temevano che diventasse…»（担心它会变成……，che 后接虚拟式）；«lasciando a ciascuno la libertà di…»（让每个人可以自由……）；«tornare utile a qualcuno»（对某人有用）；«un buon punto di partenza per…»（……的良好起点）",
+    "MODEL_W2": "Gentile responsabile,\n\nmi sono iscritta al corso di fotografia del sabato presso il vostro centro e vorrei passare al gruppo del mercoledì. Da questo mese, infatti, lavoro anche il sabato e non riuscirei a seguire le lezioni con regolarità.\n\nPotreste indicarmi se ci sono ancora posti liberi nel gruppo del mercoledì? In caso di trasferimento, vorrei inoltre sapere se la quota che ho già versato sarà valida per il nuovo gruppo.\n\nVi ringrazio per l’attenzione e resto in attesa di una vostra risposta.\n\nCordiali saluti,\nElena Rossi",
+    "MODEL_W2_PHRASES": "«seguire le lezioni con regolarità»（规律地上课）；«Potreste indicarmi se…?»（能否告知我是否……，用条件式礼貌询问）；«in caso di trasferimento»（如果顺利转班）；«resto in attesa di una vostra risposta»（期待您的回复，正式邮件结语）"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "ha avviato",
+      "categoria": "locuzione verbale",
+      "zh": "启动了，创办了",
+      "en": "started, launched",
+      "esempio": "Fai parte di un gruppo di studenti che ha avviato a scuola un laboratorio per riparare piccoli oggetti di uso quotidiano."
+    },
+    {
+      "parola": "vale la pena",
+      "categoria": "locuzione verbale",
+      "zh": "值得",
+      "en": "is worth it",
+      "esempio": "Spiega perché, secondo te, vale la pena partecipare."
+    },
+    {
+      "parola": "posti disponibili",
+      "categoria": "locuzione nominale",
+      "zh": "可用名额",
+      "en": "available places",
+      "esempio": "chiedere se ci sono posti disponibili nel gruppo del mercoledì"
+    },
+    {
+      "parola": "quota",
+      "categoria": "sostantivo femminile",
+      "zh": "费用，此处指课程报名费",
+      "en": "fee, here the course fee",
+      "esempio": "chiedere se la quota che hai già versato sarà valida per il nuovo gruppo"
+    }
+  ]
+}

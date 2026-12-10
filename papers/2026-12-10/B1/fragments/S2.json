@@ -1,0 +1,70 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "I vini di Bordeaux e il rapporto con i clienti",
+    "S2_TEXT_WITH_GAPS": "*Intervista in italiano contemporaneo*\n\n**Oggi come *(andare, presente)* __va (0)__ il mercato del Bordeaux?**\n\nA Bordeaux *(esserci, presente)* __(1)__ due realtà. Da una parte troviamo nomi come Lafite. Dall'altra, nel tempo alcuni produttori *(piantare, passato prossimo)* __(2)__ viti in molte zone per fare vini a basso prezzo. Quel modello *(puntare, imperfetto)* __(3)__ a competere con vini cileni e australiani. Oggi questo modello *(trovarsi, presente)* __(4)__ in difficoltà.\n\n**Che ruolo *(avere, presente)* __(5)__ il prezzo?**\n\nOggi, se i prezzi *(salire, presente)* __(6)__ troppo, i clienti *(allontanarsi, presente)* __(7)__. In Italia, con il tempo, i consumatori *(cominciare, passato prossimo)* __(8)__ a interessarsi di meno a questi vini. Gli stessi consumatori *(smettere, passato prossimo)* __(9)__ di comprare Bordeaux.\n\n**Come *(reagire, presente)* __(10)__ oggi i grandi produttori?**\n\nOggi le grandi aziende *(cercare, presente)* __(11)__ un contatto più diretto con i clienti. In passato il vino principale *(portare, imperfetto)* __(12)__ di solito il nome della tenuta, mentre il secondo *(nascere, imperfetto)* __(13)__ da una seconda scelta di uve. Oggi i produttori *(parlare, presente)* __(14)__ delle vigne da cui *(provenire, presente)* __(15)__ le uve. Cambiare il modo di presentare i vini ai clienti richiede tempo.\n\n**L'incontro con i produttori *(tenersi, futuro semplice)* __(16)__ ogni anno?**\n\nL'anno scorso l'incontro *(svolgersi, passato prossimo)* __(17)__ a Milano. Quest'anno noi *(scegliere, passato prossimo)* __(18)__ Roma. In futuro le due città *(potere, condizionale presente)* __(19)__ alternarsi. Oggi per noi il contatto diretto tra sommelier e produttori *(contare, presente)* __(20)__ più che mai. Se il rapporto passa solo attraverso le aste, si perde l'occasione di conoscere meglio questi vini."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| 1 | ci sono | presente | 11 | cercano | presente |\n| 2 | hanno piantato | passato prossimo | 12 | portava | imperfetto |\n| 3 | puntava | imperfetto | 13 | nasceva | imperfetto |\n| 4 | si trova | presente | 14 | parlano | presente |\n| 5 | ha | presente | 15 | provengono | presente |\n| 6 | salgono | presente | 16 | si terrà | futuro semplice |\n| 7 | si allontanano | presente | 17 | si è svolto | passato prossimo |\n| 8 | hanno cominciato | passato prossimo | 18 | abbiamo scelto | passato prossimo |\n| 9 | hanno smesso | passato prossimo | 19 | potrebbero | condizionale presente |\n| 10 | reagiscono | presente | 20 | conta | presente |",
+    "ANS_S2_NOTES": "- 1–2. «Ci sono due realtà» 的复数由后面的 «due realtà» 决定。«Nel tempo alcuni produttori» 引出已经发生的种植行为，复数主语搭配 «hanno piantato»。\n- 3–4. «Quel modello puntava a competere» 描述当时那种生产模式的目标。«Quel modello» 是单数主语，«puntare» 的未完成过去时第三人称单数是 «puntava»。«Oggi questo modello» 转到现状，单数形式 «si trova» 要带上 «si»。\n- 5–7. «Che ruolo ha il prezzo?» 的主语是后面的 «il prezzo»。«Se i prezzi salgono troppo, i clienti si allontanano» 描述普遍情况。两个主语都是复数，且 «allontanarsi» 要带 «si»。\n- 8–9. «Con il tempo» 交代变化过程。第 8 题的主语是 «i consumatori»，«cominciare» 的规则过去分词是 «cominciato»，完整形式是 «hanno cominciato»。第 9 题另起一句，主语是 «gli stessi consumatori»，完整形式是 «hanno smesso»，其中 «hanno» 是该句的助动词。\n- 10–11. «Oggi i grandi produttori» 和 «Oggi le grandi aziende» 都指现在的情况，主语都是复数。«Reagire» 的第三人称复数是 «reagiscono»。\n- 12–13. «In passato» 和 «di solito» 交代过去的惯例，«mentre» 连接两种酒当时的做法。«Il vino principale» 和 «il secondo» 都是单数。\n- 14–15. «Oggi i produttori» 决定用 «parlano»。在 «da cui provengono le uve» 中，主语 «le uve» 在动词后面，所以用复数 «provengono»。\n- 16–17. «L'incontro con i produttori si terrà ogni anno?» 询问今后的安排，«tenersi» 的将来时形式是 «si terrà»。«L'anno scorso l'incontro» 指去年已经举行的活动，«svolgersi» 用助动词 «essere»，过去分词 «svolto» 与阳性单数 «l'incontro» 一致。\n- 18–19. «Quest'anno noi» 对应 «abbiamo scelto»，选罗马是已经作出的决定。«In futuro le due città potrebbero alternarsi» 用条件式表示两地轮流举办是一种可能。\n- 20. «Oggi» 指现在。«Il contatto diretto» 是单数主语，后面的 «sommelier e produttori» 属于 «tra» 引出的补语。\n\nParole nel testo completo (titolo escluso) — 212."
+  },
+  "key": {
+    "S2.1": "ci sono",
+    "S2.2": "hanno piantato",
+    "S2.3": "puntava",
+    "S2.4": "si trova",
+    "S2.5": "ha",
+    "S2.6": "salgono",
+    "S2.7": "si allontanano",
+    "S2.8": "hanno cominciato",
+    "S2.9": "hanno smesso",
+    "S2.10": "reagiscono",
+    "S2.11": "cercano",
+    "S2.12": "portava",
+    "S2.13": "nasceva",
+    "S2.14": "parlano",
+    "S2.15": "provengono",
+    "S2.16": "si terrà",
+    "S2.17": "si è svolto",
+    "S2.18": "abbiamo scelto",
+    "S2.19": "potrebbero",
+    "S2.20": "conta"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "a basso prezzo",
+      "categoria": "locuzione",
+      "zh": "价格低廉的",
+      "en": "at a low price",
+      "esempio": "Al mercato si può comprare la frutta di stagione a basso prezzo."
+    },
+    {
+      "parola": "in difficoltà",
+      "categoria": "locuzione",
+      "zh": "处于困境中",
+      "en": "in difficulty",
+      "esempio": "Il negozio è in difficoltà perché ha perso molti clienti."
+    },
+    {
+      "parola": "tenuta",
+      "categoria": "nome femminile",
+      "zh": "庄园",
+      "en": "estate",
+      "esempio": "La famiglia produce vino nella sua tenuta da molti anni."
+    },
+    {
+      "parola": "alternarsi",
+      "categoria": "verbo pronominale",
+      "zh": "轮流",
+      "en": "to take turns",
+      "esempio": "Le due biblioteche possono alternarsi nell'organizzazione degli incontri."
+    },
+    {
+      "parola": "aste",
+      "categoria": "nome femminile plurale",
+      "zh": "拍卖会",
+      "en": "auctions",
+      "esempio": "Alle aste si possono trovare bottiglie di vino rare."
+    }
+  ]
+}

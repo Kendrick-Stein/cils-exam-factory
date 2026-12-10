@@ -1,0 +1,58 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "La tessera delle biblioteche di Bologna",
+    "T2_TEXT": "Con la tessera puoi prendere libri in prestito nelle biblioteche del Comune di Bologna. La tessera è personale e la prima tessera è gratis.\n\nSe sei residente e hai un domicilio in Italia, basta un documento di identità valido, rilasciato da un’autorità italiana. Se non sei residente in Italia, devi compilare una dichiarazione. Devi scrivere che hai un domicilio in Italia per almeno tre mesi. Se hai meno di 18 anni, i tuoi genitori devono compilare un modulo di autorizzazione.\n\nSe perdi la tessera o qualcuno te la ruba, avvisa subito una delle biblioteche comunali. La biblioteca blocca la vecchia tessera e te ne dà una nuova. Se hai ancora la tessera, non puoi chiedere una seconda copia.",
+    "L2_ITEMS": "**1. Con la tessera puoi prendere libri in prestito nelle biblioteche comunali di Bologna.**  \nVero ○ Falso ○\n\n**2. Devi pagare per avere la prima tessera.**  \nVero ○ Falso ○\n\n**3. Se sei residente e hai un domicilio in Italia, basta un documento di identità valido rilasciato da un’autorità italiana.**  \nVero ○ Falso ○\n\n**4. Se non sei residente in Italia, basta avere un domicilio in Italia per un mese.**  \nVero ○ Falso ○\n\n**5. Se hai 17 anni, i tuoi genitori devono compilare un modulo.**  \nVero ○ Falso ○\n\n**6. Se perdi la tessera, devi avvisare subito una biblioteca comunale.**  \nVero ○ Falso ○\n\n**7. Se ti rubano la tessera, la biblioteca lascia attiva la vecchia tessera.**  \nVero ○ Falso ○\n\n**8. Puoi chiedere una seconda copia anche se hai ancora la tessera.**  \nVero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Vero | «puoi prendere libri in prestito nelle biblioteche del Comune di Bologna». *Puoi* 后接动词原形，表示“可以做某事”。 |\n| L2.2 | Falso | «la prima tessera è gratis». *Gratis* 表示“免费”，所以办第一张卡无需付费。 |\n| L2.3 | Vero | «basta un documento di identità valido, rilasciato da un’autorità italiana». *Basta* 表示“……就够了”。 |\n| L2.4 | Falso | «per almeno tre mesi». *Almeno* 表示“至少”，说明时长的下限。 |\n| L2.5 | Vero | «Se hai meno di 18 anni, i tuoi genitori devono compilare un modulo». *Meno di* 表示“小于”，所以也包括 17 岁。 |\n| L2.6 | Vero | «Se perdi la tessera o qualcuno te la ruba, avvisa subito una delle biblioteche comunali». *Avvisa* 是对 *tu* 的命令式，*subito* 表示“马上”。 |\n| L2.7 | Falso | «La biblioteca blocca la vecchia tessera». *Blocca* 是 *bloccare* 的第三人称单数形式，这里表示“停用”。 |\n| L2.8 | Falso | «Se hai ancora la tessera, non puoi chiedere una seconda copia». *Ancora* 在这里表示“仍然”，*non puoi* 表示“不可以”。 |\n\nFonte dell’adattamento: [Biblioteche Bologna, Tessera delle biblioteche](https://www.bibliotechebologna.it/documents/tessera-biblioteche)."
+  },
+  "key": {
+    "L2.1": "V || Vero",
+    "L2.2": "F || Falso",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "V || Vero",
+    "L2.6": "V || Vero",
+    "L2.7": "F || Falso",
+    "L2.8": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "tessera",
+      "categoria": "sostantivo femminile",
+      "zh": "借书证",
+      "en": "library card",
+      "esempio": "La tessera è personale e la prima tessera è gratis."
+    },
+    {
+      "parola": "in prestito",
+      "categoria": "locuzione avverbiale",
+      "zh": "借用",
+      "en": "on loan",
+      "esempio": "Con la tessera puoi prendere libri in prestito nelle biblioteche del Comune di Bologna."
+    },
+    {
+      "parola": "domicilio",
+      "categoria": "sostantivo maschile",
+      "zh": "居所",
+      "en": "domicile",
+      "esempio": "Devi scrivere che hai un domicilio in Italia per almeno tre mesi."
+    },
+    {
+      "parola": "compilare",
+      "categoria": "verbo",
+      "zh": "填写",
+      "en": "to fill in",
+      "esempio": "Se non sei residente in Italia, devi compilare una dichiarazione."
+    },
+    {
+      "parola": "subito",
+      "categoria": "avverbio",
+      "zh": "马上",
+      "en": "immediately",
+      "esempio": "Se perdi la tessera o qualcuno te la ruba, avvisa subito una delle biblioteche comunali."
+    }
+  ]
+}

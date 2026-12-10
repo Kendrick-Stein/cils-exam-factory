@@ -1,0 +1,50 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "Gianni Rodari e la fantasia",
+    "T1_TEXT": "Gianni Rodari nacque il 23 ottobre 1920 a Omegna, sul lago d'Orta, in Piemonte. Da bambino era magro e faceva poca amicizia con i compagni, sia a scuola sia durante i giochi. Gli piaceva molto leggere e il suo interesse per la musica lo spinse a prendere lezioni di violino.\n\nAncora bambino perse il padre, che faceva il fornaio nella via principale del paese. Circa dieci anni dopo, durante la seconda guerra mondiale, conobbe da vicino le conseguenze del conflitto e prese posizione in difesa della dignità umana. Da adulto lavorò prima come maestro di scuola elementare e poi come giornalista.\n\nL'inizio della sua attività di scrittore fu quasi casuale. Per la pagina della domenica dell'*Unità*, un quotidiano, cominciò a scrivere brevi racconti divertenti. La pagina era rivolta alle famiglie. Per trovare idee, Rodari riprese il materiale che aveva preparato anni prima per i suoi alunni. Con il tempo, quell'incarico diventò per lui un vero lavoro di scrittore, e le sue storie furono tradotte in tutto il mondo.\n\nNel 1970 ricevette il premio Hans Christian Andersen, il riconoscimento più importante per chi scrive libri per bambini. Per uno scrittore per l'infanzia era un premio internazionale di grande valore. Nelle sue opere, come *Favole al telefono* e *Il pianeta degli alberi di Natale*, trova spazio il gioco, con tutte le possibilità che offre alla fantasia dei bambini.\n\nNel 1973 uscì *Grammatica della fantasia*. In questo libro Rodari riunì le idee nate dalla sua esperienza con i bambini e gli insegnanti. Si rivolgeva a tutti quelli che volevano aiutare i più piccoli a usare l'immaginazione quando leggevano o inventavano storie. Secondo Rodari, infatti, la fantasia doveva avere un posto nell'educazione.\n\nCome nasce una storia? Per Rodari, si può partire da due parole. Quando si mettono insieme e una fa pensare all'altra in modo nuovo, nasce un'idea da sviluppare. Lo scrittore invitava anche a guardare le cose da un altro punto di vista e a chiedersi se quello che si crede di sapere sia davvero sicuro.\n\nRodari morì a Roma nel 1980. Nel 2020 ricorrevano tre anniversari. Erano passati cento anni dalla nascita, cinquant'anni dal premio e quarant'anni dalla morte. Studiosi e studenti universitari di molti paesi hanno esaminato i suoi scritti. Le sue idee offrono ancora oggi spunti per insegnare agli alunni a ragionare con la propria testa e a usare la fantasia. Per Rodari, infatti, giocare con le parole era anche un modo per imparare a ragionare.",
+    "L1_ITEMS": "**1. Da bambino Rodari prese lezioni di violino perché**  \nA) voleva passare più tempo con i compagni.  \nB) aveva un forte interesse per la musica.  \nC) seguiva un consiglio di suo padre.  \nD) partecipava a un'attività della sua classe.  \n\n**2. I primi due lavori di Rodari citati nel testo furono, nell'ordine,**  \nA) il giornalista e il maestro.  \nB) il fornaio e il maestro.  \nC) il fornaio e il giornalista.  \nD) il maestro e il giornalista.  \n\n**3. Per scrivere i suoi primi racconti sul giornale, Rodari**  \nA) riprese il materiale che aveva preparato per la scuola.  \nB) raccolse le storie che gli mandavano le famiglie.  \nC) tradusse racconti che erano già usciti all'estero.  \nD) usò le notizie scritte dagli altri giornalisti.  \n\n**4. Il premio ricevuto da Rodari nel 1970 riguardava**  \nA) gli articoli pubblicati sui giornali.  \nB) le attività svolte nelle scuole.  \nC) i libri scritti per i bambini.  \nD) le traduzioni di opere straniere.  \n\n**5. Con *Grammatica della fantasia*, Rodari si rivolgeva a chi voleva**  \nA) far conoscere ai bambini la storia della scuola.  \nB) aiutare i bambini a usare la loro immaginazione.  \nC) insegnare ai bambini a correggere gli errori di scrittura.  \nD) guidare i bambini nella scelta dei libri da leggere.  \n\n**6. Per far nascere una storia, Rodari proponeva di**  \nA) unire due parole e vedere che idea suggeriscono.  \nB) scegliere una parola e cercarne il significato.  \nC) partire dal titolo di un libro già pubblicato.  \nD) descrivere un oggetto con parole molto precise.  \n\n**7. Ancora oggi, secondo il testo, le idee di Rodari possono servire a**  \nA) ricostruire la storia dei giornali italiani.  \nB) scegliere quali opere tradurre per le scuole.  \nC) aiutare gli alunni a pensare in modo autonomo.  \nD) organizzare concorsi di scrittura per le classi."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | B | «Il suo interesse per la musica lo spinse a prendere lezioni di violino». “lo spinse a”表示“促使他做某事”，这里说明了学小提琴的原因。 |\n| L1.2 | D | «Da adulto lavorò prima come maestro di scuola elementare e poi come giornalista». “prima… poi…”点明先后顺序；面包师是他父亲的职业。 |\n| L1.3 | A | «Rodari riprese il materiale che aveva preparato anni prima per i suoi alunni». “riprese”在这里指重新使用以前为学生准备的材料。 |\n| L1.4 | C | «Il riconoscimento più importante per chi scrive libri per bambini». “per chi scrive”说明该奖面向儿童读物作者。 |\n| L1.5 | B | «Si rivolgeva a tutti quelli che volevano aiutare i più piccoli a usare l'immaginazione». “si rivolgeva a”指出这本书面向的读者。 |\n| L1.6 | A | «Si può partire da due parole. Quando si mettono insieme e una fa pensare all'altra in modo nuovo, nasce un'idea da sviluppare». 把两个词放在一起，是为了产生新的故事点子。 |\n| L1.7 | C | «Le sue idee offrono ancora oggi spunti per insegnare agli alunni a ragionare con la propria testa». “ragionare con la propria testa”指独立思考。 |"
+  },
+  "key": {
+    "L1.1": "B",
+    "L1.2": "D",
+    "L1.3": "A",
+    "L1.4": "C",
+    "L1.5": "B",
+    "L1.6": "A",
+    "L1.7": "C"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "fornaio",
+      "categoria": "nome maschile",
+      "zh": "面包师",
+      "en": "baker",
+      "esempio": "Il fornaio prepara il pane ogni mattina."
+    },
+    {
+      "parola": "rivolta",
+      "categoria": "participio passato con valore di aggettivo",
+      "zh": "面向……的",
+      "en": "aimed at",
+      "esempio": "La mostra è rivolta soprattutto alle famiglie con bambini."
+    },
+    {
+      "parola": "riconoscimento",
+      "categoria": "nome maschile",
+      "zh": "荣誉；奖项",
+      "en": "award",
+      "esempio": "La scrittrice ha ricevuto un riconoscimento per il suo ultimo libro."
+    },
+    {
+      "parola": "spunti",
+      "categoria": "nome maschile plurale",
+      "zh": "灵感；可供展开的点子",
+      "en": "ideas to build on",
+      "esempio": "La visita al museo ci ha dato molti spunti per il nostro progetto."
+    }
+  ]
+}

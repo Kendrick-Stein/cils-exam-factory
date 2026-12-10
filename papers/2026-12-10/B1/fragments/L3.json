@@ -1,0 +1,61 @@
+{
+  "prova": "L3",
+  "slots": {
+    "T3_TITLE": "Tre ore a Ferrara",
+    "T3_PART_A": "Io e la mia amica Irene eravamo in treno da Gorizia a Firenze quando ci è venuta un'idea: fare una sosta a Ferrara.",
+    "T3_PART_B": "Da quella piazza abbiamo potuto ammirare il castello con il fossato. Poi abbiamo raggiunto la cattedrale, dove mi è piaciuto il portale centrale.",
+    "T3_PART_C": "Da Via delle Volte abbiamo proseguito per Via delle Scienze, dove abbiamo visto Palazzo Paradiso. Poi, per Via Mazzini, siamo tornate sotto il campanile.",
+    "T3_PART_D": "Con i trolley al seguito, abbiamo preso l'autobus dalla stazione. In una decina di minuti siamo arrivate in centro, al Castello Estense.",
+    "T3_PART_E": "Sulle pareti esterne del Palazzo dei Diamanti abbiamo visto migliaia di pietre a forma di diamante. Ormai il nostro tempo era finito.",
+    "T3_PART_F": "Dopo aver visto il portale, abbiamo seguito il fianco della cattedrale fino al campanile di marmo bianco e rosa. Sul lato opposto iniziava Via San Romano.",
+    "T3_PART_G": "Perciò abbiamo ripreso l'autobus per la stazione. Ci siamo promesse di tornare a Ferrara, magari per fare in bicicletta il giro delle mura.",
+    "T3_PART_H": "Siamo quindi scese a Ferrara nel primo pomeriggio. In stazione abbiamo cercato un deposito per i trolley, ma ci hanno detto che i depositi erano chiusi.",
+    "T3_PART_I": "Una volta tornate al campanile, avevamo ancora un po' di tempo. Abbiamo quindi percorso Corso Ercole I d'Este per raggiungere il Palazzo dei Diamanti.",
+    "T3_PART_J": "In quella via c'erano tanti negozi, così abbiamo impiegato un po' di tempo a percorrerla. In fondo siamo sbucate in Via delle Volte.",
+    "T3_PART_K": "Dentro il castello, all'ufficio informazioni, ci hanno dato una piantina e un libretto con alcuni itinerari. Da lì siamo andate in Piazza Municipale."
+  },
+  "answer_slots": {
+    "ANS_L3_SEQUENCE": "A-H-D-K-B-F-J-C-I-E-G",
+    "ANS_L3_ROWS": "| 1 | A | «Eravamo in treno da Gorizia a Firenze» presenta il viaggio e l'idea di «fare una sosta a Ferrara». |\n| 2 | H | «Siamo quindi scese a Ferrara» riprende l'idea di fermarsi a Ferrara. |\n| 3 | D | «I depositi erano chiusi» spiega perché prendono l'autobus «con i trolley al seguito».（寄存处关了，所以她们带着行李上车。） |\n| 4 | K | «Dentro il castello» riprende il «Castello Estense», appena raggiunto in autobus. |\n| 5 | B | «Da quella piazza» indica la «Piazza Municipale», nominata alla fine di K. |\n| 6 | F | «Dopo aver visto il portale» riprende il «portale centrale» della cattedrale. |\n| 7 | J | «In quella via» indica «Via San Romano», appena introdotta in F.（quella via 指上一段刚提到的街。） |\n| 8 | C | «Da Via delle Volte» riparte dal punto in cui sono arrivate alla fine di J, «in Via delle Volte». |\n| 9 | I | «Una volta tornate al campanile» riprende «siamo tornate sotto il campanile».（tornate 表示回到钟楼，前文第一次到钟楼不算。） |\n| 10 | E | «Sulle pareti esterne del Palazzo dei Diamanti» descrive il palazzo che le due amiche raggiungono in I. |\n| 11 | G | «Perciò abbiamo ripreso l'autobus per la stazione» segue «il nostro tempo era finito».（perciò 表示“所以”，引出返回车站的结果。） |"
+  },
+  "key": {
+    "L3.1": "A-H-D-K-B-F-J-C-I-E-G"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "sosta",
+      "categoria": "sostantivo femminile",
+      "zh": "中途停留",
+      "en": "stop",
+      "esempio": "Durante il viaggio abbiamo fatto una sosta a Ferrara."
+    },
+    {
+      "parola": "al seguito",
+      "categoria": "locuzione avverbiale",
+      "zh": "随身带着",
+      "en": "in tow",
+      "esempio": "Siamo entrate in centro con i trolley al seguito."
+    },
+    {
+      "parola": "piantina",
+      "categoria": "sostantivo femminile",
+      "zh": "简明地图",
+      "en": "small map",
+      "esempio": "All'ufficio informazioni ci hanno dato una piantina della città."
+    },
+    {
+      "parola": "fossato",
+      "categoria": "sostantivo maschile",
+      "zh": "护城河",
+      "en": "moat",
+      "esempio": "Dalla piazza si vede il fossato del castello."
+    },
+    {
+      "parola": "ormai",
+      "categoria": "avverbio",
+      "zh": "到那时已经",
+      "en": "by then",
+      "esempio": "Quando siamo arrivate al palazzo, ormai era ora di tornare in stazione."
+    }
+  ]
+}

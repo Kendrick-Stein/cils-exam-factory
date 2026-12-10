@@ -1,0 +1,56 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "○ **1. Impatto Zero – Il palcoscenico sostenibile**\n\nA Torino, gli appuntamenti si svolgono in due scuole primarie. Una delle sedi è l’Arena Manin, presso la scuola primaria Muratori.\n\n○ **2. Summer Stage – Estate in «Vincoli»**\n\nA San Pietro in Vicoli c’è un programma che unisce teatro, musica e cinema. Gli appuntamenti continuano anche dopo la fine di agosto.\n\n○ **3. Hiroshima Sound Garden 2026**\n\nIl programma dura fino al 30 settembre. Oltre agli spettacoli, ci sono dibattiti e incontri. Si può andare sia di pomeriggio sia di sera.\n\n○ **4. Tutti frutti**\n\nFino al 25 settembre, il cortile della Casa del Quartiere di San Salvario diventa un luogo dove incontrarsi e fare attività creative.\n\n○ **5. Estate of Mind 2026**\n\nAl Parco del Valentino, il Murazzino sul Po ospita una rassegna che termina il 30 settembre. Il programma comprende anche concerti e laboratori.\n\n○ **6. Il coraggio di essere felici 2026**\n\nGli appuntamenti si tengono in un cortile di piazza Montale, ai numeri 14 e 18. Il programma offre attività in diverse ore della giornata.",
+    "L3_OPTIONS": "A. Al Murazzino si possono anche vedere film all’aperto e assistere a spettacoli di danza contemporanea.  \nB. Nel cortile di San Salvario sono previsti più di trenta appuntamenti durante tutta la rassegna.  \nC. Allo Stadio Olimpico Grande Torino si giocano solo partite di calcio, fino all’ultimo giorno di agosto.  \nD. L’altra sede è Musica alla Spina, presso la scuola De Amicis, in vicolo Grosso 2. La rassegna termina il 14 luglio.  \nE. Il cortile è quello di Officine Caos e ci sono appuntamenti al mattino, al pomeriggio e alla sera.  \nF. La rassegna di San Pietro in Vicoli si conclude l’11 settembre, data dell’ultimo giorno in programma.  \nG. Al Palazzo del Nuoto tutti gli appuntamenti sono gare di nuoto e si tengono di sera.  \nH. Per ascoltare i concerti dal vivo, si va al locale Hiroshima Sound Garden, in via Carlo Bossoli 83."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | D | «Due scuole primarie» → «l’altra sede». 语法提示：“l’altra”指两处地点中的另一处。 |\n| L3.2 | F | «A San Pietro in Vicoli» e «anche dopo la fine di agosto» → «l’11 settembre». 语法提示：“dopo”表示在某个时间点之后。 |\n| L3.3 | H | «Hiroshima Sound Garden 2026» → «al locale Hiroshima Sound Garden, in via Carlo Bossoli 83». 语法提示：“al”是“a + il”的缩合，表示去某地。 |\n| L3.4 | B | «Il cortile della Casa del Quartiere di San Salvario» → «nel cortile di San Salvario». 语法提示：“più di trenta”表示超过三十。 |\n| L3.5 | A | «Il Murazzino sul Po» → «Al Murazzino» e «anche» introduce altre attività. 语法提示：“anche”表示补充，意为“也”。 |\n| L3.6 | E | «In diverse ore della giornata» → «al mattino, al pomeriggio e alla sera». 语法提示：“quello di”中的“quello”指前文的阳性单数名词“cortile”。 |",
+    "ANS_L3_UNUSED": "C（地点是奥林匹克大都灵体育场，内容只有足球比赛，与 L3.2 在 San Pietro in Vicoli 举办的戏剧、音乐和电影活动不符。«fino all’ultimo giorno di agosto»也与«dopo la fine di agosto»冲突。“dopo”表示“之后”）和 G（地点是游泳馆，内容全是游泳比赛，与 L3.4 在圣萨尔瓦里奥社区之家庭院开展的创意活动不符。«di sera»也与 L3.6 的«in diverse ore della giornata»及选项 E 的时段冲突。“tutti”表示“全部”）"
+  },
+  "key": {
+    "L3.1": "D",
+    "L3.2": "F",
+    "L3.3": "H",
+    "L3.4": "B",
+    "L3.5": "A",
+    "L3.6": "E"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "appuntamenti",
+      "categoria": "nome maschile plurale",
+      "zh": "活动场次",
+      "en": "scheduled events",
+      "esempio": "Gli appuntamenti continuano anche dopo la fine di agosto."
+    },
+    {
+      "parola": "cortile",
+      "categoria": "nome maschile singolare",
+      "zh": "庭院",
+      "en": "courtyard",
+      "esempio": "Gli appuntamenti si tengono in un cortile di piazza Montale, ai numeri 14 e 18."
+    },
+    {
+      "parola": "creative",
+      "categoria": "aggettivo femminile plurale",
+      "zh": "有创意的",
+      "en": "creative",
+      "esempio": "Fino al 25 settembre, il cortile della Casa del Quartiere di San Salvario diventa un luogo dove incontrarsi e fare attività creative."
+    },
+    {
+      "parola": "ospita",
+      "categoria": "verbo, indicativo presente",
+      "zh": "举办",
+      "en": "hosts",
+      "esempio": "Al Parco del Valentino, il Murazzino sul Po ospita una rassegna che termina il 30 settembre."
+    },
+    {
+      "parola": "laboratori",
+      "categoria": "nome maschile plurale",
+      "zh": "工作坊",
+      "en": "workshops",
+      "esempio": "Il programma comprende anche concerti e laboratori."
+    }
+  ]
+}

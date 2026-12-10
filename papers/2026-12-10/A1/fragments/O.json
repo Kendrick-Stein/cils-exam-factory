@@ -1,0 +1,44 @@
+{
+  "prova": "O",
+  "slots": {
+    "O1_DOMANDE": "**1. A che ora fai colazione durante la settimana?**  \n**2. Che cosa bevi a colazione?**  \n**3. Dove tieni le chiavi di casa?**  \n**4. Qual è la tua stanza preferita?**  \n**5. Quando vedi i tuoi vicini?**  \n**6. Hai una penna in più? Me la presti?**",
+    "O2_ARGOMENTI": "**1. Racconta che cosa fai per colazione la domenica.**  \n**2. Racconta di una volta in cui hai chiesto qualcosa in prestito a un vicino.**"
+  },
+  "answer_slots": {
+    "MODEL_O1": "**O1.1 — A che ora fai colazione durante la settimana?**  \nEsaminatore: A che ora fai colazione durante la settimana?  \nCandidato: Faccio colazione alle sette. Poi vado al lavoro.  \n语法提示：表示几点钟时，七点用 *alle sette*。\n\n**O1.2 — Che cosa bevi a colazione?**  \nEsaminatore: Che cosa bevi a colazione?  \nCandidato: Bevo una tazza di latte. A volte bevo anche un caffè.  \n语法提示：*bevo* 是 *bere* 的第一人称单数现在时。\n\n**O1.3 — Dove tieni le chiavi di casa?**  \nEsaminatore: Dove tieni le chiavi di casa?  \nCandidato: Tengo le chiavi in una ciotola vicino alla porta.  \n语法提示：*vicino a* 表示“在……附近”，*a + la* 合成 *alla*。\n\n**O1.4 — Qual è la tua stanza preferita?**  \nEsaminatore: Qual è la tua stanza preferita?  \nCandidato: La mia stanza preferita è la cucina. Lì ascolto la radio.  \n语法提示：*preferita* 与阴性单数名词 *stanza* 一致。\n\n**O1.5 — Quando vedi i tuoi vicini?**  \nEsaminatore: Quando vedi i tuoi vicini?  \nCandidato: Li vedo la sera, quando torno a casa. Ci salutiamo sulle scale.  \n语法提示：*li* 代替阳性复数 *i vicini*，放在动词 *vedo* 前面。\n\n**O1.6 — Hai una penna in più? Me la presti?**  \nEsaminatore: Hai una penna in più? Me la presti?  \nCandidato: Sì, certo. Ho una penna blu in più, eccola!  \n语法提示：*eccola* 里的 *la* 指阴性单数的 *penna*。",
+    "MODEL_O1_PHRASES": "**Faccio colazione alle sette.**（我七点吃早餐。*alle* 用于这里的复数钟点。） · **A volte bevo anche un caffè.**（有时我也喝一杯咖啡。*a volte* 表示频率。） · **vicino alla porta**（在门边。*alla* 由 *a + la* 合成。） · **Ho una penna blu in più**（我多带了一支蓝色的笔。*in più* 表示“额外的”。）",
+    "MODEL_O2": "**Argomento n. 1 — Racconta che cosa fai per colazione la domenica.**\n\nLa domenica faccio colazione alle nove con mia sorella. Lei prepara il tè e io taglio il pane. Sul pane metto il burro e la marmellata. Usiamo due tazze gialle, una per me e una per lei. Se c'è il sole, mangiamo sul balcone. Dopo colazione lavo le tazze e mia sorella porta il cane fuori.\n\n**O2.1** 语法提示：*La domenica* 表示每逢星期日。用现在时描述习惯，*prepara* 对应 *lei*，*taglio* 对应 *io*。\n\n**Argomento n. 2 — Racconta di una volta in cui hai chiesto qualcosa in prestito a un vicino.**\n\nIeri ho comprato una bottiglia di succo di mela, ma a casa non ho un apribottiglie. Il mio vicino Paolo abita al piano di sopra. Ho suonato alla sua porta e ho chiesto un apribottiglie in prestito. Paolo ha detto di sì. Ho aperto la bottiglia e gli ho dato un bicchiere di succo. Poi gli ho ridato l'apribottiglie.\n\n**O2.2** 语法提示：用 *ho* 加过去分词讲已经发生的事，如 *ho chiesto*。*gli* 表示“给他”，放在助动词前面。",
+    "MODEL_O2_PHRASES": "**Se c'è il sole**（如果有太阳。*se* 引出条件。） · **Dopo colazione**（早餐后。*dopo* 表示时间先后。） · **al piano di sopra**（在楼上。*al* 由 *a + il* 合成。） · **in prestito**（借用。可搭配 *chiedere*，表示“想借某物”。）"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "marmellata",
+      "categoria": "nome femminile",
+      "zh": "果酱",
+      "en": "jam",
+      "esempio": "Sul pane metto il burro e la marmellata."
+    },
+    {
+      "parola": "balcone",
+      "categoria": "nome maschile",
+      "zh": "阳台",
+      "en": "balcony",
+      "esempio": "Se c'è il sole, mangiamo sul balcone."
+    },
+    {
+      "parola": "apribottiglie",
+      "categoria": "nome maschile",
+      "zh": "开瓶器",
+      "en": "bottle opener",
+      "esempio": "Ho suonato alla sua porta e ho chiesto un apribottiglie in prestito."
+    },
+    {
+      "parola": "in prestito",
+      "categoria": "locuzione avverbiale",
+      "zh": "借用",
+      "en": "on loan",
+      "esempio": "Ho suonato alla sua porta e ho chiesto un apribottiglie in prestito."
+    }
+  ]
+}

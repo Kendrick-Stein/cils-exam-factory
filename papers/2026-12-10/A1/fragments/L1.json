@@ -1,0 +1,47 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "Bosco d’argilla al MIC di Faenza",
+    "T1_TEXT": "Domenica 6 dicembre 2026 il MIC di Faenza, in viale A. Baccarini 19, propone «Bosco d’argilla», un laboratorio per bambini dai 2 ai 4 anni. I bambini scoprono l’argilla con le mani, il naso e i piedi. Giocano con materiali naturali, toccano l’argilla e le danno forme diverse. Ci sono due turni. Il primo è dalle 10:00 alle 11:30. Il secondo è dalle 16:30 alle 18:00. Il laboratorio costa 8 euro a persona. Per una famiglia di due adulti e due bambini, il prezzo totale è di 24 euro. Per partecipare bisogna prenotare. Si può prenotare dal 24 novembre per telefono al numero 0546 697311 o per email all’indirizzo info@micfaenza.org.",
+    "L1_ITEMS": "**1. Il laboratorio è per bambini**  \nA) dai 2 ai 4 anni.  \nB) dai 4 ai 6 anni.  \nC) dai 6 agli 8 anni.\n\n**2. Il secondo turno comincia alle**  \nA) 11:30.  \nB) 18:00.  \nC) 16:30.\n\n**3. Due adulti con due bambini pagano in tutto**  \nA) 8 euro.  \nB) 24 euro.  \nC) 32 euro.\n\n**4. Per partecipare al laboratorio è necessario**  \nA) portare materiali da casa.  \nB) andare al museo il 24 novembre.  \nC) prenotare."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | A | «per bambini dai 2 ai 4 anni». `dai … ai …` 表示年龄范围，相当于“从……到……”。 |\n| L1.2 | C | «Il secondo è dalle 16:30 alle 18:00.» `dalle` 后接开始时间，`alle` 后接结束时间。 |\n| L1.3 | B | «Per una famiglia di due adulti e due bambini, il prezzo totale è di 24 euro.» 题干中的 `in tutto` 表示“一共”，对应原文的 `totale`。 |\n| L1.4 | C | «Per partecipare bisogna prenotare.» `bisogna` 后接动词原形，表示“必须做某事”。 |"
+  },
+  "key": {
+    "L1.1": "A",
+    "L1.2": "C",
+    "L1.3": "B",
+    "L1.4": "C"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "laboratorio",
+      "categoria": "nome maschile",
+      "zh": "动手活动课",
+      "en": "workshop",
+      "esempio": "Il laboratorio costa 8 euro a persona."
+    },
+    {
+      "parola": "argilla",
+      "categoria": "nome femminile",
+      "zh": "黏土",
+      "en": "clay",
+      "esempio": "I bambini scoprono l’argilla con le mani, il naso e i piedi."
+    },
+    {
+      "parola": "turni",
+      "categoria": "nome maschile plurale",
+      "zh": "场次",
+      "en": "sessions",
+      "esempio": "Ci sono due turni."
+    },
+    {
+      "parola": "prenotare",
+      "categoria": "verbo",
+      "zh": "预约",
+      "en": "to book",
+      "esempio": "Per partecipare bisogna prenotare."
+    }
+  ]
+}

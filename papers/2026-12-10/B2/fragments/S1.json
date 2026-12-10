@@ -1,0 +1,56 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Una partenza quasi per caso",
+    "S1_TEXT_WITH_GAPS": "__Ci (0)__ aspettavamo soprattutto rocce e molto caldo. Abbiamo trovato un volo da Torino il __(1)__ prezzo era conveniente. Tra i motivi per __(2)__ (relativo invariabile) abbiamo scelto Malta c’erano anche le poche ore di viaggio. I bambini, però, __(3)__ hanno convinti (pronome atono: noi adulti). La proposta è stata la __(4)__ (possessivo: dei bambini): inaugurare la stagione estiva con qualche giorno al mare.\n\nMalta, le __(5)__ coste sono alte e frastagliate, si trova a circa ottanta chilometri dall’Italia. Quello __(6)__ ci ha sorpreso all’arrivo è stato anche il suono del maltese. Si tratta di un idioma nel __(7)__ si intrecciano parole di origine araba, italiana e inglese. Alcuni suoni ricordano __(8)__ (dimostrativo) di certi dialetti siciliani. Per rendersene conto basta una conversazione: noi __(9)__ ascoltiamo con curiosità (pronome atono: la lingua).\n\nA Malta c’è __(10)__ (pronome relativo misto) visita i siti storici e chi preferisce i villaggi caratteristici. Noi, però, desideravamo soprattutto vedere il mare con i __(11)__ (possessivo: di noi) occhi. Le spiagge __(12)__ (relativo invariabile) abbiamo visitato nel nord dell’isola sono tre. A __(13)__ (pronome personale di prima persona plurale) sono piaciute per l’acqua limpida in __(14)__ (relativo invariabile) ci si può tuffare.\n\nAbbiamo anche fatto un’escursione in barca. Di escursioni come questa, __(15)__ (pronome atono partitivo) consigliamo almeno una. La nostra meta era una piccola isola disabitata, un luogo protetto la __(16)__ bellezza invita alla scoperta. Siamo stati noi __(17)__ (pronome relativo invariabile) abbiamo scelto di raccontarvi questa esperienza. A __(18)__ che ci leggete consigliamo di scoprirla. Se ci chiedete se __(19)__ rifaremmo (pronome atono riferito all’escursione), non abbiamo dubbi: diciamo di sì. E __(20)__ (pronome personale atono: a voi) auguriamo di tornare con la stessa voglia di raccontare."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | cui | S1.11 | nostri |\n| S1.2 | cui | S1.12 | che |\n| S1.3 | ci | S1.13 | noi |\n| S1.4 | loro | S1.14 | cui |\n| S1.5 | cui | S1.15 | ne |\n| S1.6 | che | S1.16 | cui |\n| S1.7 | quale | S1.17 | che |\n| S1.8 | quelli | S1.18 | voi |\n| S1.9 | la | S1.19 | la |\n| S1.10 | chi | S1.20 | vi |",
+    "ANS_S1_NOTES": "- **S1.3 e S1.9.** «Ci» indica noi adulti, mentre «la» riprende la lingua. 中文：宾格代词的性数由其指代的人或事决定。\n- **S1.1, S1.5 e S1.16.** In «il cui prezzo», «le cui coste» e «la cui bellezza», l’articolo concorda con ciò che è posseduto. 中文：冠词跟后面的名词配合。\n- **S1.8.** «Quelli» riprende il plurale maschile «suoni». 中文：指示代词替代前面已经出现的名词。\n- **S1.10 e S1.15.** Nella costruzione «chi … e chi …», ciascun «chi» equivale a «chiunque»? No, qui indica «le persone che» compiono una delle due azioni. In «ne consigliamo almeno una», «ne» riprende «di escursioni». 中文：两个 chi 分别指做这两件事的人；ne 表示从一类事物中取其一。"
+  },
+  "key": {
+    "S1.1": "cui",
+    "S1.2": "cui",
+    "S1.3": "ci",
+    "S1.4": "loro",
+    "S1.5": "cui",
+    "S1.6": "che",
+    "S1.7": "quale",
+    "S1.8": "quelli",
+    "S1.9": "la",
+    "S1.10": "chi",
+    "S1.11": "nostri",
+    "S1.12": "che",
+    "S1.13": "noi",
+    "S1.14": "cui",
+    "S1.15": "ne",
+    "S1.16": "cui",
+    "S1.17": "che",
+    "S1.18": "voi",
+    "S1.19": "la",
+    "S1.20": "vi"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "frastagliate",
+      "categoria": "aggettivo",
+      "zh": "曲折的",
+      "en": "jagged",
+      "esempio": "coste sono alte e frastagliate"
+    },
+    {
+      "parola": "inaugurare",
+      "categoria": "verbo",
+      "zh": "开启",
+      "en": "to open",
+      "esempio": "inaugurare la stagione estiva"
+    },
+    {
+      "parola": "disabitata",
+      "categoria": "aggettivo",
+      "zh": "无人居住的",
+      "en": "uninhabited",
+      "esempio": "una piccola isola disabitata"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "prova": "L3",
+  "slots": {
+    "T3_TITLE": "DA UN CAFFÈ AI SALTI DI BARCELLONA\n\nNell’esempio, il numero 1 accanto alla parte A indica la sua posizione nel testo. Sul foglio delle risposte la prima casella contiene quindi la lettera A.",
+    "T3_PART_A": "Nel luglio dell'anno scorso ero all'aeroporto di Praga con le mie amiche per festeggiare i cinquant'anni di Simona. Stavamo ancora ridendo davanti a un caffè quando abbiamo prenotato un viaggio di tre giorni a Barcellona.",
+    "T3_PART_B": "A piacerci sono soprattutto le camere, nuove, pulite e accoglienti. Lasciamo lì le valigie e cerchiamo una birra nei dintorni. Google Maps ci indica un pub a nove minuti di distanza: lo troviamo vuoto.",
+    "T3_PART_C": "Dopo i salti sulla Rambla diamo un'occhiata ai negozi: niente affari, solo le solite calamite. Poi entriamo alla Boqueria, dove i banchi del mercato coperto ci attirano con i loro colori e profumi.",
+    "T3_PART_D": "Dopo quei racconti sui borseggiatori, ci concediamo un panino al volo e qualche risata prima di imbarcarci. Una volta a Barcellona, discutiamo se prendere un Uber, ma ci dividiamo tra due taxi, entrambi furgoncini.",
+    "T3_PART_E": "Dopo la battuta sui churros riprendiamo a girare a pancia mezza vuota. Nel quartiere gotico arriviamo in una piazza davanti alla cattedrale della Santa Croce e ci fermiamo per qualche foto di gruppo.",
+    "T3_PART_F": "La mattina dopo quella notte al pub siamo stanchi, ma abbiamo voglia di andare sulla Rambla. Tra i cantieri e i turisti appena scesi dalle navi da crociera, faccio i miei soliti salti di gioia.",
+    "T3_PART_G": "Tra una foto di gruppo e l'altra ci imbattiamo in uno spettacolo di strada. Sulla Rambla ero io ad attirare gli sguardi; qui sono i ragazzi che fanno acrobazie e incitano la folla.",
+    "T3_PART_H": "Quando arriva il giorno del viaggio prenotato a Praga, ci ritroviamo in aeroporto. Il volo è già in ritardo e chi è arrivato in treno ci racconta di un incontro con i borseggiatori.",
+    "T3_PART_I": "Quel pub vuoto si rianima appena entriamo noi. Le birre sono buone e, tra una risata e l'altra, il tempo passa così in fretta che, senza quasi accorgercene, facciamo l'una di notte.",
+    "T3_PART_J": "Tra tutti quei banchi del mercato, a me interessa soprattutto quello dei churros. Avrei voluto un cono pieno, invece mi ritrovo con quattro bastoncini. Non resisto e faccio una battuta alla venditrice.",
+    "T3_PART_K": "Dei due taxi, quello di Andrea finisce per costare più del nostro. Eppure lui, il figlio di una mia amica, ci aveva rassicurati: aveva già trattato sul prezzo. L'albergo, in compenso, ci piace subito."
+  },
+  "answer_slots": {
+    "ANS_L3_SEQUENCE": "A–H–D–K–B–I–F–C–J–E–G",
+    "ANS_L3_ROWS": "| 1 | A | Parte già data: «abbiamo prenotato un viaggio di tre giorni a Barcellona» avvia il racconto. 先订行程。 |\n| 2 | H | «Il viaggio prenotato a Praga» riprende la prenotazione di A e porta al giorno della partenza. 同在机场，但这里是出发当天。 |\n| 3 | D | «Quei racconti sui borseggiatori» riprende l'incontro raccontato in H, prima dell'imbarco. 先听遭遇，再登机。 |\n| 4 | K | «Dei due taxi» riprende i «due taxi, entrambi furgoncini» di D e ne confronta i prezzi. 先分乘两车，再比较车费。 |\n| 5 | B | «A piacerci sono soprattutto le camere» precisa perché «L'albergo […] ci piace subito» in K. 先说喜欢酒店，再交代原因。 |\n| 6 | I | «Quel pub vuoto» riprende il locale di B: «lo troviamo vuoto». 先发现酒吧空着，人到后才热闹起来。 |\n| 7 | F | «La mattina dopo quella notte al pub» segue «facciamo l'una di notte» in I. 酒吧之夜过后才是次日早晨。 |\n| 8 | C | «Dopo i salti sulla Rambla» riprende i «salti di gioia» di F. 叙述者先跳，众人随后逛店。 |\n| 9 | J | «Quei banchi del mercato» rimanda ai «banchi del mercato coperto» di C e ne individua uno. 先进入市场，再聚焦一个摊位。 |\n| 10 | E | «Dopo la battuta sui churros» riprende la battuta alla venditrice in J. 先跟摊主开玩笑，再继续逛。 |\n| 11 | G | «Tra una foto di gruppo e l'altra» riprende le foto davanti alla cattedrale in E. 街头表演是在拍合照时遇到的。 |"
+  },
+  "key": {
+    "L3": "A-H-D-K-B-I-F-C-J-E-G"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "borseggiatori",
+      "categoria": "sostantivo maschile plurale",
+      "zh": "扒手",
+      "en": "pickpockets",
+      "esempio": "Il volo è già in ritardo e chi è arrivato in treno ci racconta di un incontro con i borseggiatori."
+    },
+    {
+      "parola": "in compenso",
+      "categoria": "locuzione avverbiale",
+      "zh": "不过，作为弥补",
+      "en": "on the plus side",
+      "esempio": "L'albergo, in compenso, ci piace subito."
+    },
+    {
+      "parola": "mercato coperto",
+      "categoria": "locuzione nominale maschile",
+      "zh": "室内市场",
+      "en": "covered market",
+      "esempio": "Poi entriamo alla Boqueria, dove i banchi del mercato coperto ci attirano con i loro colori e profumi."
+    },
+    {
+      "parola": "ci imbattiamo",
+      "categoria": "verbo pronominale",
+      "zh": "我们碰巧遇到",
+      "en": "we come across",
+      "esempio": "Tra una foto di gruppo e l'altra ci imbattiamo in uno spettacolo di strada."
+    }
+  ]
+}

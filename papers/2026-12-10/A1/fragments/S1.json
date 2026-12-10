@@ -1,0 +1,60 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Armadio IKEA in vendita",
+    "S1_TEXT_WITH_GAPS": "__L’ (0)__ armadio IKEA SMÅSTAD/PLATSA che vendo è in ottime condizioni. L’ho usato pochissimo ed è come nuovo, senza difetti. Ha due ante e quattro cassetti. __(1)__ ante sono in alto e __(2)__ cassetti sono sotto. __(3)__ armadio è bianco. __(4)__ frontali sono bianchi, grigio chiaro e rosa. Va bene per __(5)__ cameretta o per __(6)__ camera da letto. È largo 60 cm, profondo 57 cm e alto 181 cm. Dentro c’è molto spazio. __(7)__ prezzo originale era di 209 euro. Ora chiedo 100 euro per tutto __(8)__ mobile. __(9)__ ritiro è a carico di chi compra __(10)__ armadio."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | Le | S1.6 | la |\n| S1.2 | i | S1.7 | Il |\n| S1.3 | L’ | S1.8 | il |\n| S1.4 | I | S1.9 | Il |\n| S1.5 | la | S1.10 | l’ |",
+    "ANS_S1_NOTES": "- **S1.1** «ante» 是阴性复数，用 **le**。\n- **S1.2** «cassetti» 是阳性复数，以普通辅音开头，用 **i**。\n- **S1.3** «armadio» 是阳性单数，以元音开头，用 **l’**。\n- **S1.4** «frontali» 是阳性复数，以普通辅音开头，用 **i**。\n- **S1.5** «cameretta» 是阴性单数，以辅音开头，用 **la**。\n- **S1.6** «camera» 是阴性单数，以辅音开头，用 **la**。\n- **S1.7** «prezzo» 是阳性单数，以普通辅音开头，用 **il**。\n- **S1.8** «tutto il mobile» 中，mobile 是阳性单数，以普通辅音开头。\n- **S1.9** «ritiro» 是阳性单数，以普通辅音开头，用 **il**。\n- **S1.10** «armadio» 是阳性单数，以元音开头，用 **l’**。"
+  },
+  "key": {
+    "S1.1": "Le",
+    "S1.2": "i",
+    "S1.3": "L’",
+    "S1.4": "I",
+    "S1.5": "la",
+    "S1.6": "la",
+    "S1.7": "Il",
+    "S1.8": "il",
+    "S1.9": "Il",
+    "S1.10": "l’"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "armadio",
+      "categoria": "nome maschile",
+      "zh": "衣柜",
+      "en": "wardrobe",
+      "esempio": "L’armadio è bianco."
+    },
+    {
+      "parola": "ante",
+      "categoria": "nome femminile plurale",
+      "zh": "柜门",
+      "en": "cabinet doors",
+      "esempio": "Ha due ante e quattro cassetti."
+    },
+    {
+      "parola": "cassetti",
+      "categoria": "nome maschile plurale",
+      "zh": "抽屉",
+      "en": "drawers",
+      "esempio": "Ha due ante e quattro cassetti."
+    },
+    {
+      "parola": "cameretta",
+      "categoria": "nome femminile",
+      "zh": "儿童房",
+      "en": "child’s bedroom",
+      "esempio": "Va bene per la cameretta o per la camera da letto."
+    },
+    {
+      "parola": "ritiro",
+      "categoria": "nome maschile",
+      "zh": "取货",
+      "en": "pickup",
+      "esempio": "Il ritiro è a carico di chi compra l’armadio."
+    }
+  ]
+}

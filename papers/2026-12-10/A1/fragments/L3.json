@@ -1,0 +1,47 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "**1. 10 maggio**  \nAlle 16 c’è un laboratorio di disegno. Si parte da una macchia e si immagina che cosa può diventare.\n\n**2. 11 ottobre**  \nL’incontro comincia alle 16. Durante il laboratorio, i bambini e gli adulti scoprono insieme che cosa succede quando un oggetto si trova davanti a una luce.\n\n**3. 8 novembre**  \nIl laboratorio inizia alle 15:30. Durante l’incontro si guardano immagini che ci fanno vedere le cose in modo diverso da come sono.\n\n**4. 13 dicembre**  \nL’appuntamento è alle 15:30. Il tema è il Natale e durante l’attività si lavora con forme che hanno tre dimensioni.",
+    "L3_OPTIONS": "A. Scopriamo come certe immagini ingannano gli occhi.  \nB. Ascoltiamo il suono di strumenti musicali.  \nC. Impariamo a conoscere i solidi geometrici con il laboratorio di Natale.  \nD. Usiamo la fantasia per trasformare una macchia in un disegno.  \nE. Costruiamo piccoli orologi per misurare il tempo.  \nF. Facciamo esperimenti con le ombre."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | D | «Si parte da una macchia» → «trasformare una macchia in un disegno». 语法提示：si parte da 表示“从……开始”。 |\n| L3.2 | F | «Un oggetto si trova davanti a una luce» → «esperimenti con le ombre». 语法提示：davanti a 表示“在……前面”。 |\n| L3.3 | A | «Immagini che ci fanno vedere le cose in modo diverso da come sono» → «immagini ingannano gli occhi». 语法提示：fare + 动词原形表示“让……做……”。 |\n| L3.4 | C | «Il tema è il Natale» e «forme che hanno tre dimensioni» → «solidi geometrici» nel laboratorio di Natale. 语法提示：che 引导关系从句，修饰前面的 forme。 |",
+    "ANS_L3_UNUSED": "B, E. Nessuno dei quattro annunci propone musica o la costruzione di orologi. 中文：四则通知都没有提到乐器或制作钟表。"
+  },
+  "key": {
+    "L3.1": "D",
+    "L3.2": "F",
+    "L3.3": "A",
+    "L3.4": "C"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "laboratorio",
+      "categoria": "nome maschile",
+      "zh": "工作坊",
+      "en": "workshop",
+      "esempio": "Il laboratorio inizia alle 15:30."
+    },
+    {
+      "parola": "macchia",
+      "categoria": "nome femminile",
+      "zh": "斑点",
+      "en": "blot",
+      "esempio": "Si parte da una macchia e si immagina che cosa può diventare."
+    },
+    {
+      "parola": "luce",
+      "categoria": "nome femminile",
+      "zh": "光",
+      "en": "light",
+      "esempio": "Durante il laboratorio, i bambini e gli adulti scoprono insieme che cosa succede quando un oggetto si trova davanti a una luce."
+    },
+    {
+      "parola": "appuntamento",
+      "categoria": "nome maschile",
+      "zh": "活动场次",
+      "en": "scheduled session",
+      "esempio": "L’appuntamento è alle 15:30."
+    }
+  ]
+}
