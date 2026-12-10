@@ -1,0 +1,54 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "Riapre a Fobello il Museo Vincenzo Lancia",
+    "T1_TEXT": "A Fobello, in Valsesia, il Museo Vincenzo Lancia ha riaperto dopo quattro anni di chiusura. Vincenzo Lancia è nato nel 1881 tra le montagne di questa zona. Ha fondato la casa automobilistica che porta il suo cognome e ha portato nuove idee nel mondo delle auto. In paese il suo ricordo è ancora vivo.\n\nLa famiglia Lancia ha aiutato a preparare la nuova esposizione. All’apertura del museo erano presenti molti nipoti e bisnipoti di Vincenzo. Hanno donato al museo del materiale, e una parte di quello che hanno donato è esposta per la prima volta.\n\nLa nuova esposizione racconta anche il lavoro di Gianni, il figlio di Vincenzo. Gianni ha lavorato allo sviluppo della Lancia Aurelia, un modello importante nella storia della casa automobilistica. Il motore V6 di questa macchina era una novità anche fuori dall’Italia. Con Gianni, la Lancia è tornata anche nel mondo delle corse.\n\nIl Comune ha lavorato al progetto del museo negli ultimi quattro anni. La figura di Vincenzo Lancia era al centro del Bando Borghi. Il Comune ha poi collegato il progetto del museo a diverse piccole iniziative per tenere vivo il ricordo di Vincenzo Lancia.",
+    "L1_ITEMS": "**1. Il museo ha riaperto dopo**  \nA) tre anni di chiusura.  \nB) quattro anni di chiusura.  \nC) cinque anni di chiusura.\n\n**2. Una parte del materiale donato dalla famiglia**  \nA) è già stata esposta nello stesso museo.  \nB) è già stata esposta in un altro museo.  \nC) è esposta per la prima volta.\n\n**3. La Lancia Aurelia era una novità anche fuori dall’Italia per**  \nA) il suo motore.  \nB) la forma della carrozzeria.  \nC) il numero dei posti.\n\n**4. Il Comune ha collegato il progetto del museo a diverse piccole iniziative per**  \nA) far conoscere le montagne della Valsesia.  \nB) tenere vivo il ricordo di Vincenzo Lancia.  \nC) organizzare nuove corse di automobili."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | B | «ha riaperto dopo quattro anni di chiusura». 语法提示：`dopo + 时间段` 表示经过这段时间之后。 |\n| L1.2 | C | «una parte di quello che hanno donato è esposta per la prima volta». 语法提示：`quello che` 在这里表示“他们捐赠的东西”。 |\n| L1.3 | A | «Il motore V6 di questa macchina era una novità anche fuori dall’Italia». 语法提示：`di questa macchina` 修饰 `motore`，表示“这辆车的发动机”。 |\n| L1.4 | B | «per tenere vivo il ricordo di Vincenzo Lancia». 语法提示：`per + 不定式` 在这里表示目的。 |"
+  },
+  "key": {
+    "L1.1": "B",
+    "L1.2": "C",
+    "L1.3": "A",
+    "L1.4": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "chiusura",
+      "categoria": "nome femminile",
+      "zh": "关闭",
+      "en": "closure",
+      "esempio": "A Fobello, in Valsesia, il Museo Vincenzo Lancia ha riaperto dopo quattro anni di chiusura."
+    },
+    {
+      "parola": "cognome",
+      "categoria": "nome maschile",
+      "zh": "姓氏",
+      "en": "surname",
+      "esempio": "Ha fondato la casa automobilistica che porta il suo cognome e ha portato nuove idee nel mondo delle auto."
+    },
+    {
+      "parola": "esposizione",
+      "categoria": "nome femminile",
+      "zh": "展览",
+      "en": "exhibition",
+      "esempio": "La famiglia Lancia ha aiutato a preparare la nuova esposizione."
+    },
+    {
+      "parola": "motore",
+      "categoria": "nome maschile",
+      "zh": "发动机",
+      "en": "engine",
+      "esempio": "Il motore V6 di questa macchina era una novità anche fuori dall’Italia."
+    },
+    {
+      "parola": "corse",
+      "categoria": "nome femminile plurale",
+      "zh": "赛车比赛",
+      "en": "motor races",
+      "esempio": "Con Gianni, la Lancia è tornata anche nel mondo delle corse."
+    }
+  ]
+}

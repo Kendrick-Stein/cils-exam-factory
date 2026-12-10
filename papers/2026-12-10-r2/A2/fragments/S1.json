@@ -1,0 +1,53 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Un nuovo spazio per lo sport a Torino",
+    "S1_TEXT_WITH_GAPS": "__La (0)__ cerimonia di apertura del primo playground «Illumina» in tutto __(1)__ Piemonte è __(2)__ programma per sabato 14 novembre 2026, alle ore 12.00, in corso Cadore 8, a Torino. L’area è aperta a tutti. Oltre __(3)__ mettere __(4)__ disposizione un campo dove si può giocare __(5)__ pallacanestro, a pallavolo e a tennis, offre anche uno spazio per il calisthenics, uno per il parkour e una zona per le attività ricreative.\n\nSport e Salute gestirà l’area __(6)__ sei anni, __(7)__ collaborazione con enti e associazioni sportive che proporranno attività. Il nuovo spazio dà a tutti __(8)__ cittadini un posto dove fare sport, tenersi __(9)__ forma e passare del tempo __(10)__ compagnia."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| 1 | il | 6 | per |\n| 2 | in | 7 | in |\n| 3 | a | 8 | i |\n| 4 | a | 9 | in |\n| 5 | a | 10 | in |",
+    "ANS_S1_NOTES": "- **S1.1** «in tutto il Piemonte»。这里用 tutto + 阳性单数定冠词 il + 地区名 Piemonte。\n- **S1.2** «è in programma per sabato»。固定搭配 essere in programma 表示“已安排”。\n- **S1.3** «Oltre a mettere a disposizione un campo»。oltre a + 动词原形表示“除了做……之外，还……”。\n- **S1.4** «mette a disposizione un campo»。固定搭配 mettere a disposizione 表示“提供使用”。\n- **S1.5** «giocare a pallacanestro»。giocare a 接球类运动名称。\n- **S1.6** «gestirà l’area per sei anni»。per 加一段时间，表示持续多久。\n- **S1.7** «in collaborazione con enti e associazioni sportive»。固定搭配 in collaborazione con 表示“与……合作”。\n- **S1.8** «a tutti i cittadini»。这里用 tutti + 定冠词，cittadini 前用阳性复数形式 i。\n- **S1.9** «tenersi in forma»。固定搭配 tenersi in forma 表示“保持身体健康”。\n- **S1.10** «passare del tempo in compagnia»。固定搭配 in compagnia 表示“和别人一起”。"
+  },
+  "key": {
+    "S1.1": "il",
+    "S1.2": "in",
+    "S1.3": "a",
+    "S1.4": "a",
+    "S1.5": "a",
+    "S1.6": "per",
+    "S1.7": "in",
+    "S1.8": "i",
+    "S1.9": "in",
+    "S1.10": "in"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "cerimonia",
+      "categoria": "sostantivo femminile",
+      "zh": "仪式",
+      "en": "ceremony",
+      "esempio": "cerimonia di apertura"
+    },
+    {
+      "parola": "campo",
+      "categoria": "sostantivo maschile",
+      "zh": "运动场",
+      "en": "sports court",
+      "esempio": "un campo dove si può giocare"
+    },
+    {
+      "parola": "attività ricreative",
+      "categoria": "locuzione nominale",
+      "zh": "休闲活动",
+      "en": "recreational activities",
+      "esempio": "una zona per le attività ricreative"
+    },
+    {
+      "parola": "proporranno",
+      "categoria": "verbo",
+      "zh": "将提供",
+      "en": "will offer",
+      "esempio": "che proporranno attività"
+    }
+  ]
+}

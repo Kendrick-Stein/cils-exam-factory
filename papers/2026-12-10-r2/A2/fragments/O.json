@@ -1,0 +1,51 @@
+{
+  "prova": "O",
+  "slots": {
+    "O1_DOMANDE": "**1. Che cosa ti piace della tua casa o di una casa che immagini?**  \n**2. Se cambi casa, che cosa porti nella casa nuova il primo giorno?**  \n**3. Quale corso di sport fai o vorresti fare?**  \n**4. In quali giorni e a che ora puoi andare al corso?**  \n**5. Che cosa dici in un negozio se vuoi cambiare un regalo?**  \n**6. Che cosa scrivi all'ufficio oggetti smarriti se lasci una borsa sull'autobus?**",
+    "O2_ARGOMENTI": "**1. Racconta un trasloco vero o immaginario e parla della casa di prima, del giorno del trasloco e della prima sera nella casa nuova.**  \n**2. Racconta la tua prima lezione in un corso di sport, anche immaginaria, e parla degli esercizi, delle persone che hai incontrato e di come ti sei sentito alla fine.**"
+  },
+  "answer_slots": {
+    "MODEL_O1": "**O1.1**  \n**Esaminatore: Che cosa ti piace della tua casa o di una casa che immagini?**  \n**Candidato:** Mi piace il balcone. La mattina faccio colazione lì.\n\n**O1.2**  \n**Esaminatore: Se cambi casa, che cosa porti nella casa nuova il primo giorno?**  \n**Candidato:** Porterò una coperta e la mia tazza blu. Così potrò bere un tè prima di dormire.\n\n**O1.3**  \n**Esaminatore: Quale corso di sport fai o vorresti fare?**  \n**Candidato:** Vorrei fare un corso di nuoto. Da piccolo avevo paura dell'acqua, ma adesso mi piace stare in piscina.\n\n**O1.4**  \n**Esaminatore: In quali giorni e a che ora puoi andare al corso?**  \n**Candidato:** Posso andare il martedì e il giovedì alle sette di sera. A quell'ora ho già finito di lavorare.\n\n**O1.5**  \n**Esaminatore: Che cosa dici in un negozio se vuoi cambiare un regalo?**  \n**Candidato:** Buongiorno, vorrei cambiare questa maglietta perché è troppo grande. Ho qui lo scontrino.\n\n**O1.6**  \n**Esaminatore: Che cosa scrivi all'ufficio oggetti smarriti se lasci una borsa sull'autobus?**  \n**Candidato:** Buongiorno, ieri ho lasciato una borsa verde sull'autobus, sotto il sedile. Per favore, mi potete dire se l'avete trovata?",
+    "MODEL_O1_PHRASES": "\n\n- **O1.1** «Mi piace il balcone.» — *mi piace* 后接单数名词，复数名词用 *mi piacciono*。\n- **O1.4** «il martedì e il giovedì» — 星期前加定冠词，表示每周固定的安排。\n- **O1.5** «vorrei cambiare questa maglietta» — *vorrei* 后接动词原形，可以礼貌地提出请求。\n- **O1.6** «ieri ho lasciato una borsa verde sull'autobus» — *ieri* 表示昨天，*ho lasciato* 用近过去时说明已经发生的事。",
+    "MODEL_O2": "**Argomento n. 1 — Il trasloco (O2.1)**\n\nPrima abitavo in un appartamento al quarto piano. Non c'era l'ascensore e tornare a casa con la spesa era faticoso. Sabato ho cambiato casa. Mio fratello mi ha aiutato a portare le scatole e io ho portato le mie piante. La sera non trovavo i piatti, così abbiamo mangiato una pizza sul balcone, seduti su due scatole. Adesso abito al primo piano e dalla cucina vedo un albero. La mattina mi piace bere il caffè vicino alla finestra.\n\n**Argomento n. 2 — La prima lezione di pallavolo (O2.2)**\n\nMartedì scorso sono andata alla mia prima lezione di pallavolo. All'inizio ero un po' nervosa perché non conoscevo nessuno. L'insegnante ci ha fatto correre per cinque minuti. Poi abbiamo fatto un esercizio a coppie. La mia compagna si chiamava Sara. Quando la palla cadeva, ridevamo e provavamo di nuovo. Alla fine ero stanca, ma ero contenta perché riuscivo a passare la palla a Sara. Dopo la lezione ci siamo fermate a bere qualcosa.",
+    "MODEL_O2_PHRASES": "\n\n- **O2.1** «Prima abitavo in un appartamento al quarto piano.» — *prima* 配合未完成过去时 *abitavo*，交代过去的居住情况。\n- **O2.1** «Sabato ho cambiato casa.» — 用近过去时 *ho cambiato* 叙述一次已经完成的搬家。\n- **O2.2** «All'inizio ero un po' nervosa» — *all'inizio* 表示“一开始”，*ero* 描述当时的状态。男性说 *nervoso*。\n- **O2.2** «Quando la palla cadeva, ridevamo e provavamo di nuovo.» — 三个动词都用未完成过去时，描述当时反复发生的动作。"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "balcone",
+      "categoria": "nome maschile",
+      "zh": "阳台",
+      "en": "balcony",
+      "esempio": "Mi piace il balcone."
+    },
+    {
+      "parola": "scontrino",
+      "categoria": "nome maschile",
+      "zh": "购物小票",
+      "en": "receipt",
+      "esempio": "Ho qui lo scontrino."
+    },
+    {
+      "parola": "sedile",
+      "categoria": "nome maschile",
+      "zh": "座位",
+      "en": "seat",
+      "esempio": "Buongiorno, ieri ho lasciato una borsa verde sull'autobus, sotto il sedile."
+    },
+    {
+      "parola": "appartamento",
+      "categoria": "nome maschile",
+      "zh": "公寓",
+      "en": "apartment",
+      "esempio": "Prima abitavo in un appartamento al quarto piano."
+    },
+    {
+      "parola": "a coppie",
+      "categoria": "locuzione avverbiale",
+      "zh": "两人一组",
+      "en": "in pairs",
+      "esempio": "Poi abbiamo fatto un esercizio a coppie."
+    }
+  ]
+}

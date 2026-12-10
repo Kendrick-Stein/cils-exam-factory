@@ -1,0 +1,51 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Hai preparato un pranzo o una cena a casa. Racconta che cosa hai cucinato, chi è venuto a mangiare con te e che cosa è andato bene.",
+    "W2_PROMPT": "Stai per fare un viaggio e un tuo amico ha una guida della città che vuoi visitare. Scrivigli un messaggio per chiedergli la guida in prestito. Proponi quando prenderla e quando e dove restituirla."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Sabato sera ho preparato una cena per il mio compleanno. Sono venuti mia cugina e due vicini. Ho fatto una torta salata con le patate. La torta è venuta bene e tutti ne hanno mangiato due fette. Dopo cena abbiamo bevuto il caffè sul balcone.",
+    "MODEL_W1_PHRASES": "\n\n- **W1** «Ho preparato una cena»（用近过去时叙述已经完成的动作）。\n- **W1** «Sono venuti mia cugina e due vicini»（venire 的近过去时用 essere，混合性别的复数主语用 venuti）。\n- **W1** «La torta è venuta bene»（venire bene 表示“做得很成功”，venuta 与阴性单数主语 la torta 一致）。\n- **W1** «Dopo cena abbiamo bevuto il caffè»（dopo cena 表示“晚饭后”，用来交代事情的先后顺序）。",
+    "MODEL_W2": "Ciao Sara, mi presti la tua guida di Torino per il fine settimana? Posso passare da te venerdì sera. Te la riporto lunedì, quando ci vediamo al corso di italiano. Grazie!",
+    "MODEL_W2_PHRASES": "\n\n- **W2** «Mi presti la tua guida?»（mi 表示“给我”，用一般现在时提出请求）。\n- **W2** «Posso passare da te venerdì sera»（passare da te 表示“到你那儿去一趟”）。\n- **W2** «Te la riporto lunedì»（te 表示“给你”，la 指代 la guida，两个代词都放在动词前）。\n- **W2** «Ci vediamo al corso di italiano»（ci vediamo 表示“我们见面”，可以用现在时约定见面的时间或地点）。"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "vicini",
+      "categoria": "nome maschile plurale",
+      "zh": "邻居",
+      "en": "neighbors",
+      "esempio": "Sono venuti mia cugina e due vicini."
+    },
+    {
+      "parola": "torta salata",
+      "categoria": "locuzione nominale",
+      "zh": "咸派",
+      "en": "savory pie",
+      "esempio": "Ho fatto una torta salata con le patate."
+    },
+    {
+      "parola": "fette",
+      "categoria": "nome femminile plurale",
+      "zh": "切片",
+      "en": "slices",
+      "esempio": "La torta è venuta bene e tutti ne hanno mangiato due fette."
+    },
+    {
+      "parola": "guida",
+      "categoria": "nome femminile",
+      "zh": "旅行指南",
+      "en": "travel guidebook",
+      "esempio": "Ciao Sara, mi presti la tua guida di Torino per il fine settimana?"
+    },
+    {
+      "parola": "riporto",
+      "categoria": "verbo",
+      "zh": "我归还",
+      "en": "I bring back",
+      "esempio": "Te la riporto lunedì, quando ci vediamo al corso di italiano."
+    }
+  ]
+}

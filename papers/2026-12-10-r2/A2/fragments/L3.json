@@ -1,0 +1,49 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "**○ 1. I pirati di Natale**  \nSabato 12 dicembre 2026 alle 15:30 inizia un gioco. Il titolo parla di pirati e di un regalo di Babbo Natale.\n\n**○ 2. Decoriamo l’albero**  \nMartedì 15 dicembre alle 16:30, alla Scuola Civica di Musica G. Prina, c’è un laboratorio creativo dedicato alle decorazioni di Natale.\n\n**○ 3. Il villaggio di Babbo Natale**  \nSabato 19 dicembre i mercatini sono aperti dalle 10:00 alle 18:00. Tra i pacchetti e le ghirlande ci sono anche gli elfi.\n\n**○ 4. Musica di sera**  \nLunedì 21 dicembre alle 20:30 c’è un concerto organizzato dall’associazione Vivida Stella. Il programma comprende musiche di Natale e altri brani.\n\n**○ 5. Una fiaba da ascoltare**  \nDomenica 27 dicembre alle 10:00 l’associazione RAM propone la lettura di una fiaba che si intitola «La bottega di via qualsiasi cosa».\n\n**○ 6. Suoniamo insieme il Natale**  \nLunedì 28 dicembre c’è un laboratorio artistico e musicale per persone dai 10 ai 99 anni. Si può scegliere fra due orari.",
+    "L3_OPTIONS": "A. Alle 20:30 si esibisce il gruppo musicale BIG OTTONI, con brani di Natale e altri pezzi.  \nB. Per partecipare alla caccia al tesoro bisogna prenotare. Per il gioco, prepara il tuo cappello da pirata!  \nC. Puoi andare ai mercatini per incontrare Babbo Natale e consegnargli la tua letterina durante la visita.  \nD. Per la gara di sci, gli atleti si incontrano alle sette davanti alla pista.  \nE. Il Comitato per Linate ODV si occupa della merenda per chi partecipa al laboratorio sulle decorazioni dell’albero.  \nF. Bisogna prenotare. Il primo turno comincia alle 15:00, il secondo alle 17:00. Ogni turno ha al massimo venti posti.  \nG. Il corso in piscina inizia alle otto e si ripete tutti i giorni feriali.  \nH. La lettura del racconto sulla bottega è pensata per le bambine e i bambini dai 7 ai 10 anni."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | B | «pirati» richiama «cappello da pirata». 语法：«bisogna + 不定式»表示必须做某事。 |\n| L3.2 | E | «Decoriamo l’albero» si collega a «decorazioni dell’albero». 语法：«per chi partecipa»意为“给参加活动的人”。 |\n| L3.3 | C | «mercatini» e «Babbo Natale» collocano qui la consegna della «letterina». 语法：«consegnargli»中的 «gli» 表示“给他”。 |\n| L3.4 | A | «alle 20:30» e «musiche di Natale e altri brani» corrispondono all’esibizione dei BIG OTTONI. 语法：«alle + 时刻»表示具体时间。 |\n| L3.5 | H | «la lettura di una fiaba» e «La bottega di via qualsiasi cosa» identificano il racconto per i bambini. 语法：«dai 7 ai 10 anni»表示年龄范围。 |\n| L3.6 | F | «Si può scegliere fra due orari» introduce «il primo turno» e «il secondo». 语法：«al massimo»表示“最多”。 |",
+    "ANS_L3_UNUSED": "L3.D, L3.G"
+  },
+  "key": {
+    "L3.1": "B",
+    "L3.2": "E",
+    "L3.3": "C",
+    "L3.4": "A",
+    "L3.5": "H",
+    "L3.6": "F"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "ghirlande",
+      "categoria": "nome femminile plurale",
+      "zh": "花环",
+      "en": "wreaths",
+      "esempio": "Tra i pacchetti e le ghirlande ci sono anche gli elfi."
+    },
+    {
+      "parola": "brani",
+      "categoria": "nome maschile plurale",
+      "zh": "曲目",
+      "en": "pieces of music",
+      "esempio": "Il programma comprende musiche di Natale e altri brani."
+    },
+    {
+      "parola": "fiaba",
+      "categoria": "nome femminile",
+      "zh": "童话",
+      "en": "fairy tale",
+      "esempio": "Domenica 27 dicembre alle 10:00 l’associazione RAM propone la lettura di una fiaba che si intitola «La bottega di via qualsiasi cosa»."
+    },
+    {
+      "parola": "orari",
+      "categoria": "nome maschile plurale",
+      "zh": "时段",
+      "en": "time slots",
+      "esempio": "Si può scegliere fra due orari."
+    }
+  ]
+}

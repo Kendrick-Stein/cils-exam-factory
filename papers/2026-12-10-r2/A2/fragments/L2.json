@@ -1,0 +1,58 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "Rosazza – Ritiro dei rifiuti ingombranti",
+    "T2_TEXT": "Dal 1° luglio 2026 cambiano le regole per la raccolta dei rifiuti ingombranti a Rosazza. Le nuove regole servono a organizzare meglio il servizio. SEAB ritira i rifiuti ingombranti solo su prenotazione.\n\nPer prenotare puoi telefonare al servizio clienti di SEAB dal lunedì al sabato, dalle 8:00 alle 18:00. Se preferisci, puoi mandare un messaggio su WhatsApp.\n\nAl momento della prenotazione devi dare queste informazioni:\n\n- il nome e il cognome della persona a cui è intestata la TARI, cioè la tassa sui rifiuti;\n- l’indirizzo completo per il ritiro;\n- il codice fiscale;\n- una descrizione dei rifiuti da ritirare e il numero dei pezzi.\n\nPuoi chiedere il ritiro di cinque pezzi al massimo. Quando prenoti, spiega quindi quali oggetti vuoi lasciare e quanti sono.\n\nL’operatore di SEAB ti comunica il giorno del ritiro. La sera prima del giorno concordato, porta gli oggetti al punto di raccolta in località Osello. Lascia lì i rifiuti che hai indicato al momento della prenotazione.",
+    "L2_ITEMS": "**1. Le nuove regole entrano in vigore il 1° giugno 2026.**  \nVero ○ Falso ○\n\n**2. Per usufruire del servizio è obbligatorio prenotare.**  \nVero ○ Falso ○\n\n**3. Puoi telefonare al servizio clienti anche di sabato.**  \nVero ○ Falso ○\n\n**4. Su WhatsApp devi fare una chiamata per prenotare.**  \nVero ○ Falso ○\n\n**5. Per prenotare servono il nome e il cognome della persona a cui è intestata la TARI.**  \nVero ○ Falso ○\n\n**6. Con una prenotazione puoi chiedere il ritiro di sei pezzi.**  \nVero ○ Falso ○\n\n**7. L’operatore di SEAB ti dice in quale giorno avviene il ritiro.**  \nVero ○ Falso ○\n\n**8. Devi portare gli oggetti al punto di raccolta la mattina del ritiro.**  \nVero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Falso | «Dal 1° luglio 2026 cambiano le regole». `Dal` 表示起始时间，`luglio` 是七月。 |\n| L2.2 | Vero | «solo su prenotazione». `solo` 表示限制，必须预约。 |\n| L2.3 | Vero | «dal lunedì al sabato». `dal … al …` 表示时间范围，这里包括周六。 |\n| L2.4 | Falso | «puoi mandare un messaggio su WhatsApp». `mandare un messaggio` 表示发消息。 |\n| L2.5 | Vero | «il nome e il cognome della persona a cui è intestata la TARI». `a cui` 指向前面的 `persona`，说明税费登记在谁名下。 |\n| L2.6 | Falso | «cinque pezzi al massimo». `al massimo` 表示上限，最多五件。 |\n| L2.7 | Vero | «L’operatore di SEAB ti comunica il giorno del ritiro». `ti` 表示“向你”，工作人员会告知你日期。 |\n| L2.8 | Falso | «La sera prima del giorno concordato». `prima di` 表示“在……之前”，这里指约定日期的前一晚。 |"
+  },
+  "key": {
+    "L2.1": "F || Falso",
+    "L2.2": "V || Vero",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "V || Vero",
+    "L2.6": "F || Falso",
+    "L2.7": "V || Vero",
+    "L2.8": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "rifiuti ingombranti",
+      "categoria": "locuzione nominale",
+      "zh": "大件垃圾",
+      "en": "bulky waste",
+      "esempio": "Dal 1° luglio 2026 cambiano le regole per la raccolta dei rifiuti ingombranti a Rosazza."
+    },
+    {
+      "parola": "su prenotazione",
+      "categoria": "locuzione avverbiale",
+      "zh": "需预约",
+      "en": "by appointment",
+      "esempio": "SEAB ritira i rifiuti ingombranti solo su prenotazione."
+    },
+    {
+      "parola": "codice fiscale",
+      "categoria": "locuzione nominale",
+      "zh": "税务识别码",
+      "en": "tax identification code",
+      "esempio": "il codice fiscale;"
+    },
+    {
+      "parola": "al massimo",
+      "categoria": "locuzione avverbiale",
+      "zh": "最多",
+      "en": "at most",
+      "esempio": "Puoi chiedere il ritiro di cinque pezzi al massimo."
+    },
+    {
+      "parola": "punto di raccolta",
+      "categoria": "locuzione nominale",
+      "zh": "收集点",
+      "en": "collection point",
+      "esempio": "La sera prima del giorno concordato, porta gli oggetti al punto di raccolta in località Osello."
+    }
+  ]
+}

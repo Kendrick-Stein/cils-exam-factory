@@ -1,0 +1,60 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "In Giappone con tre gemelli",
+    "S2_TEXT_WITH_GAPS": "Tokyo (essere, presente) __è (0)__ una città piena di contrasti. A Tokyo, la baia di Odaiba mi (sembrare, imperfetto) __(1)__ molto romantica, soprattutto al tramonto. Io (amare, passato prossimo) __(2)__ in particolare quella baia.\n\nTakayama (sorprendere, passato prossimo) __(3)__ tutta la famiglia. Durante la visita, a me (sembrare, imperfetto, soggetto impersonale) __(4)__ di tornare ai tempi dei samurai. Tra tutti i posti del viaggio, io (preferire, passato prossimo) __(5)__ Miyajima. Ancora oggi io (consigliare, presente) __(6)__ di passarci una notte per sentire tutta la sua magia.\n\nAncora oggi, quando penso a Hiroshima, io (avere, presente) __(7)__ i brividi. A Kyoto, la sera, voi (ritrovare, presente) __(8)__ il Giappone che (immaginare, presente, voi) __(9)__ nei quartieri di Gion e Pontocho. Una cena al ristorante di Marrabbio, per me, non (avere, presente) __(10)__ prezzo."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | sembrava | Imperfetto | S2.6 | consiglio | Presente |\n| S2.2 | ho amato | Passato prossimo | S2.7 | ho | Presente |\n| S2.3 | ha sorpreso | Passato prossimo | S2.8 | ritrovate | Presente |\n| S2.4 | sembrava | Imperfetto | S2.9 | immaginate | Presente |\n| S2.5 | ho preferito | Passato prossimo | S2.10 | ha | Presente |",
+    "ANS_S2_NOTES": "- **S2.1** «la baia di Odaiba» 是第三人称单数。这里用未完成过去时描写旅途中的印象。\n- **S2.2** «io» 是第一人称单数。近过去时用助动词 `ho` 加过去分词 `amato`。\n- **S2.3** «Takayama» 是第三人称单数。`sorprendere` 的过去分词是 `sorpreso`。`mi` 已经印在空格前。\n- **S2.4** «di tornare» 跟在无人称的 `sembrare` 后面。«a me» 表示感受者，动词用第三人称单数。\n- **S2.5** «io» 要求助动词用 `ho`，`preferire` 的过去分词是 `preferito`。\n- **S2.6** «Ancora oggi» 指现在。`consigliare` 的第一人称单数是 `consiglio`。\n- **S2.7** «io» 对应现在时 `ho`。`avere i brividi` 表示起鸡皮疙瘩或打寒战。\n- **S2.8** «voi» 是第二人称复数。`ritrovare` 的现在时词尾是 `-ate`。\n- **S2.9** «che» 指代 «il Giappone»，在从句中作宾语。主语是 «voi»，所以用 `immaginate`。\n- **S2.10** 主语 «Una cena» 是第三人称单数。固定表达 `non avere prezzo` 表示无价。"
+  },
+  "key": {
+    "S2.1": "sembrava",
+    "S2.2": "ho amato",
+    "S2.3": "ha sorpreso",
+    "S2.4": "sembrava",
+    "S2.5": "ho preferito",
+    "S2.6": "consiglio",
+    "S2.7": "ho",
+    "S2.8": "ritrovate",
+    "S2.9": "immaginate",
+    "S2.10": "ha"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "contrasti",
+      "categoria": "nome maschile plurale",
+      "zh": "反差",
+      "en": "contrasts",
+      "esempio": "una città piena di contrasti"
+    },
+    {
+      "parola": "baia",
+      "categoria": "nome femminile",
+      "zh": "海湾",
+      "en": "bay",
+      "esempio": "la baia di Odaiba"
+    },
+    {
+      "parola": "tramonto",
+      "categoria": "nome maschile",
+      "zh": "日落",
+      "en": "sunset",
+      "esempio": "soprattutto al tramonto"
+    },
+    {
+      "parola": "brividi",
+      "categoria": "nome maschile plurale",
+      "zh": "寒战，鸡皮疙瘩",
+      "en": "shivers",
+      "esempio": "i brividi"
+    },
+    {
+      "parola": "quartieri",
+      "categoria": "nome maschile plurale",
+      "zh": "街区",
+      "en": "neighborhoods",
+      "esempio": "nei quartieri di Gion e Pontocho"
+    }
+  ]
+}

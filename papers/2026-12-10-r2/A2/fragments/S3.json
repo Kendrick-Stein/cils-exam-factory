@@ -1,0 +1,61 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "Municipio di Cuneo a porte aperte",
+    "S3_TEXT_WITH_GAPS": "Venerdì 18 dicembre 2026 il Municipio di Cuneo (0) **apre** le porte al pubblico. Le visite sono __(1)__: non si paga niente. Una guida racconta la storia del palazzo e mostra le sale dove si lavora per la __(2)__ di Cuneo.\n\nSi passa dallo Scalone con le sue eleganti targhe e si scopre la storia del Salone d’Onore. Alla fine si visitano __(3)__ la Sala Giunta, la Sala del Consiglio e l’ufficio della Sindaca.\n\nLe visite partono alle 15.30, alle 16.30 e __(4)__ 17.30. Il ritrovo è nel cortile __(5)__ Municipio, in via Roma 28.\n\nPer partecipare bisogna __(6)__ la visita per telefono o per email. In entrambi i casi, __(7)__ il tuo indirizzo email per __(8)__ la conferma.",
+    "S3_OPT0_A": "apre",
+    "S3_OPT0_B": "chiude",
+    "S3_OPT0_C": "ripara",
+    "S3_OPTION_ROWS": "| 1. | care | gratuite | economiche |\n| 2. | città | regione | nazione |\n| 3. | mai | prima | anche |\n| 4. | dalle | alle | nelle |\n| 5. | del | dal | al |\n| 6. | pagare | annullare | prenotare |\n| 7. | cancella | indica | nascondi |\n| 8. | ricevere | spedire | rifiutare |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | «non si paga niente» significa che le visite sono gratuite. 中文：gratuite 是阴性复数，与 visite 一致。 |\n| S3.2 | A | «il Municipio di Cuneo» indica che si parla della città di Cuneo. 中文：la 后接阴性单数名词，città 指城市。 |\n| S3.3 | C | «Alla fine» introduce l’ultima parte del percorso. «Anche» aggiunge la Sala Giunta, la Sala del Consiglio e l’ufficio della Sindaca al percorso già descritto. 中文：Alla fine 表示行程的最后阶段，anche 表示这三个地点也在参观路线中。 |\n| S3.4 | B | «alle 15.30, alle 16.30» introduce due orari di partenza e alle introduce il terzo. 中文：表示活动在某个具体钟点开始，用 alle。 |\n| S3.5 | A | «nel cortile» indica il luogo del ritrovo e «del Municipio» specifica a quale edificio appartiene il cortile. 中文：del 由 di + il 构成，在这里表示所属关系。 |\n| S3.6 | C | «Per partecipare» introduce ciò che bisogna fare per avere un posto alla visita. Inoltre, «non si paga niente». 中文：bisogna 后接动词原形，prenotare la visita 表示预约参观。 |\n| S3.7 | B | «il tuo indirizzo email» è il dato da comunicare quando si prenota. 中文：indica 是第二人称单数的命令式，在这里表示填写或告知。 |\n| S3.8 | A | Chi prenota comunica «il tuo indirizzo email» perché la conferma possa arrivare a quell’indirizzo. 中文：per + 动词原形表示目的，ricevere la conferma 意为收到确认。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "A",
+    "S3.3": "C",
+    "S3.4": "B",
+    "S3.5": "A",
+    "S3.6": "C",
+    "S3.7": "B",
+    "S3.8": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "palazzo",
+      "categoria": "nome maschile",
+      "zh": "大楼",
+      "en": "building",
+      "esempio": "la storia del palazzo"
+    },
+    {
+      "parola": "targhe",
+      "categoria": "nome femminile plurale",
+      "zh": "铭牌",
+      "en": "plaques",
+      "esempio": "le sue eleganti targhe"
+    },
+    {
+      "parola": "ritrovo",
+      "categoria": "nome maschile",
+      "zh": "集合",
+      "en": "meeting",
+      "esempio": "Il ritrovo è nel cortile"
+    },
+    {
+      "parola": "cortile",
+      "categoria": "nome maschile",
+      "zh": "庭院",
+      "en": "courtyard",
+      "esempio": "Il ritrovo è nel cortile"
+    },
+    {
+      "parola": "partecipare",
+      "categoria": "verbo",
+      "zh": "参加",
+      "en": "to take part",
+      "esempio": "Per partecipare bisogna"
+    }
+  ]
+}
