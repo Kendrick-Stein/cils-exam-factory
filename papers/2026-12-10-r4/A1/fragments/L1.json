@@ -1,0 +1,54 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "Il Trenino Verde",
+    "T1_TEXT": "Il Trenino Verde è un servizio di ARST per chi visita la Sardegna. I suoi treni turistici viaggiano su quattro percorsi, per un totale di 404 chilometri.\n\n- Da Mandas ad Arbatax: 159 chilometri\n- Da Isili a Sorgono: 83 chilometri\n- Da Macomer a Bosa Marina: 46 chilometri\n- Da Sassari a Palau, passando per Nulvi: 116 chilometri\n\nI treni del servizio turistico partono solo in alcuni periodi dell’anno. Il calendario di ARST indica le date delle partenze.\n\nSe vuoi organizzare un viaggio, puoi noleggiare un treno in qualsiasi periodo dell’anno. Puoi scegliere l’orario, il percorso e le fermate. Puoi anche decidere quanti vagoni vuoi. Il prezzo del noleggio dipende dal viaggio che scegli.",
+    "L1_ITEMS": "**1. I treni turistici di ARST viaggiano su**  \nA) tre percorsi.  \nB) quattro percorsi.  \nC) cinque percorsi.\n\n**2. Il percorso da Macomer a Bosa Marina è lungo**  \nA) 46 chilometri.  \nB) 83 chilometri.  \nC) 116 chilometri.\n\n**3. Nel calendario di ARST trovi**  \nA) le date di arrivo dei treni turistici.  \nB) le date di chiusura delle stazioni.  \nC) le date di partenza dei treni turistici.\n\n**4. Puoi noleggiare un treno**  \nA) solo in estate.  \nB) in ogni periodo dell’anno.  \nC) solo in inverno."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | B | «viaggiano su quattro percorsi». 数词 quattro 修饰复数名词 percorsi，表示四条线路。 |\n| L1.2 | A | «Da Macomer a Bosa Marina: 46 chilometri». da … a … 表示从起点到终点，这条线路长 46 公里。 |\n| L1.3 | C | «Il calendario di ARST indica le date delle partenze». delle 是 di + le，le date delle partenze 指发车日期。 |\n| L1.4 | B | «puoi noleggiare un treno in qualsiasi periodo dell’anno». puoi 后接动词原形，qualsiasi periodo 指任何时段。 |"
+  },
+  "key": {
+    "L1.1": "B",
+    "L1.2": "A",
+    "L1.3": "C",
+    "L1.4": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "percorsi",
+      "categoria": "nome maschile plurale",
+      "zh": "线路",
+      "en": "routes",
+      "esempio": "I suoi treni turistici viaggiano su quattro percorsi, per un totale di 404 chilometri."
+    },
+    {
+      "parola": "partenze",
+      "categoria": "nome femminile plurale",
+      "zh": "发车",
+      "en": "departures",
+      "esempio": "Il calendario di ARST indica le date delle partenze."
+    },
+    {
+      "parola": "noleggiare",
+      "categoria": "verbo",
+      "zh": "租用",
+      "en": "to rent",
+      "esempio": "Se vuoi organizzare un viaggio, puoi noleggiare un treno in qualsiasi periodo dell’anno."
+    },
+    {
+      "parola": "fermate",
+      "categoria": "nome femminile plurale",
+      "zh": "停靠站",
+      "en": "stops",
+      "esempio": "Puoi scegliere l’orario, il percorso e le fermate."
+    },
+    {
+      "parola": "vagoni",
+      "categoria": "nome maschile plurale",
+      "zh": "车厢",
+      "en": "train cars",
+      "esempio": "Puoi anche decidere quanti vagoni vuoi."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "Ilaria in cucina",
+    "S2_TEXT_WITH_GAPS": "Io (essere) __sono (0)__ Ilaria, ma per gli amici (essere) __(1)__ Lilla. Oggi (abitare) __(2)__ a Quartu Sant'Elena, in Sardegna.\n\n*Passato prossimo*\n\nSono nata nel 1990. A dieci o undici anni (iniziare) __(3)__ a cucinare. All'inizio (bruciare) __(4)__ qualche piatto. Con il tempo (migliorare) __(5)__ il mio modo di cucinare. (Studiare) __(6)__ Psicologia all'università.\n\nOggi (cucinare) __(7)__ ancora e (amare) __(8)__ sia i dolci sia i piatti salati. Nel mio blog (presentare) __(9)__ ricette di tanti tipi. Voi (potere) __(10)__ leggerle lì."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | sono | Presente | S2.6 | ho studiato | Passato prossimo |\n| S2.2 | abito | Presente | S2.7 | cucino | Presente |\n| S2.3 | ho iniziato | Passato prossimo | S2.8 | amo | Presente |\n| S2.4 | ho bruciato | Passato prossimo | S2.9 | presento | Presente |\n| S2.5 | ho migliorato | Passato prossimo | S2.10 | potete | Presente |",
+    "ANS_S2_NOTES": "- **S2.1** «Io … Ilaria, ma per gli amici … Lilla» 的两部分共用主语 *io*，所以用 *sono*。\n- **S2.2** «Oggi … a Quartu Sant'Elena» 说的是现在的住处，*abitare* 的第一人称单数是 *abito*。\n- **S2.3** «A dieci o undici anni» 交代开始做饭的年龄。按该段的时态标签，用 *ho iniziato*。\n- **S2.4** «All'inizio … qualche piatto» 说的是刚开始做饭时发生的事。*Bruciare* 带直接宾语，用 *ho bruciato*。\n- **S2.5** «il mio modo di cucinare» 是 *migliorare* 的直接宾语，用助动词 *avere*，组成 *ho migliorato*。\n- **S2.6** «… Psicologia all'università» 仍在近过去时段落中，延续第一人称单数，用 *ho studiato*。\n- **S2.7** «Oggi … ancora» 表示现在还在做饭，用 *cucino*。\n- **S2.8** «e … sia i dolci sia i piatti salati» 中，*e* 连接两个共用主语 *io* 的动词，所以用 *amo*。\n- **S2.9** «Nel mio blog … ricette di tanti tipi» 仍是 Ilaria 在介绍自己的博客，用第一人称单数 *presento*。\n- **S2.10** «Voi … leggerle lì» 明确给出主语 *voi*，用 *potete*。情态动词后接动词不定式。"
+  },
+  "key": {
+    "S2.1": "sono",
+    "S2.2": "abito",
+    "S2.3": "ho iniziato",
+    "S2.4": "ho bruciato",
+    "S2.5": "ho migliorato",
+    "S2.6": "ho studiato",
+    "S2.7": "cucino",
+    "S2.8": "amo",
+    "S2.9": "presento",
+    "S2.10": "potete"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "amici",
+      "categoria": "nome maschile plurale",
+      "zh": "朋友",
+      "en": "friends",
+      "esempio": "per gli amici"
+    },
+    {
+      "parola": "cucinare",
+      "categoria": "verbo",
+      "zh": "做饭",
+      "en": "to cook",
+      "esempio": "il mio modo di cucinare"
+    },
+    {
+      "parola": "piatto",
+      "categoria": "nome maschile",
+      "zh": "一道菜",
+      "en": "dish",
+      "esempio": "qualche piatto"
+    },
+    {
+      "parola": "salati",
+      "categoria": "aggettivo maschile plurale",
+      "zh": "咸味的",
+      "en": "savory",
+      "esempio": "i piatti salati"
+    },
+    {
+      "parola": "ricette",
+      "categoria": "nome femminile plurale",
+      "zh": "食谱",
+      "en": "recipes",
+      "esempio": "ricette di tanti tipi"
+    }
+  ]
+}

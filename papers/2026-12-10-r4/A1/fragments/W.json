@@ -1,0 +1,51 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Descrivi la festa di compleanno di una tua amica o di un tuo amico: dove si svolge, chi c’è e che cosa fate insieme.",
+    "W2_PROMPT": "Hai un appuntamento con un amico, ma vuoi cambiare l’ora. Scrivi un messaggio: spiega perché, proponi un nuovo orario e chiedi se va bene."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Oggi è il compleanno della mia amica Sara. La festa è a casa sua. Ci sono sei amici, una torta al cioccolato e tanti palloncini. Ascoltiamo musica e mangiamo insieme.\n\nW1 — 语法提示：用 «è» 描述地点，用 «ci sono» 表示有多个人或物；«ascoltiamo» 和 «mangiamo» 是第一人称复数现在时。",
+    "MODEL_W1_PHRASES": "«È il compleanno di…»; «La festa è a casa…»; «Ci sono…»; «Mangiamo insieme».",
+    "MODEL_W2": "Ciao Luca, possiamo cambiare l’ora del nostro incontro? Oggi lavoro fino alle cinque. Per te va bene alle sei davanti alla biblioteca? Grazie!\n\nW2 — 语法提示：«possiamo + 动词原形» 用于提出请求；«fino alle cinque» 表示“直到五点”；«alle sei» 表示“在六点”。",
+    "MODEL_W2_PHRASES": "«Possiamo cambiare l’ora…?»; «Lavoro fino alle…»; «Per te va bene alle…?»; «Davanti alla biblioteca»."
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "compleanno",
+      "categoria": "nome maschile",
+      "zh": "生日",
+      "en": "birthday",
+      "esempio": "Oggi è il compleanno della mia amica Sara."
+    },
+    {
+      "parola": "torta",
+      "categoria": "nome femminile",
+      "zh": "蛋糕",
+      "en": "cake",
+      "esempio": "Ci sono sei amici, una torta al cioccolato e tanti palloncini."
+    },
+    {
+      "parola": "insieme",
+      "categoria": "avverbio",
+      "zh": "一起",
+      "en": "together",
+      "esempio": "Ascoltiamo musica e mangiamo insieme."
+    },
+    {
+      "parola": "cambiare",
+      "categoria": "verbo",
+      "zh": "更改",
+      "en": "to change",
+      "esempio": "Ciao Luca, possiamo cambiare l’ora del nostro incontro?"
+    },
+    {
+      "parola": "biblioteca",
+      "categoria": "nome femminile",
+      "zh": "图书馆",
+      "en": "library",
+      "esempio": "Per te va bene alle sei davanti alla biblioteca?"
+    }
+  ]
+}

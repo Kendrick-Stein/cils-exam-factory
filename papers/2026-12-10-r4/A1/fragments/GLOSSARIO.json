@@ -1,0 +1,9 @@
+{
+  "prova": "GLOSSARIO",
+  "slots": {},
+  "answer_slots": {
+    "GLOSSARIO_ROWS": "| percorsi | nome maschile plurale | 线路 | routes | I suoi treni turistici viaggiano su quattro percorsi, per un totale di 404 chilometri. |\n| iscrizione | nome femminile | 登记，注册 | registration | L’iscrizione alla mediateca è gratuita. |\n| maglione | nome maschile | 毛衣 | sweater | Un maglione per il pupazzo |\n| sede | nome femminile | 场所 | site | sede temporanea del mercato |\n| amici | nome maschile plurale | 朋友 | friends | per gli amici |\n| partenze | nome femminile plurale | 发车 | departures | Il calendario di ARST indica le date delle partenze. |\n| modulo | nome maschile | 表格 | form | Porta il modulo di persona in mediateca. |\n| pupazzo | nome maschile | 玩偶 | toy figure | Un maglione per il pupazzo |\n| temporanea | aggettivo | 临时的 | temporary | sede temporanea del mercato |\n| cucinare | verbo | 做饭 | to cook | il mio modo di cucinare |\n| quotidiani | nome maschile plurale | 日报 | daily newspapers | In biblioteca puoi leggere anche quotidiani e riviste. |\n| noleggiare | verbo | 租用 | to rent | Se vuoi organizzare un viaggio, puoi noleggiare un treno in qualsiasi periodo dell’anno. |\n| di persona | locuzione avverbiale | 亲自 | in person | Porta il modulo di persona in mediateca. |\n| laboratorio | nome maschile | 工作坊 | workshop | c’è un laboratorio per i più piccoli |\n| accessibili | aggettivo | 可以进入的 | accessible | sono accessibili anche alle persone con disabilità |\n| piatto | nome maschile | 一道菜 | dish | qualche piatto |\n| riviste | nome femminile plurale | 杂志 | magazines | In biblioteca puoi leggere anche quotidiani e riviste. |\n| fermate | nome femminile plurale | 停靠站 | stops | Puoi scegliere l’orario, il percorso e le fermate. |"
+  },
+  "key": {},
+  "glossario_candidates": []
+}

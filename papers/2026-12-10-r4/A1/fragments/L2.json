@@ -1,0 +1,58 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "Mediateca Marina Pala",
+    "T2_TEXT": "L’iscrizione alla mediateca è gratuita. Compila il modulo del Centro e allega una copia di un documento d’identità valido. Porta il modulo di persona in mediateca. Per i minori serve anche il permesso di un tutore.\n\nPuoi usare Internet per 30 minuti al giorno, tre volte alla settimana. Ogni volta puoi stampare al massimo quattro pagine.\n\nTutti gli iscritti al Centro possono prendere in prestito fino a tre opere su carta alla volta. Il prestito dura 15 giorni. Se un’altra persona non ha già prenotato il libro, puoi tenerlo per altri 15 giorni. Per farlo, devi chiedere più tempo prima della data di scadenza del prestito.",
+    "L2_ITEMS": "**1. Per iscriversi alla mediateca bisogna pagare.**  \nVero ○ Falso ○\n\n**2. Con il modulo serve una copia di un documento d’identità valido.**  \nVero ○ Falso ○\n\n**3. Bisogna andare in mediateca per consegnare il modulo.**  \nVero ○ Falso ○\n\n**4. I minori possono iscriversi senza il permesso di un tutore.**  \nVero ○ Falso ○\n\n**5. Si può usare Internet per mezz’ora al giorno, tre volte alla settimana.**  \nVero ○ Falso ○\n\n**6. Si possono stampare cinque pagine in una volta sola.**  \nVero ○ Falso ○\n\n**7. Una persona iscritta può prendere in prestito tre opere su carta insieme.**  \nVero ○ Falso ○\n\n**8. Per tenere il libro altri 15 giorni bisogna aspettare che il prestito finisca.**  \nVero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Falso | «L’iscrizione alla mediateca è gratuita». 形容词 gratuita 修饰阴性名词 iscrizione，表示“免费”。 |\n| L2.2 | Vero | «allega una copia di un documento d’identità valido». 形容词 valido 修饰 documento，表示证件必须有效。 |\n| L2.3 | Vero | «Porta il modulo di persona in mediateca». di persona 表示“亲自”，in mediateca 指明了交表的地点。 |\n| L2.4 | Falso | «Per i minori serve anche il permesso di un tutore». serve 表示“需要”，题目中的 senza 表示“没有”。 |\n| L2.5 | Vero | «per 30 minuti al giorno, tre volte alla settimana». mezz’ora 等于 30 minuti，al giorno 表示“每天”，alla settimana 表示“每周”。 |\n| L2.6 | Falso | «Ogni volta puoi stampare al massimo quattro pagine». al massimo 表示“最多”，五页超过四页的上限。 |\n| L2.7 | Vero | «fino a tre opere su carta alla volta». fino a 表示“最多”，包括三件，alla volta 表示“一次”。 |\n| L2.8 | Falso | «devi chiedere più tempo prima della data di scadenza del prestito». prima della 表示“在……之前”，必须在到期前提出延期申请。 |"
+  },
+  "key": {
+    "L2.1": "F || Falso",
+    "L2.2": "V || Vero",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "V || Vero",
+    "L2.6": "F || Falso",
+    "L2.7": "V || Vero",
+    "L2.8": "F || Falso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "iscrizione",
+      "categoria": "nome femminile",
+      "zh": "登记，注册",
+      "en": "registration",
+      "esempio": "L’iscrizione alla mediateca è gratuita."
+    },
+    {
+      "parola": "modulo",
+      "categoria": "nome maschile",
+      "zh": "表格",
+      "en": "form",
+      "esempio": "Porta il modulo di persona in mediateca."
+    },
+    {
+      "parola": "di persona",
+      "categoria": "locuzione avverbiale",
+      "zh": "亲自",
+      "en": "in person",
+      "esempio": "Porta il modulo di persona in mediateca."
+    },
+    {
+      "parola": "al massimo",
+      "categoria": "locuzione avverbiale",
+      "zh": "最多",
+      "en": "at most",
+      "esempio": "Ogni volta puoi stampare al massimo quattro pagine."
+    },
+    {
+      "parola": "prestito",
+      "categoria": "nome maschile",
+      "zh": "借阅",
+      "en": "loan",
+      "esempio": "Il prestito dura 15 giorni."
+    }
+  ]
+}

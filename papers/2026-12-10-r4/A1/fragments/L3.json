@@ -1,0 +1,54 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "**1. Un maglione per il pupazzo**  \nLunedì 14 dicembre, dalle 17.00 alle 18.30, c’è un laboratorio per i più piccoli alla Biblioteca Ragazzi MEM.\n\n**2. Natale a sorpresa**  \nMercoledì 23 dicembre c’è un laboratorio di Natale per bambini dai 6 agli 8 anni. Si leggono storie e si fa un’attività a sorpresa.\n\n**3. Il fumetto segreto**  \nGiovedì 24 dicembre, dalle 10.00 alle 11.30, alla Biblioteca Ragazzi MEM c’è un laboratorio sul Natale per bambini da 8 a 10 anni.\n\n**4. Raccontini di Natale**  \nMartedì 29 dicembre, dalle 10.00 alle 11.30, c’è un altro laboratorio di Natale alla Biblioteca Ragazzi MEM per i più piccoli.",
+    "L3_OPTIONS": "A. Il laboratorio del 23 è alla Biblioteca Pirri.  \nB. I raccontini sono per bambini dai 3 ai 5 anni.  \nC. Il 24 c’è una partita di calcio allo stadio.  \nD. Il laboratorio del 14 è per bambini dai 3 ai 5 anni.  \nE. Il fumetto è per bambini dagli 8 ai 10 anni.  \nF. Il 29 c’è una gara di nuoto in piscina."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | D | «Lunedì 14 dicembre» e «per i più piccoli» 对应 D。«del 14» 中 del = di + il，指 14 日的活动。 |\n| L3.2 | A | «Mercoledì 23 dicembre» 对应 A 的 «del 23»。«alla Biblioteca Pirri» 中 alla = a + la，表示地点。 |\n| L3.3 | E | «Il fumetto segreto» 和 «da 8 a 10 anni» 对应 E。«da 8 a 10 anni» 和 «dagli 8 ai 10 anni» 都表示 8 至 10 岁。 |\n| L3.4 | B | «Raccontini di Natale» 和 «per i più piccoli» 对应 B。«dai 3 ai 5 anni» 表示 3 至 5 岁。 |",
+    "ANS_L3_UNUSED": "C 说 24 日在体育场有足球比赛，L3.3 写的是在 Biblioteca Ragazzi MEM 举办的圣诞工作坊。F 说 29 日在游泳池有游泳比赛，L3.4 写的是在 Biblioteca Ragazzi MEM 举办的圣诞工作坊。"
+  },
+  "key": {
+    "L3.1": "D",
+    "L3.2": "A",
+    "L3.3": "E",
+    "L3.4": "B"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "maglione",
+      "categoria": "nome maschile",
+      "zh": "毛衣",
+      "en": "sweater",
+      "esempio": "Un maglione per il pupazzo"
+    },
+    {
+      "parola": "pupazzo",
+      "categoria": "nome maschile",
+      "zh": "玩偶",
+      "en": "toy figure",
+      "esempio": "Un maglione per il pupazzo"
+    },
+    {
+      "parola": "laboratorio",
+      "categoria": "nome maschile",
+      "zh": "工作坊",
+      "en": "workshop",
+      "esempio": "c’è un laboratorio per i più piccoli"
+    },
+    {
+      "parola": "a sorpresa",
+      "categoria": "locuzione",
+      "zh": "作为惊喜的",
+      "en": "as a surprise",
+      "esempio": "si fa un’attività a sorpresa"
+    },
+    {
+      "parola": "fumetto",
+      "categoria": "nome maschile",
+      "zh": "漫画",
+      "en": "comic",
+      "esempio": "Il fumetto segreto"
+    }
+  ]
+}

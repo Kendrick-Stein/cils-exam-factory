@@ -1,0 +1,51 @@
+{
+  "prova": "O",
+  "slots": {
+    "O1_DOMANDE": "Puoi parlare della tua esperienza o immaginare la situazione.\n\n**1. Quale posto della tua città ti piace e perché?**  \n**2. Dove compri il pane e quando vai lì?**  \n**3. Con chi vai in piazza e che cosa fate insieme?**  \n**4. Chi incontri spesso vicino a casa tua?**  \n**5. Che cosa fai di solito in biblioteca?**  \n**6. Dove vai con la tua famiglia la domenica?**",
+    "O2_ARGOMENTI": "Puoi parlare della tua esperienza o immaginare la situazione.\n\n**1. Parla di una canzone che ti piace: quando la ascolti, dove e con chi.**  \n**2. Descrivi una giornata a scuola: le lezioni, la pausa e le persone che incontri.**"
+  },
+  "answer_slots": {
+    "MODEL_O1": "**1. Quale posto della tua città ti piace e perché?**  \nEsaminatore: Quale posto della tua città ti piace e perché?  \nCandidato: Mi piace il parco vicino a casa mia. È tranquillo e ci sono tanti alberi.  \nO1.1 — 提示：用 mi piace + 单数名词表达喜欢。\n\n**2. Dove compri il pane e quando vai lì?**  \nEsaminatore: Dove compri il pane e quando vai lì?  \nCandidato: Compro il pane in un piccolo negozio vicino alla stazione. Vado lì la mattina, prima del lavoro.  \nO1.2 — 提示：la mattina 可表示习惯性的时间。\n\n**3. Con chi vai in piazza e che cosa fate insieme?**  \nEsaminatore: Con chi vai in piazza e che cosa fate insieme?  \nCandidato: Vado in piazza con la mia amica Sara. Prendiamo un gelato e parliamo un po’.  \nO1.3 — 提示：两个人一起做事时，可用 noi 对应的动词形式，如 prendiamo。\n\n**4. Chi incontri spesso vicino a casa tua?**  \nEsaminatore: Chi incontri spesso vicino a casa tua?  \nCandidato: Incontro spesso il mio vicino, il signor Paolo. Lui ha un cane e parliamo degli animali.  \nO1.4 — 提示：spesso 表示“经常”；ha 是 avere 的第三人称单数。\n\n**5. Che cosa fai di solito in biblioteca?**  \nEsaminatore: Che cosa fai di solito in biblioteca?  \nCandidato: In biblioteca leggo libri e studio italiano. Di solito vado lì il sabato pomeriggio.  \nO1.5 — 提示：用现在时描述习惯；il sabato 表示“每逢星期六”。\n\n**6. Dove vai con la tua famiglia la domenica?**  \nEsaminatore: Dove vai con la tua famiglia la domenica?  \nCandidato: La domenica vado al mercato con la mia famiglia. Compriamo la frutta e poi mangiamo a casa.  \nO1.6 — 提示：a + il 合成 al；poi 用来连接先后发生的活动。",
+    "MODEL_O1_PHRASES": "- Mi piace… — 我喜欢……\n- Vicino a casa mia… — 在我家附近……\n- Di solito vado… — 我通常去……\n- Vado con… — 我和……一起去",
+    "MODEL_O2": "**Argomento n. 1 — Una canzone che mi piace**\n\nMi piace una canzone molto allegra. La ascolto ogni mattina a casa, mentre preparo la colazione. Non conosco tutte le parole, ma canto un po’. La musica è veloce e mi piace molto. A volte la ascolto anche con mia sorella. Lei canta bene e io ballo. Per me questa canzone è un bel modo di cominciare la giornata.\n\nO2.1 — 提示：la 指代前面提到的 canzone；用 a volte 表达“有时”。\n\n**Argomento n. 2 — Una giornata a scuola**\n\nLa mattina arrivo a scuola alle otto. Saluto i compagni e preparo i libri. La prima lezione è italiano. Mi piace leggere e scrivere parole nuove. Durante la pausa mangio un panino e parlo con un amico. Dopo la pausa abbiamo matematica. A mezzogiorno torno a casa. Pranzo con mia madre e poi faccio i compiti nella mia camera.\n\nO2.2 — 提示：alle otto 表达具体钟点；用 dopo 和 poi 连接一天中的活动。",
+    "MODEL_O2_PHRASES": "- Ogni mattina… — 每天早上……\n- A volte… — 有时……\n- Mi piace molto… — 我很喜欢……\n- Dopo la pausa… — 休息之后……\n- Poi… — 然后……"
+  },
+  "key": {},
+  "glossario_candidates": [
+    {
+      "parola": "piazza",
+      "categoria": "nome femminile",
+      "zh": "广场",
+      "en": "square",
+      "esempio": "Vado in piazza con la mia amica Sara."
+    },
+    {
+      "parola": "biblioteca",
+      "categoria": "nome femminile",
+      "zh": "图书馆",
+      "en": "library",
+      "esempio": "In biblioteca leggo libri e studio italiano."
+    },
+    {
+      "parola": "canzone",
+      "categoria": "nome femminile",
+      "zh": "歌曲",
+      "en": "song",
+      "esempio": "Mi piace una canzone molto allegra."
+    },
+    {
+      "parola": "compagni",
+      "categoria": "nome maschile plurale",
+      "zh": "同学们",
+      "en": "classmates",
+      "esempio": "Saluto i compagni e preparo i libri."
+    },
+    {
+      "parola": "pausa",
+      "categoria": "nome femminile",
+      "zh": "休息",
+      "en": "break",
+      "esempio": "Durante la pausa mangio un panino e parlo con un amico."
+    }
+  ]
+}

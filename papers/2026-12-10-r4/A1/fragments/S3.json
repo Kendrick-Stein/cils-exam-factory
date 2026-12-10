@@ -1,0 +1,61 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "Una visita alla biblioteca comunale di Oristano",
+    "S3_TEXT_WITH_GAPS": "La biblioteca (0) è aperta ai bambini e agli __(1)__, cioè ai grandi. Può entrare anche chi abita __(2)__ Oristano, in un altro comune. L’iscrizione e i servizi sono __(3)__: non si paga niente.\n\nPuoi portare a casa dei __(4)__ da leggere, dei CD per ascoltare la __(5)__ e dei DVD per vedere un __(6)__. In biblioteca puoi leggere anche quotidiani e riviste. Se vuoi studiare senza altre persone, puoi farlo da __(7)__, ma puoi anche studiare in compagnia. Puoi fare ricerche, scrivere documenti e usare __(8)__ per andare online.",
+    "S3_OPT0_A": "biblioteca",
+    "S3_OPT0_B": "farmacia",
+    "S3_OPT0_C": "stazione",
+    "S3_OPTION_ROWS": "| 1. | animali | adulti | neonati |\n| 2. | dentro | presso | fuori da |\n| 3. | gratuiti | costosi | cari |\n| 4. | giocattoli | ombrelli | libri |\n| 5. | radio | musica | televisione |\n| 6. | film | panino con salame | quadro |\n| 7. | amici | compagni | soli |\n| 8. | internet | la stampante | il telefono fisso |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | «Cioè ai grandi» indica gli adulti. 中文：ai 和 agli 都是 a 加定冠词，此处连接两类人。 |\n| S3.2 | C | «In un altro comune» indica un luogo fuori da Oristano. 中文：fuori da 表示在某地之外。 |\n| S3.3 | A | «Non si paga niente» significa che l’iscrizione e i servizi sono gratuiti. 中文：形容词修饰阴阳性混合的并列主语，用阳性复数。 |\n| S3.4 | C | «Da leggere» indica i libri. 中文：da 加不定式表示用途。 |\n| S3.5 | B | «Dei CD per ascoltare» indica la musica. 中文：per 加不定式表示目的。 |\n| S3.6 | A | Su un DVD si può guardare un film. 中文：film 是阳性名词，此处用不定冠词 un。 |\n| S3.7 | C | «Senza altre persone» e «in compagnia» chiariscono il significato di «da soli». 中文：da soli 表示独自一人。 |\n| S3.8 | A | «Andare online» significa collegarsi a internet. 中文：usare 后可直接接宾语 internet。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "C",
+    "S3.3": "A",
+    "S3.4": "C",
+    "S3.5": "B",
+    "S3.6": "A",
+    "S3.7": "C",
+    "S3.8": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "iscrizione",
+      "categoria": "nome femminile",
+      "zh": "登记，注册",
+      "en": "registration",
+      "esempio": "L’iscrizione e i servizi sono gratuiti: non si paga niente."
+    },
+    {
+      "parola": "quotidiani",
+      "categoria": "nome maschile plurale",
+      "zh": "日报",
+      "en": "daily newspapers",
+      "esempio": "In biblioteca puoi leggere anche quotidiani e riviste."
+    },
+    {
+      "parola": "riviste",
+      "categoria": "nome femminile plurale",
+      "zh": "杂志",
+      "en": "magazines",
+      "esempio": "In biblioteca puoi leggere anche quotidiani e riviste."
+    },
+    {
+      "parola": "in compagnia",
+      "categoria": "locuzione avverbiale",
+      "zh": "和别人一起",
+      "en": "with other people",
+      "esempio": "puoi anche studiare in compagnia"
+    },
+    {
+      "parola": "ricerche",
+      "categoria": "nome femminile plurale",
+      "zh": "资料查找，研究",
+      "en": "research",
+      "esempio": "Puoi fare ricerche"
+    }
+  ]
+}

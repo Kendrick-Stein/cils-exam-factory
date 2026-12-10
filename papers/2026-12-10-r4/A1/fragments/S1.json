@@ -1,0 +1,60 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Il mercato di San Benedetto",
+    "S1_TEXT_WITH_GAPS": "__La (0)__ sede temporanea del mercato di San Benedetto è in piazza Nazzari, a Cagliari. Tutti __(1)__ ingressi sono accessibili anche alle persone con disabilità. Si entra da via Sant’Alenixedda, da via Bacaredda o da via Cao di San Marco. Ci sono circa 170 attività: puoi comprare __(2)__ carne, __(3)__ pesce, __(4)__ pane, __(5)__ frutta, __(6)__ verdure e __(7)__ dolci. Ci sono anche bar e servizi veterinari. Tutti __(8)__ giorni da lunedì a venerdì il mercato è aperto dalle 7 alle 14. Tutti __(9)__ sabati è aperto dalle 7 alle 15. Tutte __(10)__ domeniche è chiuso."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | gli | S1.6 | le |\n| S1.2 | la | S1.7 | i |\n| S1.3 | il | S1.8 | i |\n| S1.4 | il | S1.9 | i |\n| S1.5 | la | S1.10 | le |",
+    "ANS_S1_NOTES": "- **S1.1** «Tutti gli ingressi»：*ingressi* 是阳性复数，以元音开头，用 **gli**。\n- **S1.2** «la carne»：*carne* 是阴性单数，以辅音开头，用 **la**。\n- **S1.3** «il pesce»：*pesce* 是阳性单数，以 p 开头，用 **il**。\n- **S1.4** «il pane»：*pane* 是阳性单数，以 p 开头，用 **il**。\n- **S1.5** «la frutta»：*frutta* 是阴性单数，以辅音开头，用 **la**。\n- **S1.6** «le verdure»：*verdure* 是阴性复数，用 **le**。\n- **S1.7** «i dolci»：*dolci* 是阳性复数，以 d 开头，用 **i**。\n- **S1.8** «Tutti i giorni»：*giorni* 是阳性复数，以 g 开头，用 **i**。\n- **S1.9** «Tutti i sabati»：*sabati* 是阳性复数，以 s 加元音开头，用 **i**。\n- **S1.10** «Tutte le domeniche»：*domeniche* 是阴性复数，用 **le**。"
+  },
+  "key": {
+    "S1.1": "gli",
+    "S1.2": "la",
+    "S1.3": "il",
+    "S1.4": "il",
+    "S1.5": "la",
+    "S1.6": "le",
+    "S1.7": "i",
+    "S1.8": "i",
+    "S1.9": "i",
+    "S1.10": "le"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "sede",
+      "categoria": "nome femminile",
+      "zh": "场所",
+      "en": "site",
+      "esempio": "sede temporanea del mercato"
+    },
+    {
+      "parola": "temporanea",
+      "categoria": "aggettivo",
+      "zh": "临时的",
+      "en": "temporary",
+      "esempio": "sede temporanea del mercato"
+    },
+    {
+      "parola": "accessibili",
+      "categoria": "aggettivo",
+      "zh": "可以进入的",
+      "en": "accessible",
+      "esempio": "sono accessibili anche alle persone con disabilità"
+    },
+    {
+      "parola": "verdure",
+      "categoria": "nome femminile plurale",
+      "zh": "蔬菜",
+      "en": "vegetables",
+      "esempio": "verdure"
+    },
+    {
+      "parola": "aperto",
+      "categoria": "aggettivo",
+      "zh": "营业的",
+      "en": "open",
+      "esempio": "il mercato è aperto dalle 7 alle 14"
+    }
+  ]
+}
