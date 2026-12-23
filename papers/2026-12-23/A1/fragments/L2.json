@@ -1,0 +1,51 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "Mercati durante le feste",
+    "T2_TEXT": "A Torino alcuni mercati sono aperti anche nei giorni di festa. Qui trovi gli orari per due giorni speciali. Domenica 27 dicembre 2026 i mercati di Palestro, Porpora e Foroni aprono alle sette e chiudono alle diciannove. Il mercato Martini/Benefica apre alle sette, ma chiude prima, alle quindici e trenta.\n\nMercoledì 6 gennaio 2027 il mercato Palestro è aperto dalle sette alle quindici. Quello di Crocetta è aperto dalle sette alle diciannove. Il mercato Santa Rita chiude alle quattordici. A Martini/Benefica puoi comprare dalle sette alle quattordici e trenta. I mercati di Svizzera e Porpora chiudono alle quattordici, quello di Cincinnato alle diciannove. Per altre informazioni, puoi scrivere all'ufficio dei mercati del Comune di Torino.",
+    "L2_ITEMS": "**1. Il testo dà gli orari di due giorni speciali.**  \nVero ○ Falso ○\n\n**2. Domenica 27 dicembre il mercato Porpora chiude alle 15.**  \nVero ○ Falso ○\n\n**3. Il 27 dicembre Martini/Benefica chiude prima di Foroni.**  \nVero ○ Falso ○\n\n**4. Il 6 gennaio il mercato Palestro chiude alle 19.**  \nVero ○ Falso ○\n\n**5. Il 6 gennaio Crocetta apre alle 7.**  \nVero ○ Falso ○\n\n**6. Il 6 gennaio Santa Rita chiude alle 14.**  \nVero ○ Falso ○\n\n**7. Il 6 gennaio Martini/Benefica chiude alle 15:30.**  \nVero ○ Falso ○\n\n**8. Per chiedere informazioni sui mercati si può scrivere al Comune.**  \nVero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | Vero | 文本说明 two special days（due giorni speciali）。 |\n| L2.2 | Falso | 12月27日 Porpora 到19点。 |\n| L2.3 | Vero | Martini/Benefica 15:30 结束，Foroni 19:00 结束。 |\n| L2.4 | Falso | 1月6日 Palestro 到15点。 |\n| L2.5 | Vero | Crocetta 7点开门。 |\n| L2.6 | Vero | Santa Rita 14点关门。 |\n| L2.7 | Falso | 1月6日为14:30，15:30是12月27日的时间。 |\n| L2.8 | Vero | 最后一句说明可以写信给市政府市场办公室。 |"
+  },
+  "key": {
+    "L2.1": "V || Vero",
+    "L2.2": "F || Falso",
+    "L2.3": "V || Vero",
+    "L2.4": "F || Falso",
+    "L2.5": "V || Vero",
+    "L2.6": "V || Vero",
+    "L2.7": "F || Falso",
+    "L2.8": "V || Vero"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "mercato",
+      "categoria": "nome maschile",
+      "zh": "市场",
+      "en": "market",
+      "esempio": "Alcuni mercati sono aperti."
+    },
+    {
+      "parola": "chiudere",
+      "categoria": "verbo",
+      "zh": "关门",
+      "en": "close",
+      "esempio": "Il mercato chiude prima."
+    },
+    {
+      "parola": "orario",
+      "categoria": "nome maschile",
+      "zh": "时间表",
+      "en": "schedule",
+      "esempio": "Qui trovi gli orari."
+    },
+    {
+      "parola": "festa",
+      "categoria": "nome femminile",
+      "zh": "节日",
+      "en": "holiday",
+      "esempio": "Nei giorni di festa."
+    }
+  ]
+}

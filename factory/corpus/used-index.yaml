@@ -1,7 +1,7 @@
 generated_by: scripts/build_used_index.py
 note: Derived from every papers/<session>/<LEVEL>/manifest.yaml sources block. Do
   not edit by hand — regenerate.
-unique_sources: 600
+unique_sources: 703
 sources:
 - url: https://blog.giallozafferano.it/semplicibonta/bruschetta-al-pomodoro-fresco/
   title: Bruschetta al pomodoro fresco
@@ -7795,4 +7795,1256 @@ sources:
     level: A1
     prova: L2
     words: 117
+    status: published
+- url: https://centroperillibro.cultura.gov.it/ioleggoperche-apre-a-tutti-i-nidi-ditalia-dal-1-settembre-al-via-le-iscrizioni/
+  title: '#ioleggoperché apre a tutti i nidi d’Italia. Dal 1° settembre al via le
+    iscrizioni'
+  publisher: Centro per il libro e la lettura
+  genre: practical_realia
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 177
+    status: published
+- url: https://decentramento.comune.torino.it/circoscrizione5/vivere-circoscrizione/luoghi/giardino-don-gnocchi
+  title: Giardino Don Gnocchi — giochi d’acqua
+  publisher: Città di Torino, Circoscrizione 5
+  genre: off-whitelist
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 2
+    words: 166
+    status: published
+- url: https://shop.viaggiapiccoli.com/
+  title: Home — testimonianza su Bologna
+  publisher: Viaggiapiccoli
+  genre: blogs_lifestyle
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 85
+    status: published
+- url: https://turistipercaso.it/diari-di-viaggio/sembra-un-altro-pianeta-ma-e-in-cima-alleuropa-il-mio-diario-di-viaggio-estremo-tra-i-ghiacci-eterni.html
+  title: 'Sembra un altro pianeta ma è in cima all’Europa: il mio diario di viaggio
+    estremo tra i ghiacci eterni'
+  publisher: Turisti per Caso
+  genre: blogs_lifestyle
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: B1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 269
+    status: published
+- url: https://www.ansa.it/canale_ambiente/notizie/natura/2015/02/12/svelato-il-perche-i-gatti-preferiscono-le-scatole_1ece0c77-73db-11e5-9836-00505695d1bc.html
+  title: Svelato il perchè i gatti preferiscono le scatole
+  publisher: ANSA
+  genre: news_general
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 258
+    status: published
+- url: https://www.ansa.it/molise/notizie/2026/07/29/alex-britti-siamo-ancora-cantanti-ma-la-tecnologia-ha-cambiato-il-mestiere_e9eb61b2-e601-4913-b910-fc750f465a25.html
+  title: Alex Britti, 'siamo ancora cantanti, ma la tecnologia ha cambiato il mestiere'
+  publisher: ANSA
+  genre: news_general
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: B1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 434
+    status: published
+- url: https://www.bibliotecacomunaleangelosantilli.it/prestito/
+  title: Prestito
+  publisher: Biblioteca Comunale Angelo Santilli
+  genre: off-whitelist
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 118
+    status: published
+- url: https://www.bibliotecasalaborsa.it/events/spazio-mamma-2026
+  title: Spazio mamma
+  publisher: Biblioteca Salaborsa
+  genre: practical_realia
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 89
+    status: published
+- url: https://www.bibliotecasalaborsa.it/objects/bambini-e-ragazzi
+  title: Bambini e ragazzi
+  publisher: Biblioteca Salaborsa
+  genre: practical_realia
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 81
+    status: published
+- url: https://www.bimbieviaggi.it/2018/06/11/family-hotel-in-romagna-blu-suite-igea-marina/
+  title: 'Family Hotel in Romagna: la nostra esperienza al Blu Suite Hotel di Bellaria
+    Igea Marina (Rimini)'
+  publisher: Bimbi e Viaggi
+  genre: blogs_lifestyle
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 105
+    status: published
+- url: https://www.comune.torino.it/schede-informative/motore-ricerca-comunita-attiva
+  title: Motore di Ricerca - Comunità attiva
+  publisher: Città di Torino
+  genre: off-whitelist
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: B1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 320
+    status: published
+- url: https://www.comune.torino.it/vivere-comune/eventi?f%5B0%5D=argomenti_eventi%3A388&f%5B1%5D=quando%3Anext_seven_days&f%5B2%5D=quando_picker%3A2026-05-16&page=2
+  title: Eventi
+  publisher: Città di Torino
+  genre: off-whitelist
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 3
+    words: 145
+    status: published
+- url: https://www.gamberorosso.it/notizie/rubriche/interviste/come-si-scrive-un-libro-di-cucina-guido-tommasi
+  title: 'Come si scrive un libro di cucina: lo abbiamo chiesto a Guido Tommasi, editore
+    che ha dato forma all’appetito culturale degli italiani'
+  publisher: Gambero Rosso
+  genre: blogs_lifestyle
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 213
+    status: published
+- url: https://www.rainews.it/tgr/sicilia/articoli/2026/05/sicilia-scuole-aperte-anche-destate-5110d6cb-8704-481e-b73b-d58c8508eb64.html
+  title: 'Sicilia: scuole aperte anche d''estate'
+  publisher: RaiNews
+  genre: news_general
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 1
+    words: 191
+    status: published
+- url: https://www.trenitalia.com/it/offerte/offerta-viaggia-con-me.html
+  title: Offerta Viaggia con me
+  publisher: Trenitalia
+  genre: practical_realia
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 100
+    status: published
+- url: https://www.trenitalia.com/it/regionale/nuovo-biglietto-digitale-regionale.html
+  title: Biglietto Digitale Regionale
+  publisher: Trenitalia
+  genre: practical_realia
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 114
+    status: published
+- url: https://www.visittrentino.info/it/guida/cosa-fare/eventi/programma-pro-loco-monte-bondone_e_104720571
+  title: Programma Pro Loco - Monte Bondone
+  publisher: Visit Trentino
+  genre: practical_realia
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 104
+    status: published
+- url: https://www.visittrentino.info/it/guida/cosa-fare/eventi/vivi-tesino-l-orto-dei-bambini_e_54399709
+  title: 'Vivi Tesino: L''orto dei bambini'
+  publisher: Visit Trentino
+  genre: practical_realia
+  first_used: '2026-11-19'
+  times_used: 1
+  uses:
+  - date: '2026-11-19'
+    level: A1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 114
+    status: published
+- url: https://edu.inaf.it/gianni-rodari/
+  title: Gianni Rodari
+  publisher: EduINAF
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 407
+    status: published
+- url: https://faenzaeventi.it/eventi/laboratori-e-creativita/bosco-dargilla-domeniche-in-famiglia-2026/
+  title: Bosco d’argilla – Domeniche in famiglia 2026
+  publisher: Faenza Eventi
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 120
+    status: published
+- url: https://girolamini.cultura.gov.it/eventi-e-news/domenicalmuseo-3-maggio-2026/
+  title: '#domenicalmuseo 3 maggio 2026'
+  publisher: Complesso monumentale e Biblioteca dei Girolamini
+  genre: practical_realia
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 127
+    status: published
+- url: https://it.wikisource.org/wiki/Cuore_(1889)/Novembre/Il_carbonaio_e_il_signore
+  title: Edmondo De Amicis, Il carbonaio e il signore
+  publisher: Wikisource, edizione del 1889
+  genre: literature_public_domain
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: C1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 263
+    status: published
+- url: https://it.wikisource.org/wiki/I_promessi_sposi_(1840)/Capitolo_I
+  title: Alessandro Manzoni, I promessi sposi, capitolo I
+  publisher: Wikisource, edizione del 1840
+  genre: literature_public_domain
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: C1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 623
+    status: published
+- url: https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio_(1892)/Capitolo_3
+  title: Carlo Collodi, Le avventure di Pinocchio, capitolo III
+  publisher: Wikisource, edizione del 1892
+  genre: literature_public_domain
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: C1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 463
+    status: published
+- url: https://turistipercaso.it/diari-di-viaggio/3-giorni-a-barcellona-con-gli-amici.html
+  title: 'Risate, inclusione e salti acrobatici: come trascorrere 3 giorni a Barcellona
+    con gli amici'
+  publisher: Turisti per Caso
+  genre: blogs_lifestyle
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B2
+    prova: Comprensione della lettura, Prova n. 3
+    words: 368
+    status: published
+- url: https://turistipercaso.it/diari-di-viaggio/corfu-ci-aspettavamo-di-piu-DIARI-63874.html
+  title: 'Corfù: ci aspettavamo di più…'
+  publisher: Turisti per Caso
+  genre: blogs_lifestyle
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 123
+    status: published
+- url: https://turistipercaso.it/diari-di-viaggio/pomeriggio-a-ferrara.html
+  title: Pomeriggio a Ferrara
+  publisher: Turisti per Caso
+  genre: blogs_lifestyle
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 259
+    status: published
+- url: https://www.ansa.it/sito/notizie/cultura/arte/2026/07/25/mic-e-mitur-apertura-serale-straordinaria-grandi-monumenti-si-parte-da-roma-e-milano_b2722d2d-0663-457f-ae81-0313b62d0e4c.html
+  title: 'Mic e MiTur, apertura serale straordinaria grandi monumenti: si parte da
+    Roma e Milano'
+  publisher: ANSA
+  genre: news_general
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B2
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 214
+    status: published
+- url: https://www.ansa.it/sito/notizie/cultura/tv/2026/05/25/storia-pop-100-pillole-rai-per-raccontare-il-passato-con-il-linguaggio_0ab765ec-c999-438b-8625-45ae21f1f320.html
+  title: Storia Pop, 100 pillole Rai per raccontare il passato con il linguaggio di
+    oggi
+  publisher: ANSA
+  genre: news_general
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 246
+    status: published
+- url: https://www.bibliotechebologna.it/documents/tessera-biblioteche
+  title: Tessera delle biblioteche
+  publisher: Biblioteche Bologna
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 119
+    status: published
+- url: https://www.comune.bologna.it/novita/comunicati-stampa/tutta-mia-la-notte-approvato-un-protocollo-dintenti-e-un-manifesto-condiviso-la-sicurezza
+  title: “Tutta mia la notte”, approvato un protocollo d’intenti e un Manifesto condiviso
+    per la sicurezza partecipata e la prevenzione della violenza di genere nei luoghi
+    dell’intrattenimento notturno
+  publisher: Comune di Bologna
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 310
+    status: published
+- url: https://www.comune.como.it/servizi/Casette-dellacqua-00001/
+  title: Casette dell’acqua
+  publisher: Comune di Como
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 98
+    status: published
+- url: https://www.focus.it/scienza/scienze/mistero-risolto-negli-abissi-ecco-cos-e-la-sfera-dorata-trovata-in-alaska
+  title: 'Risolto il mistero della “sfera dorata”: non era un uovo alieno, ma la traccia
+    di una rara creatura'
+  publisher: Focus
+  genre: culture_science
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B2
+    prova: Comprensione della lettura, Prova n. 1
+    words: 505
+    status: published
+- url: https://www.gamberorosso.it/notizie/vino/evoluzione-vendite-modello-bordeaux-intervista-sarzi-amade-massimo-bernardi/
+  title: 'Meno négociant, più incontri diretti: così la crisi ha cambiato il modello
+    Bordeaux. Intervista a Sarzi Amadé'
+  publisher: Gambero Rosso
+  genre: blogs_lifestyle
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 217
+    status: published
+- url: https://www.gemeinde.neumarkt.bz.it/it/Focus/Servizi_della_biblioteca_Endidae
+  title: Servizi della biblioteca Endidae
+  publisher: Comune di Egna
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 2
+    words: 163
+    status: published
+- url: https://www.italia.it/it/toscana/firenze/cosa-fare/evento-una-domenica-con-leonardo-vinci
+  title: Una domenica con Leonardo
+  publisher: Italia.it
+  genre: practical_realia
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 106
+    status: published
+- url: https://www.media.inaf.it/2026/04/20/vermi-nello-spazio/
+  title: Vermi nello spazio
+  publisher: Media INAF
+  genre: culture_science
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: C1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 236
+    status: published
+- url: https://www.ministeroturismo.gov.it/wp-content/uploads/2026/05/Bando-abilitazione-Guide-Turistiche_2026-3.pdf
+  title: Bando di esame per il conseguimento dell’abilitazione all’esercizio della
+    professione di guida turistica
+  publisher: Ministero del Turismo
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: C1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 592
+    status: published
+- url: https://www.rainews.it/amp/tgr/piemonte/articoli/2026/06/gli-eventi-nei-punti-estivi-e-le-aperture-delle-piscine-comunali-214e67c9-16b4-4020-87d7-356b041bdc73.html
+  title: L'estate è iniziata. Ecco gli eventi nei punti estivi e le aperture delle
+    piscine comunali
+  publisher: RaiNews
+  genre: news_general
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 3
+    words: 171
+    status: published
+- url: https://www.rainews.it/tgr/trento/video/2026/06/storo-darzo-vecchia-miniera-visite-trentino-cdeff85b-5c3c-4119-957f-203af4f586ca.html
+  title: A Darzo riprende vita la vecchia miniera
+  publisher: RaiNews TGR Trento
+  genre: news_general
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 1
+    words: 192
+    status: published
+- url: https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-75
+  title: Costituzione della Repubblica italiana, articolo 75
+  publisher: Senato della Repubblica
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: C1
+    prova: Analisi delle strutture di comunicazione, Prova n. 4
+    words: 131
+    status: published
+- url: https://www.subito.it/arredamento-casalinghi/armadio-ikea-smastad-platsa-come-nuovo-60x57x181-roma-650644707.htm
+  title: Armadio IKEA SMÅSTAD/PLATSA come nuovo - 60x57x181
+  publisher: Subito.it
+  genre: practical_realia
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 93
+    status: published
+- url: https://www.treccani.it/magazine/atlante/cultura/il-potere-del-futuro-parlera-la-lingua-della-cultura.html
+  title: Il potere del futuro parlerà la lingua della cultura
+  publisher: Treccani
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: C1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 296
+    status: published
+- url: https://www.treccani.it/magazine/atlante/notizie/la-cultura-come-strumento-di-dialogo-e-confronto-intervista-ad-antonio-tajani.html
+  title: La cultura come strumento di dialogo e confronto. Intervista ad Antonio Tajani
+  publisher: Treccani
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B2
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 227
+    status: published
+- url: https://www.unipd.it/trasparenza/accesso-civico
+  title: Accesso civico
+  publisher: Università di Padova
+  genre: off-whitelist
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B2
+    prova: Comprensione della lettura, Prova n. 2
+    words: 467
+    status: published
+- url: https://www.viaggiapiccoli.com/malta-mare-spiagge/
+  title: 'Malta mare e spiagge: le baie più belle dell’isola'
+  publisher: Viaggiapiccoli
+  genre: blogs_lifestyle
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B2
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 237
+    status: published
+- url: https://www.viaggiapiccoli.com/parigi-con-i-bambini-itinerario-per-sentirsi-veri-parigini/
+  title: 'Parigi con i bambini: itinerario per sentirsi veri parigini'
+  publisher: Viaggiapiccoli
+  genre: blogs_lifestyle
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 97
+    status: published
+- url: https://www.visittrentino.info/it/guida/cosa-fare/eventi/summer-eco-tour-folgaria_e_133501352
+  title: Green Kids Village
+  publisher: Visit Trentino
+  genre: practical_realia
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 185
+    status: published
+- url: https://www.visittrentino.info/it/guida/da-vedere/castelli/castel-thun_md_2666
+  title: Castel Thun
+  publisher: Visit Trentino
+  genre: practical_realia
+  first_used: '2026-12-10'
+  times_used: 1
+  uses:
+  - date: '2026-12-10'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 112
+    status: published
+- url: https://blog.simiula.com/blog/2026/10/01/ultima-giornata-di-lavoro/
+  title: Ultima giornata di lavoro
+  publisher: Il blog di Bianca Iula
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 86
+    status: published
+- url: https://decentramento.comune.torino.it/circoscrizione7/novita/notizia/inaugurazione-primo-playground-illumina-piemonte
+  title: Inaugurazione del primo playground "Illumina" del Piemonte
+  publisher: Città di Torino · Circoscrizione 7
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A2
+    prova: null
+    words: 105
+    status: published
+- url: https://fondoambiente.it/il-fai/grandi-campagne/i-luoghi-del-cuore/progetto/censimento/
+  title: Il Censimento — I Luoghi del Cuore
+  publisher: FAI – Fondo per l’Ambiente Italiano
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 306
+    status: published
+- url: https://it.wikinews.org/wiki/Intervista_a_Alessandro_De_Bon
+  title: Intervista a Alessandro De Bon
+  publisher: Wikinotizie, intervista a cura di Annalisa e Dana
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 211
+    status: published
+- url: https://it.wikinews.org/wiki/Intervista_a_Cristiano_Dal_Sasso
+  title: Intervista a Cristiano Dal Sasso
+  publisher: Wikinotizie, domande di Ferdi2005 e Bramfab
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 400
+    status: published
+- url: https://it.wikisource.org/wiki/Cuore_(Kuhns)/Novembre/Il_mio_compagno_Coretti
+  title: 'Cuore: Il mio compagno Coretti'
+  publisher: Edmondo De Amicis, Wikisource
+  genre: literature_public_domain
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B2
+    prova: Comprensione della lettura, Prova n. 3
+    words: 379
+    status: published
+- url: https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_25
+  title: Le avventure di Pinocchio, capitolo XXV
+  publisher: Carlo Collodi, Wikisource
+  genre: literature_public_domain
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 259
+    status: published
+- url: https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio_(1892)/Capitolo_8
+  title: Le avventure di Pinocchio, capitolo VIII
+  publisher: Carlo Collodi, Wikisource (edizione 1892)
+  genre: literature_public_domain
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B2
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 243
+    status: published
+- url: https://pinacotecabrera.org/collezioni/conservazione-e-restauro/
+  title: Conservazione e restauro
+  publisher: Pinacoteca di Brera
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B2
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 271
+    status: published
+- url: https://quartieri.comune.fi.it/riscossioneonline/riscossioneonline/dalle-redazioni/ciclofficina-alla-fattoria-dei-ragazzi-uno-spazio-imparare-riparare-la-bici
+  title: 'Ciclofficina: alla Fattoria dei Ragazzi uno spazio per imparare a riparare
+    la bici'
+  publisher: Comune di Firenze, Quartiere 4
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 197
+    status: published
+- url: https://www.bimbieviaggi.it/giappone-con-3-gemelli-si-puo/
+  title: Viaggio in Giappone con 3 gemelli? Si può!
+  publisher: Bimbi e Viaggi
+  genre: blogs_lifestyle
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A2
+    prova: null
+    words: 123
+    status: published
+- url: https://www.bolognawelcome.com/it/luoghi/luoghi-di-shopping/mercato-di-mezzo
+  title: Mercato di Mezzo
+  publisher: Fondazione Bologna Welcome
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 101
+    status: published
+- url: https://www.bolognawelcome.com/it/strutture-ricettive/case-e-appartamenti-per-vacanza/appartamento-melissa
+  title: Appartamento Melissa
+  publisher: Fondazione Bologna Welcome
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 89
+    status: published
+- url: https://www.comune.bologna.it/novita/comunicati-stampa/leila-e-salaborsa-uniscono-le-loro-forze-un-futuro-sempre-piu-sostenibile
+  title: Leila e Salaborsa uniscono le loro forze per un futuro sempre più sostenibile
+  publisher: Comune di Bologna
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B2
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 215
+    status: published
+- url: https://www.comune.cuneo.it/vivere-il-comune/eventi/municipio-a-porte-aperte-dicembre/
+  title: Municipio A Porte Aperte – dicembre
+  publisher: Comune di Cuneo
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A2
+    prova: null
+    words: 116
+    status: published
+- url: https://www.comune.pesaro.pu.it/novita-in-comune/dettaglio/news/pesaro-il-cuore-del-natale-si-accende-in-citta-biancani-vimini-galeazzi-e-pieri-presentano-100-e/?cHash=d6af8bdaf3c15813342a822e0c521633&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News
+  title: Pesaro, il Cuore del Natale. Sabato l’accensione dell’albero e degli eventi
+  publisher: Comune di Pesaro
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 94
+    status: published
+- url: https://www.comune.peschieraborromeo.mi.it/it/news/134433/il-villaggio-di-natale-2026
+  title: Il Villaggio di Natale 2026
+  publisher: Città di Peschiera Borromeo
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A2
+    prova: null
+    words: 169
+    status: published
+- url: https://www.comune.rosazza.bi.it/Dettaglionews?IDNews=402090
+  title: Nuove modalità di raccolta dei rifiuti ingombranti in vigore dal 1° luglio
+    2026
+  publisher: Comune di Rosazza
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A2
+    prova: null
+    words: 162
+    status: published
+- url: https://www.cspietro.it/luogo/parco-del-laghetto-mariver
+  title: Parco del Laghetto Mariver
+  publisher: Comune di Castel San Pietro Terme
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 98
+    status: published
+- url: https://www.galleriaaccademiafirenze.it/informazioni/
+  title: Informazioni
+  publisher: Galleria dell’Accademia di Firenze
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 118
+    status: published
+- url: https://www.museoegizio.it/it/collezione-ricerca/storia-del-museo/
+  title: Storia del Museo Egizio di Torino
+  publisher: Museo Egizio, Torino
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B2
+    prova: Comprensione della lettura, Prova n. 1
+    words: 495
+    status: published
+- url: https://www.parcoabruzzo.it/dettaglio.php?id=86779
+  title: 'Monitoraggio della popolazione di camoscio appenninico nel Parco: i numeri
+    del 2025'
+  publisher: Parco Nazionale d’Abruzzo, Lazio e Molise
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 236
+    status: published
+- url: https://www.parcoappiaantica.it/faq-2/
+  title: FAQ — domande frequenti
+  publisher: Parco Regionale dell’Appia Antica
+  genre: off-whitelist
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: B2
+    prova: Comprensione della lettura, Prova n. 2
+    words: 449
+    status: published
+- url: https://www.rainews.it/amp/tgr/piemonte/video/2026/12/-inaugurazione-museo-lancia-vl-tgp1-1200-logomp4-2567839d-eb90-432b-8dea-6169d36f9393.html
+  title: A Fobello dopo 4 anni riapre il Museo Vincenzo Lancia
+  publisher: RaiNews TGR Piemonte
+  genre: news_general
+  first_used: 2026-12-10-r2
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r2
+    level: A2
+    prova: null
+    words: 193
+    status: published
+- url: https://biblioteche.comune.verona.it/nqcontent.cfm?a_id=20701
+  title: Prestito
+  publisher: Biblioteche di Verona
+  genre: practical_realia
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A2
+    prova: null
+    words: 186
+    status: published
+- url: https://comune.todi.pg.it/it/news/118527/eventi-nel-mese-di-agosto-2026-a-todi
+  title: Concerti, mostre, spettacoli nel mese di agosto 2026 a Todi
+  publisher: Comune di Todi
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 112
+    status: published
+- url: https://it.wikinews.org/wiki/Antonio_Serra:_come_nascono_i_fumetti_made_in_Italy
+  title: 'Antonio Serra: come nascono i fumetti made in Italy'
+  publisher: Wikinotizie – Wiki@Home; intervista di Torsolo e Marcok
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: B1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 414
+    status: published
+- url: https://it.wikinews.org/wiki/Intervista_a_Taalai_Bazarbaev
+  title: Intervista a Taalai Bazarbaev
+  publisher: Wikinotizie
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 217
+    status: published
+- url: https://it.wikisource.org/wiki/Cuore_(Kuhns)/Ottobre/Un_tratto_generoso
+  title: 'Cuore, Ottobre: Un tratto generoso'
+  publisher: Edmondo De Amicis, Wikisource
+  genre: literature_public_domain
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: B1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 256
+    status: published
+- url: https://natale.comune.udine.it/giorno.php?data=2026-12-11
+  title: Venerdì 11 dicembre 2026 – Il Natale in Città
+  publisher: Comune di Udine
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A2
+    prova: null
+    words: 159
+    status: published
+- url: https://www.campagnamica.it/la-nostra-rete/mercato/mercato-coperto-di-campagna-amica-di-bari/
+  title: Mercato Coperto di Campagna Amica di Bari
+  publisher: Fondazione Campagna Amica
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 92
+    status: published
+- url: https://www.comune.bologna.it/myportal/C_A944/api/content/download?id=60ee9290116d9000565a68cd
+  title: Regolamento per la conduzione e la gestione dei terreni adibiti ad aree ortive
+  publisher: Comune di Bologna
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: B1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 308
+    status: published
+- url: https://www.comune.perugia.it/servizio/biblioteche-prestito/
+  title: Biblioteche - Prestito
+  publisher: Comune di Perugia
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 128
+    status: published
+- url: https://www.consorzioilmercato.com/index.php/speakers
+  title: I nostri mercati
+  publisher: Consorzio Il Mercato, Modena
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 197
+    status: published
+- url: https://www.mangiaredadio.it/i-blog-di-lucio-viaggio-in-puglia-bari-e-la-sua-provincia/
+  title: 'Viaggio in Puglia: Bari e la sua provincia'
+  publisher: Mangiare Da Dio Magazine
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 97
+    status: published
+- url: https://www.masseriavalente.it/le-camere/
+  title: Camere e Appartamenti
+  publisher: Agriturismo Masseria Valente
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 88
+    status: published
+- url: https://www.media.inaf.it/2025/08/12/notte-perseidi/
+  title: Pronti per le stelle cadenti?
+  publisher: Media INAF, Istituto Nazionale di Astrofisica
+  genre: culture_science
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: B1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 239
+    status: published
+- url: https://www.minimetrospa.it/terminal-pian-di-massiano/
+  title: Terminal Pian di Massiano
+  publisher: Minimetrò S.p.A.
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 117
+    status: published
+- url: https://www.rainews.it/amp/tgr/veneto/video/2026/12/chiappini-lamon-paese-fantasma-borgo-rinascita-belluno-84fb102f-a779-4b2e-abea-4644d18f1ce1.html
+  title: 'Chiappini, frazione di Lamon: da paese fantasma a borgo della rinascita'
+  publisher: RaiNews TGR Veneto
+  genre: news_general
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A2
+    prova: null
+    words: 208
+    status: published
+- url: https://www.trenitalia.com/it/regionale/collegamenti-regionale/collio-line.html
+  title: Via del Collio
+  publisher: Trenitalia
+  genre: practical_realia
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A2
+    prova: null
+    words: 100
+    status: published
+- url: https://www.turismofvg.it/fvglivexperience/passeggiando-nella-profonda-carnia
+  title: Passeggiando nella profonda Carnia
+  publisher: PromoTurismoFVG
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A2
+    prova: null
+    words: 108
+    status: published
+- url: https://www.veneto.eu/it/evento/alla-scoperta-di-bassano-del-grappa-storia-arte-e-natura-0
+  title: Alla scoperta di Bassano del Grappa. Storia, arte e natura
+  publisher: Veneto.eu · Regione del Veneto
+  genre: off-whitelist
+  first_used: 2026-12-10-r3
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r3
+    level: A2
+    prova: null
+    words: 113
+    status: published
+- url: https://adessosimangia.blogspot.com/p/about-me.html
+  title: About me
+  publisher: La cucina di Lilla — Ilaria (Lilla)
+  genre: off-whitelist
+  first_used: 2026-12-10-r4
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r4
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 73
+    status: published
+- url: https://cagliariturismo.comune.cagliari.it/index.php/it/vivicagliari/mercato-civico-di-san-benedetto-piazza-nazzari
+  title: Mercato Civico di San Benedetto - piazza Nazzari
+  publisher: Comune di Cagliari — Cagliari Turismo
+  genre: off-whitelist
+  first_used: 2026-12-10-r4
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r4
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 88
+    status: published
+- url: https://cagliariturismo.comune.cagliari.it/it/events/storie-dinverno-e-magie-di-carta
+  title: Storie d’inverno e magie di carta
+  publisher: Comune di Cagliari — Cagliari Turismo
+  genre: off-whitelist
+  first_used: 2026-12-10-r4
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r4
+    level: A1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 115
+    status: published
+- url: https://comune.oristano.it/it/vivere-il-comune/luoghi/luogo/Biblioteca-Comunale/
+  title: Biblioteca Comunale
+  publisher: Comune di Oristano
+  genre: off-whitelist
+  first_used: 2026-12-10-r4
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r4
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 83
+    status: published
+- url: https://www.centroserviziculturali.it/chi-siamo/iscrizioni/
+  title: Iscrizioni
+  publisher: Centro Servizi Culturali U.N.L.A. Oristano
+  genre: off-whitelist
+  first_used: 2026-12-10-r4
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r4
+    level: A1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 109
+    status: published
+- url: https://www.sardegnamobilita.it/trenino-verde
+  title: Trenino Verde
+  publisher: Regione Autonoma della Sardegna — Sardegna Mobilità
+  genre: off-whitelist
+  first_used: 2026-12-10-r4
+  times_used: 1
+  uses:
+  - date: 2026-12-10-r4
+    level: A1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 114
+    status: published
+- url: https://www.comune.torino.it/novita/comunicati/aperta-nuova-biblioteca-centrale-oltre-20mila-metri-quadrati-sala-lettura-piu
+  title: Aperta la nuova Biblioteca Centrale
+  publisher: Città di Torino - www.comune.torino.it
+  genre: off-whitelist
+  first_used: '2026-12-23'
+  times_used: 1
+  uses:
+  - date: '2026-12-23'
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 83
+    status: published
+- url: https://www.comune.torino.it/novita/comunicati/inaugurato-nuovo-polo-educativo-0-6-via-pietro-giuria
+  title: Inaugurato nuovo polo educativo 0-6 in via Pietro Giuria
+  publisher: Città di Torino - www.comune.torino.it
+  genre: off-whitelist
+  first_used: '2026-12-23'
+  times_used: 1
+  uses:
+  - date: '2026-12-23'
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 99
+    status: published
+- url: https://www.comune.torino.it/novita/comunicati/natale-torino-tutta-unaltra-luce-un-mese-festa-musica-spettacoli-tradizioni
+  title: 'Natale a Torino: Tutta un’altra luce!'
+  publisher: Città di Torino - www.comune.torino.it
+  genre: off-whitelist
+  first_used: '2026-12-23'
+  times_used: 1
+  uses:
+  - date: '2026-12-23'
+    level: A1
+    prova: Comprensione della lettura, Prova n. 3
+    words: 104
+    status: published
+- url: https://www.comune.torino.it/novita/comunicati/piazza-baldissera-inaugurato-nuovo-snodo-un-intervento-che-ridisegna-mobilita
+  title: Piazza Baldissera, inaugurato il nuovo snodo
+  publisher: Città di Torino - www.comune.torino.it
+  genre: off-whitelist
+  first_used: '2026-12-23'
+  times_used: 1
+  uses:
+  - date: '2026-12-23'
+    level: A1
+    prova: Comprensione della lettura, Prova n. 1
+    words: 108
+    status: published
+- url: https://www.comune.torino.it/novita/notizie/mercati-rionali-aperture-straordinarie-per-festivita-natalizie-2026
+  title: 'Mercati rionali: aperture straordinarie per le festività natalizie 2026'
+  publisher: Città di Torino - www.comune.torino.it
+  genre: off-whitelist
+  first_used: '2026-12-23'
+  times_used: 1
+  uses:
+  - date: '2026-12-23'
+    level: A1
+    prova: Comprensione della lettura, Prova n. 2
+    words: 115
+    status: published
+- url: https://www.mondotrentino.net/Iniziative/Interviste/Tiziana-Carpi
+  title: Tiziana Carpi
+  publisher: MONDOTRENTINO (Provincia autonoma di Trento), Tiziana Carpi
+  genre: off-whitelist
+  first_used: '2026-12-23'
+  times_used: 1
+  uses:
+  - date: '2026-12-23'
+    level: A1
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 81
     status: published

@@ -1,0 +1,60 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "La mia vita tra l'Italia e il Giappone",
+    "S2_TEXT_WITH_GAPS": "Io (essere) __sono (0)__ Tiziana.\n\n*Passato prossimo*\n\nDa ragazza, a Trento, (frequentare) __(1)__ il liceo. A tredici anni (essere) __(2)__ in Germania. Dopo la laurea (lavorare) __(3)__ a Tokyo per circa due anni. Poi (insegnare) __(4)__ il giapponese a Milano per più di dieci anni e (organizzare) __(5)__ incontri e laboratori per gli studenti.\n\n*Presente*\n\nOggi (abitare) __(6)__ a Siviglia. (Avere) __(7)__ esperienza di lavoro con persone di paesi diversi. Quando (pensare) __(8)__ al Trentino, (ricordare) __(9)__ le montagne. Anche da qui (potere) __(10)__ condividere le mie conoscenze con il Trentino."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | ho frequentato | Passato prossimo | S2.6 | abito | Presente |\n| S2.2 | sono stata | Passato prossimo | S2.7 | ho | Presente |\n| S2.3 | ho lavorato | Passato prossimo | S2.8 | penso | Presente |\n| S2.4 | ho insegnato | Passato prossimo | S2.9 | ricordo | Presente |\n| S2.5 | ho organizzato | Passato prossimo | S2.10 | posso | Presente |",
+    "ANS_S2_NOTES": "- **S2.1** 过去段说明她少年时在特伦托读高中，frequentare 接直接宾语，用 avere。\n- **S2.2** Da ragazza 与 Tiziana 明确女性第一人称；essere 的近过去时为 sono stata。\n- **S2.3** Dopo la laurea 交代已结束的东京工作经历，lavorare 用 avere。\n- **S2.4** 过去段中十余年教学经历已经结束，近过去时 ho insegnato。\n- **S2.5** 与前面的 ho insegnato 并列，主语仍为 io；organizzare 用 avere。\n- **S2.6** Oggi 及 Presente 标签说明当前居住地，abitare 第一人称 abito。\n- **S2.7** 当前经历，avere 第一人称 ho；句首可大写 Ho，答题栏小写同样可接受。\n- **S2.8** Quando 在现在时段引入当前习惯；pensare 第一人称 penso。\n- **S2.9** 与 penso 同一主语和现在时，ricordare 第一人称 ricordo。\n- **S2.10** 情态动词 potere 的第一人称 posso，后接不定式 condividere。"
+  },
+  "key": {
+    "S2.1": "ho frequentato",
+    "S2.2": "sono stata",
+    "S2.3": "ho lavorato",
+    "S2.4": "ho insegnato",
+    "S2.5": "ho organizzato",
+    "S2.6": "abito",
+    "S2.7": "ho",
+    "S2.8": "penso",
+    "S2.9": "ricordo",
+    "S2.10": "posso"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "liceo",
+      "categoria": "nome maschile",
+      "zh": "高中",
+      "en": "high school",
+      "esempio": "frequentare il liceo"
+    },
+    {
+      "parola": "laurea",
+      "categoria": "nome femminile",
+      "zh": "大学学位",
+      "en": "university degree",
+      "esempio": "dopo la laurea"
+    },
+    {
+      "parola": "laboratorio",
+      "categoria": "nome maschile",
+      "zh": "工作坊；实验室",
+      "en": "workshop",
+      "esempio": "laboratori per gli studenti"
+    },
+    {
+      "parola": "montagna",
+      "categoria": "nome femminile",
+      "zh": "山",
+      "en": "mountain",
+      "esempio": "ricordo le montagne"
+    },
+    {
+      "parola": "condividere",
+      "categoria": "verbo",
+      "zh": "分享",
+      "en": "share",
+      "esempio": "condividere le mie conoscenze"
+    }
+  ]
+}

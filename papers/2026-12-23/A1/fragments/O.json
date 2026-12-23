@@ -1,0 +1,15 @@
+{
+  "prova": "O",
+  "slots": {
+    "O1_DOMANDE": "**1. Dove abiti?**  \n**2. Con chi abiti?**  \n**3. Come vai a scuola o al lavoro?**  \n**4. Che cosa fai dopo le lezioni o il lavoro?**  \n**5. Che cosa mangi volentieri?**  \n**6. Che cosa fai la domenica?**",
+    "O2_ARGOMENTI": "**1. Descrivi il tuo quartiere e i posti che frequenti.**  \n**2. Descrivi un tuo amico e le cose che fate insieme.**"
+  },
+  "answer_slots": {
+    "MODEL_O1": "**O1.1 — Dove abiti?**  \nCandidato: Abito in un piccolo appartamento vicino al centro. La mia casa è al secondo piano.  \n语法提示：用现在时回答日常情况，注意人称。\n\n**O1.2 — Con chi abiti?**  \nCandidato: Abito con un amico. La sera mangiamo insieme e parliamo.  \n语法提示：用现在时回答日常情况，注意人称。\n\n**O1.3 — Come vai a scuola o al lavoro?**  \nCandidato: Vado al lavoro in autobus. La fermata è vicino a casa.  \n语法提示：用现在时回答日常情况，注意人称。\n\n**O1.4 — Che cosa fai dopo le lezioni o il lavoro?**  \nCandidato: Dopo il lavoro torno a casa. Preparo la cena e ascolto la musica.  \n语法提示：用现在时回答日常情况，注意人称。\n\n**O1.5 — Che cosa mangi volentieri?**  \nCandidato: Mi piace la pasta con il pomodoro. Mangio spesso anche la frutta.  \n语法提示：用现在时回答日常情况，注意人称。\n\n**O1.6 — Che cosa fai la domenica?**  \nCandidato: La domenica dormo un po’ di più e poi vado al parco con i miei amici.  \n语法提示：用现在时回答日常情况，注意人称。",
+    "MODEL_O1_PHRASES": "«vicino al centro»（在市中心附近）、«in autobus»（乘公交）、«dopo il lavoro»（下班后）、«la domenica»（每周日）。",
+    "MODEL_O2": "**Argomento 1**\n\nIl mio quartiere è piccolo ma mi piace. Vicino a casa mia ci sono un negozio, un bar e un parco. La mattina vado al bar e prendo un caffè. Dopo il lavoro faccio la spesa nel negozio. La domenica vado nel parco con i miei amici. Ci sono molti alberi e un posto per giocare. In primavera mi piace sedermi al sole. Abito vicino alla fermata dell’autobus e posso andare facilmente in centro.\n\n中文提示：c’è / ci sono 用于描述社区有的事物；动词用现在时。\n\n**Argomento 2**\n\nIl mio amico Marco abita nella mia città. È molto gentile e ha venticinque anni. Lavora in un negozio. Ci vediamo sabato pomeriggio, quando non lavoriamo. A volte andiamo al cinema e a volte mangiamo una pizza. Marco ama la musica e io amo i film. Quando il tempo è bello, facciamo una passeggiata. Parliamo della nostra famiglia e del lavoro. La sera torniamo a casa in autobus. Sono sempre contento quando vedo Marco.\n\n中文提示：ci vediamo 表示我们见面，a volte 表示有时。",
+    "MODEL_O2_PHRASES": "«faccio la spesa»（买菜）、«ci vediamo»（我们见面）、«quando il tempo è bello»（天气好时）、«una passeggiata»（散步）。"
+  },
+  "key": {},
+  "glossario_candidates": []
+}

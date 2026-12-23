@@ -1,0 +1,9 @@
+{
+  "prova": "GLOSSARIO",
+  "slots": {},
+  "answer_slots": {
+    "GLOSSARIO_ROWS": "| semaforo | nome maschile | 红绿灯 | traffic light | Ci sono sei semafori. |\n| lavori | nome maschile plurale | 工程；施工 | works; construction work | Dopo la fine dei lavori. |\n| panchina | nome femminile | 长椅 | bench | La città vuole anche mettere panchine. |\n| a piedi | locuzione | 步行 | on foot | Ci sono spazi per andare a piedi. |\n| mercato | nome maschile | 市场 | market | Alcuni mercati sono aperti. |\n| chiudere | verbo | 关门 | close | Il mercato chiude prima. |\n| orario | nome maschile | 时间表 | schedule | Qui trovi gli orari. |\n| festa | nome femminile | 节日 | holiday | Nei giorni di festa. |\n| presepe | nome maschile | 圣诞马槽场景（耶稣诞生布景） | Nativity scene | Alle sedici apre il presepe di Natale. |\n| coro | nome maschile | 合唱团 | choir | Si può ascoltare un coro. |\n| cortile | nome maschile | 院子 | courtyard | Nel cortile del Palazzo Civico. |\n| favola animata | locuzione nominale femminile | 动画童话 | animated fairy tale | Si possono vedere favole animate. |\n| ingresso | nome maschile | 入口 | entrance | L’ingresso nord. |\n| prestito | nome maschile | 借阅 | loan | Il prestito è gratuito. |\n| audiolibro | nome maschile | 有声书 | audiobook | Gli audiolibri. |\n| iscrizione | nome femminile | 登记 | registration | L’iscrizione è gratuita. |\n| liceo | nome maschile | 高中 | high school | frequentare il liceo |\n| laurea | nome femminile | 大学学位 | university degree | dopo la laurea |\n| laboratorio | nome maschile | 工作坊；实验室 | workshop | laboratori per gli studenti |\n| montagna | nome femminile | 山 | mountain | ricordo le montagne |\n| condividere | verbo | 分享 | share | condividere le mie conoscenze |\n| quartiere | nome maschile | 街区 | neighbourhood | nel quartiere di San Salvario |"
+  },
+  "key": {},
+  "glossario_candidates": []
+}

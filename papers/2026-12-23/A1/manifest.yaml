@@ -1,0 +1,188 @@
+exam: cils
+level: A1
+session: '2026-12-23'
+title: CILS A1 (adulti) · Esercitazione
+status: published
+sources:
+- id: T1
+  url: https://www.comune.torino.it/novita/comunicati/piazza-baldissera-inaugurato-nuovo-snodo-un-intervento-che-ridisegna-mobilita
+  title: Piazza Baldissera, inaugurato il nuovo snodo
+  publisher: Città di Torino - www.comune.torino.it
+  published: '2026-12-21'
+  accessed: '2026-12-23'
+  origin: live
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: Press release 555, 21 Dec 2026, descriptive lines 21, 25–27, 29–31;
+    old circle/new traffic lights, pedestrian/cycle areas, benches planned and bus/tram
+    schedule. No quotes or images.
+  words_used: 108
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.torino.it/note-legali
+  attribution: Città di Torino - www.comune.torino.it
+- id: T2
+  url: https://www.comune.torino.it/novita/notizie/mercati-rionali-aperture-straordinarie-per-festivita-natalizie-2026
+  title: 'Mercati rionali: aperture straordinarie per le festività natalizie 2026'
+  publisher: Città di Torino - www.comune.torino.it
+  published: '2026-12-04'
+  accessed: '2026-12-23'
+  origin: live
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: City public markets office notice, dates 27 December and 6 January only;
+    lines 77–106. Select historical dated schedule, do not generalize opening days.
+  words_used: 115
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.torino.it/note-legali
+  attribution: Città di Torino - www.comune.torino.it
+- id: T3
+  url: https://www.comune.torino.it/novita/comunicati/natale-torino-tutta-unaltra-luce-un-mese-festa-musica-spettacoli-tradizioni
+  title: 'Natale a Torino: Tutta un’altra luce!'
+  publisher: Città di Torino - www.comune.torino.it
+  published: '2026-12-01'
+  accessed: '2026-12-23'
+  origin: live
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: Municipal report, lines 29, 32, 34, 39; four different factual event
+    listings rewritten into short notices, not third-party quotations or images.
+  words_used: 104
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.torino.it/note-legali
+  attribution: Città di Torino - www.comune.torino.it
+- id: T4
+  url: https://www.comune.torino.it/novita/comunicati/aperta-nuova-biblioteca-centrale-oltre-20mila-metri-quadrati-sala-lettura-piu
+  title: Aperta la nuova Biblioteca Centrale
+  publisher: Città di Torino - www.comune.torino.it
+  published: '2026-12-11'
+  accessed: '2026-12-23'
+  origin: live
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Dec 22 previously independently tested fragment; descriptions 43–46/49;
+    location, not historical T3 opening programme. Sources about that opening excluded
+    from T3.
+  words_used: 83
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.torino.it/note-legali
+  attribution: Città di Torino - www.comune.torino.it
+- id: T5
+  url: https://www.mondotrentino.net/Iniziative/Interviste/Tiziana-Carpi
+  title: Tiziana Carpi
+  publisher: MONDOTRENTINO (Provincia autonoma di Trento), Tiziana Carpi
+  published: '2026-11-23'
+  accessed: '2026-12-23'
+  origin: live
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: Dec 21 prior independent 10/10. Source lines 61–65,78–85,113–119; first-person
+    adapted interview, generic sharing converted to possibility.
+  words_used: 81
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.mondotrentino.net/Iniziative/Interviste/Tiziana-Carpi
+  attribution: MONDOTRENTINO (Provincia autonoma di Trento), Tiziana Carpi
+- id: T6
+  url: https://www.comune.torino.it/novita/comunicati/inaugurato-nuovo-polo-educativo-0-6-via-pietro-giuria
+  title: Inaugurato nuovo polo educativo 0-6 in via Pietro Giuria
+  publisher: Città di Torino - www.comune.torino.it
+  published: '2026-12-09'
+  accessed: '2026-12-23'
+  origin: live
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: Dec 21 revision 1 passed independent 8/8; source descriptive lines 23,33–36;
+    simplified age boundaries, places and energy. Second and final repair on Dec 23
+    following full-paper blind reviewer A1-level warning; same facts, vocabulary simplified.
+  words_used: 99
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.torino.it/note-legali
+  attribution: Città di Torino - www.comune.torino.it
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/A1.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-12-23'
+  - stage: corpus
+    at: '2026-12-23'
+  - stage: authoring
+    at: '2026-12-23'
+  - stage: blind_validation
+    at: '2026-12-23T03:28:17+00:00'
+    agreement: 44/44
+    flags: 5
+    result: fail
+  - stage: reconcile
+    round: 1
+    at: '2026-12-23'
+    fixed_items:
+    - L1
+    - L3.2
+    - L3.3
+    - L3
+    - S3
+    notes: S3 previously consumed one fragment repair 2026-12-21; this is its final
+      permitted repair. L3 pre-blind length adjustment recorded separately.
+  - stage: blind_validation
+    at: '2026-12-23T03:28:57+00:00'
+    agreement: 44/44
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-12-23T03:28:57+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-23T03:28:57+00:00'
+    result: pass
+    issues: 0
+  - stage: publish_gate
+    at: '2026-12-23'
+    result: pass
+    note: Local staging only; PDF pages and deployment independently verified before
+      public push.
+  - stage: pdf_review
+    at: '2026-12-23'
+    result: pass
+    notes: MuPDF staging only, visual review every page. Local compact spacing; print-only
+      numbered blanks and answer-cell lines; source Markdown and historical render
+      code unchanged. Separate unnumbered CC BY 4.0 attribution appendix links each
+      source and license. 230 historical PDF hashes unchanged.
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 44
+  final_agreement: 44
+  agreement: 44/44
+  flags: 0
+  mismatches: 0
+  result: pass
+pdf_review:
+  engine: mupdf
+  all_pages_inspected: true
+  historical_pdfs_unchanged: 230
+  receipt:
+    answers.pdf:
+      original_pages: 7
+      appendix_pages: 1
+      sha256: c28929fd7a2f64a7f0e7299de29950dd54c0c7dd594ec3f46b9eafe3b7cec558
+      original_pixels_preserved: true
+      source_links: 13
+    paper.pdf:
+      original_pages: 9
+      appendix_pages: 1
+      sha256: 66bde3c76221f2967e8ed3cdec4ecd47006c00f89d1b24464ad284cfa2f119af
+      original_pixels_preserved: true
+      source_links: 13

@@ -1,0 +1,15 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Descrivi un sabato con una persona della tua famiglia. Scrivi dove vai, che cosa fai e perché ti piace.",
+    "W2_PROMPT": "Vuoi seguire un corso di italiano a gennaio. Scrivi una breve e-mail alla scuola e chiedi gli orari e il prezzo delle lezioni."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Sabato vado al parco con mia sorella. Camminiamo vicino al lago e parliamo. A mezzogiorno torniamo a casa e prepariamo il pranzo. Mi piace molto stare con lei.\n\n语法：用现在时描述周末习惯，con mia sorella 表示和姐姐或妹妹一起。",
+    "MODEL_W1_PHRASES": "«vado al parco»（去公园）、«vicino al lago»（在湖边）、«a mezzogiorno»（中午）、«mi piace»（我喜欢）。",
+    "MODEL_W2": "Buongiorno, vorrei fare un corso di italiano a gennaio. Quali sono gli orari delle lezioni? Quanto costa il corso? Grazie, Luca.\n\n语法：vorrei 是礼貌询问的常用形式；quanto costa 表示价格询问。",
+    "MODEL_W2_PHRASES": "«vorrei fare un corso»（我想上课）、«a gennaio»（一月）、«quali sono gli orari»（时间是什么）、«quanto costa»（多少钱）。"
+  },
+  "key": {},
+  "glossario_candidates": []
+}

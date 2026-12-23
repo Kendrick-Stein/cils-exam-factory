@@ -1,0 +1,47 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "Una nuova piazza a Torino",
+    "T1_TEXT": "Il 21 dicembre 2026 la città di Torino ha aperto la nuova piazza Baldissera. Prima le auto passavano intorno a un grande cerchio in mezzo alla piazza. Ora ci sono sei semafori. Con molte o poche auto, il tempo delle luci verdi e rosse può cambiare. Ora ci sono spazi per andare a piedi e in bicicletta, nuovi alberi e luci per la sera. La città vuole anche mettere panchine e posti per lasciare le biciclette. Oggi la linea 10 usa gli autobus tra piazza Statuto e via Massari. La città pensa di avere di nuovo il tram della linea 10 nel 2027, dopo la fine dei lavori.",
+    "L1_ITEMS": "**1. Prima della nuova piazza, le auto**  \nA) passavano intorno a un grande cerchio.  \nB) si fermavano davanti a sei semafori.  \nC) passavano sotto un ponte.\n\n**2. Il tempo del verde e del rosso può cambiare con**  \nA) il giorno della settimana.  \nB) il numero delle strade.  \nC) il numero di auto.\n\n**3. Che cosa vuole ancora mettere la città nella piazza?**  \nA) Un grande cinema.  \nB) Panchine e posti per le biciclette.  \nC) Nuovi negozi di alimentari.\n\n**4. La linea 10 tra piazza Statuto e via Massari oggi usa**  \nA) gli autobus.  \nB) i treni.  \nC) i tram."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | A | 原文先说汽车曾绕广场中央的圆形区域行驶。prima 表示过去。 |\n| L1.2 | C | Con molte o poche auto 说明红绿灯时间随汽车数量（交通情况）变化。 |\n| L1.3 | B | La città vuole anche mettere 表示市政府还计划设置长椅及自行车停车位，并非已经设置。 |\n| L1.4 | A | 原文明确说目前这段线路使用 autobus（公交车）；电车预计于工程结束后的2027年恢复，并非已经恢复。 |"
+  },
+  "key": {
+    "L1.1": "A",
+    "L1.2": "C",
+    "L1.3": "B",
+    "L1.4": "A"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "semaforo",
+      "categoria": "nome maschile",
+      "zh": "红绿灯",
+      "en": "traffic light",
+      "esempio": "Ci sono sei semafori."
+    },
+    {
+      "parola": "lavori",
+      "categoria": "nome maschile plurale",
+      "zh": "工程；施工",
+      "en": "works; construction work",
+      "esempio": "Dopo la fine dei lavori."
+    },
+    {
+      "parola": "panchina",
+      "categoria": "nome femminile",
+      "zh": "长椅",
+      "en": "bench",
+      "esempio": "La città vuole anche mettere panchine."
+    },
+    {
+      "parola": "a piedi",
+      "categoria": "locuzione",
+      "zh": "步行",
+      "en": "on foot",
+      "esempio": "Ci sono spazi per andare a piedi."
+    }
+  ]
+}

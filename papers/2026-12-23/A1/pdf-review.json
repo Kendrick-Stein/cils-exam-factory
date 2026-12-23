@@ -1,0 +1,21 @@
+{
+  "engine": "mupdf",
+  "all_pages_inspected": true,
+  "historical_pdfs_unchanged": 230,
+  "receipt": {
+    "answers.pdf": {
+      "original_pages": 7,
+      "appendix_pages": 1,
+      "sha256": "c28929fd7a2f64a7f0e7299de29950dd54c0c7dd594ec3f46b9eafe3b7cec558",
+      "original_pixels_preserved": true,
+      "source_links": 13
+    },
+    "paper.pdf": {
+      "original_pages": 9,
+      "appendix_pages": 1,
+      "sha256": "66bde3c76221f2967e8ed3cdec4ecd47006c00f89d1b24464ad284cfa2f119af",
+      "original_pixels_preserved": true,
+      "source_links": 13
+    }
+  }
+}

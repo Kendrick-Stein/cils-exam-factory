@@ -1,0 +1,53 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "La Biblioteca Centrale di Torino",
+    "S1_TEXT_WITH_GAPS": "__La (0)__ nuova Biblioteca Centrale di Torino è in corso Massimo d’Azeglio. Al piano terra trovi __(1)__ ingresso nord, __(2)__ caffetteria e una sala per gli incontri. Per i bambini c’è un’area che si chiama «Crescere insieme». __(3)__ spazio «Orizzonti» è dedicato alle notizie e ai giornali. Nella biblioteca puoi leggere __(4)__ giornali e usare __(5)__ sale per studiare. Al primo piano ci sono libri, film e musica. La Galleria Nord è per chi ama __(6)__ cinema, __(7)__ musica e __(8)__ audiolibri. __(9)__ iscrizione e __(10)__ prestito sono gratuiti."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | l’ | S1.6 | il |\n| S1.2 | la | S1.7 | la |\n| S1.3 | lo | S1.8 | gli |\n| S1.4 | i | S1.9 | l’ |\n| S1.5 | le | S1.10 | il |",
+    "ANS_S1_NOTES": "- **S1.1** ingresso：阳性单数元音开头。\n- **S1.2** caffetteria：阴性单数普通辅音开头。\n- **S1.3** spazio：阳性单数 s+辅音开头。\n- **S1.4** giornali：阳性复数普通辅音开头。\n- **S1.5** sale：阴性复数。\n- **S1.6** cinema：阳性单数普通辅音开头。\n- **S1.7** musica：阴性单数普通辅音开头。\n- **S1.8** audiolibri：阳性复数元音开头。\n- **S1.9** iscrizione：阴性单数元音开头。\n- **S1.10** prestito：阳性单数普通辅音开头。"
+  },
+  "key": {
+    "S1.1": "l’",
+    "S1.2": "la",
+    "S1.3": "lo",
+    "S1.4": "i",
+    "S1.5": "le",
+    "S1.6": "il",
+    "S1.7": "la",
+    "S1.8": "gli",
+    "S1.9": "l’",
+    "S1.10": "il"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "ingresso",
+      "categoria": "nome maschile",
+      "zh": "入口",
+      "en": "entrance",
+      "esempio": "L’ingresso nord."
+    },
+    {
+      "parola": "prestito",
+      "categoria": "nome maschile",
+      "zh": "借阅",
+      "en": "loan",
+      "esempio": "Il prestito è gratuito."
+    },
+    {
+      "parola": "audiolibro",
+      "categoria": "nome maschile",
+      "zh": "有声书",
+      "en": "audiobook",
+      "esempio": "Gli audiolibri."
+    },
+    {
+      "parola": "iscrizione",
+      "categoria": "nome femminile",
+      "zh": "登记",
+      "en": "registration",
+      "esempio": "L’iscrizione è gratuita."
+    }
+  ]
+}

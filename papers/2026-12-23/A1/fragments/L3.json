@@ -1,0 +1,47 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "**1. Giardini Sambuy**  \nMartedì 8 dicembre, ai Giardini Sambuy, alle sedici apre il presepe di Natale. Alle quindici e trenta si può ascoltare un coro.\n\n**2. Palazzo Civico**  \nDomenica 20 dicembre c’è un incontro con Babbo Natale nel cortile del Palazzo Civico. I bambini possono vederlo dalle quindici alle diciannove.\n\n**3. Porta Palazzo**  \nA Porta Palazzo, davanti al Mercato Centrale, c’è un teatro all’aperto. Sullo schermo si possono vedere favole animate e conoscere le tradizioni di Natale.\n\n**4. Piazza San Carlo**  \nIn Piazza San Carlo c’è un albero di Natale alto circa nove metri. Ogni giorno si può ascoltare musica dalle diciassette alle ventidue.",
+    "L3_OPTIONS": "A. Qui si può incontrare Babbo Natale.  \nB. Qui si possono vedere favole animate.  \nC. Qui si può imparare a nuotare in piscina.  \nD. Qui apre il presepe di Natale.  \nE. Qui si può vedere un grande albero e ascoltare musica la sera.  \nF. Qui si possono comprare biglietti del treno."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | D | 文中明确说8日16点圣诞马槽场景开放（apre il presepe）。 |\n| L3.2 | A | 文中明确说市政厅院子里有圣诞老人见面活动（un incontro con Babbo Natale）。 |\n| L3.3 | B | 文中明确说剧场屏幕上可以观看动画童话（favole animate）。 |\n| L3.4 | E | 文中明确说九米高的圣诞树及每天17点至22点的音乐。 |",
+    "ANS_L3_UNUSED": "C, F：四则活动没有游泳课程或火车购票服务。"
+  },
+  "key": {
+    "L3.1": "D",
+    "L3.2": "A",
+    "L3.3": "B",
+    "L3.4": "E"
+  },
+  "glossario_candidates": [
+    {
+      "parola": "presepe",
+      "categoria": "nome maschile",
+      "zh": "圣诞马槽场景（耶稣诞生布景）",
+      "en": "Nativity scene",
+      "esempio": "Alle sedici apre il presepe di Natale."
+    },
+    {
+      "parola": "coro",
+      "categoria": "nome maschile",
+      "zh": "合唱团",
+      "en": "choir",
+      "esempio": "Si può ascoltare un coro."
+    },
+    {
+      "parola": "cortile",
+      "categoria": "nome maschile",
+      "zh": "院子",
+      "en": "courtyard",
+      "esempio": "Nel cortile del Palazzo Civico."
+    },
+    {
+      "parola": "favola animata",
+      "categoria": "locuzione nominale femminile",
+      "zh": "动画童话",
+      "en": "animated fairy tale",
+      "esempio": "Si possono vedere favole animate."
+    }
+  ]
+}
