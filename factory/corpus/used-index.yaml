@@ -1,7 +1,7 @@
 generated_by: scripts/build_used_index.py
 note: Derived from every papers/<session>/<LEVEL>/manifest.yaml sources block. Do
   not edit by hand — regenerate.
-unique_sources: 703
+unique_sources: 709
 sources:
 - url: https://blog.giallozafferano.it/semplicibonta/bruschetta-al-pomodoro-fresco/
   title: Bruschetta al pomodoro fresco
@@ -9047,4 +9047,79 @@ sources:
     level: A1
     prova: Analisi delle strutture di comunicazione, Prova n. 2
     words: 81
+    status: published
+- url: https://www.comune.cagliari.it/portale/page/it/la_galleria_comunale_darte_protagonista_del_dicembre_ai_musei_civici_di_cagliari?contentId=NVT269507
+  title: La Galleria Comunale d’Arte protagonista del dicembre ai Musei Civici di
+    Cagliari
+  publisher: Comune di Cagliari (G.A.)
+  genre: off-whitelist
+  first_used: '2026-12-25'
+  times_used: 1
+  uses:
+  - date: '2026-12-25'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 3
+    words: 138
+    status: published
+- url: https://www.comune.cagliari.it/portale/page/it/navetta_natale_servizio_gratuito_tra_centro_shopping_e_mercato?contentId=NVT269738
+  title: Navetta Natale, servizio gratuito tra centro, shopping e mercato
+  publisher: Comune di Cagliari (E.M.)
+  genre: off-whitelist
+  first_used: '2026-12-25'
+  times_used: 1
+  uses:
+  - date: '2026-12-25'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 127
+    status: published
+- url: https://www.comune.cagliari.it/portale/page/it/raccolta_dei_rifiuti_porta_a_porta_nessuna_variazione_per_natale_santo_stefano_capodanno_ed_epifania?contentId=NVT270665
+  title: 'Raccolta dei rifiuti porta a porta: nessuna variazione per Natale, Santo
+    Stefano, Capodanno ed Epifania'
+  publisher: Comune di Cagliari (mm)
+  genre: off-whitelist
+  first_used: '2026-12-25'
+  times_used: 1
+  uses:
+  - date: '2026-12-25'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 2
+    words: 170
+    status: published
+- url: https://www.comune.torino.it/novita/comunicati/lex-scuola-via-venaria-diventa-nuova-casa-degli-scout
+  title: L'ex scuola di via Venaria diventa la nuova casa degli scout
+  publisher: Città di Torino - www.comune.torino.it
+  genre: off-whitelist
+  first_used: '2026-12-25'
+  times_used: 1
+  uses:
+  - date: '2026-12-25'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 1
+    words: 190
+    status: published
+- url: https://www.comune.torino.it/novita/comunicati/porta-palazzo-nuovi-sapori-banchi-mercato-coperto-si-apre-alla-cucina-dalla
+  title: 'Porta Palazzo, nuovi sapori tra i banchi: il mercato coperto si apre alla
+    cucina'
+  publisher: Città di Torino - www.comune.torino.it
+  genre: off-whitelist
+  first_used: '2026-12-25'
+  times_used: 1
+  uses:
+  - date: '2026-12-25'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 106
+    status: published
+- url: https://www.mondotrentino.net/Iniziative/Interviste/Jessica-Caniglia
+  title: Jessica Caniglia — da Trento al Costa Rica
+  publisher: MondoTrentino — Provincia autonoma di Trento
+  genre: off-whitelist
+  first_used: '2026-12-25'
+  times_used: 1
+  uses:
+  - date: '2026-12-25'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 101
     status: published

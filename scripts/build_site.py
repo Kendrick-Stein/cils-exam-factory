@@ -283,6 +283,68 @@ def repair_story_tounicode(document):
             document.update_stream(cmap_xref, corrected)
 
 
+def append_licensed_sources(fitz, pdf_path, paper):
+    """Add a separate attribution appendix; keep the examination pages intact."""
+    import hashlib
+    sources = paper.manifest.get('sources', [])
+    if not sources or any(not all(s.get(k) for k in ('id','title','used_in','attribution','published','url','license','license_url','license_evidence')) for s in sources):
+        raise BuildError('Source appendix requires complete attribution and license metadata')
+    pix = lambda p: hashlib.sha256(p.get_pixmap(alpha=False).samples).hexdigest()
+    expected = []
+    tmp = pdf_path.with_suffix('.credited.pdf')
+    try:
+        with fitz.open(pdf_path) as doc:
+            old_count = len(doc)
+            before = [pix(p) for p in doc]
+            for start in range(0, len(sources), 6):
+                page = doc.new_page(width=595, height=842)
+                page.draw_rect(fitz.Rect(44,40,551,101),fill=(.10,.22,.28),color=None)
+                page.insert_text((59,65),f'CILS {paper.level} | {paper.date}',fontname='hebo',fontsize=12,color=(1,1,1))
+                page.insert_text((59,85),'Fonti, licenze e attribuzioni',fontname='hebo',fontsize=18,color=(1,1,1))
+                assert page.insert_textbox(fitz.Rect(48,114,547,151),'Testi adattati e semplificati a fini didattici. Fonti originali, crediti e condizioni di riuso; questa pagina non fa parte delle prove.',fontname='helv',fontsize=10.3,color=(.15,.20,.23))>=0
+                row_links=[]
+                for i,s in enumerate(sources[start:start+6]):
+                    y=156+i*101
+                    page.draw_line((47,y),(548,y),color=(.80,.82,.83),width=.7)
+                    page.insert_text((48,y+15),f"{s['id']} | {s['used_in']}",fontname='hebo',fontsize=10.1,color=(.12,.23,.28))
+                    title=s['title'].replace('—','-').replace('’',"'")
+                    if page.insert_textbox(fitz.Rect(48,y+19,547,y+53),title,fontname='helv',fontsize=11,color=(.10,.10,.10))<0:
+                        raise BuildError(f"Source title exceeds appendix row: {s['id']}")
+                    attr=s['attribution'].replace('—','-')
+                    if page.insert_textbox(fitz.Rect(48,y+53,547,y+69),f"{attr} | {s['published']}",fontname='helv',fontsize=9.5)<0:
+                        raise BuildError(f"Source attribution exceeds appendix row: {s['id']}")
+                    for label,x,u in [('Fonte originale',48,s['url']),(s['license'],158,s['license_url']),('Prova della licenza',241,s['license_evidence'])]:
+                        if not u.startswith(('https://','http://')):
+                            raise BuildError('Invalid source appendix URI')
+                        page.insert_text((x,y+84),label,fontname='helv',fontsize=9.6,color=(.04,.26,.63))
+                        width=fitz.get_text_length(label,fontname='helv',fontsize=9.6)
+                        rect=fitz.Rect(x,y+72,x+width,y+87)
+                        page.draw_line((x,y+85.5),(x+width,y+85.5),color=(.04,.26,.63),width=.5)
+                        page.insert_link({'kind':fitz.LINK_URI,'from':rect,'uri':u})
+                        row_links.append((u,tuple(rect),label))
+                page.insert_text((48,793),'Adattamento: CILS Exam Factory.',fontsize=9,fontname='helv',color=(.35,.35,.35))
+                page.insert_text((505,809),f'A{start//6+1}',fontsize=10,fontname='helv')
+                expected.append(row_links)
+            doc.save(tmp,garbage=4,deflate=True)
+        with fitz.open(tmp) as check:
+            if len(check)!=old_count+len(expected) or before!=[pix(check[i]) for i in range(old_count)]:
+                raise BuildError('Source appendix modified original page pixels')
+            for j, row in enumerate(expected):
+                page=check[old_count+j]
+                links=page.get_links()
+                if len(links)!=len(row):
+                    raise BuildError('Source appendix URI count mismatch')
+                remaining=list(links)
+                for uri, coords,label in row:
+                    idx=next((i for i,l in enumerate(remaining) if l.get('kind')==fitz.LINK_URI and l.get('uri')==uri and all(abs(a-b)<.05 for a,b in zip(l['from'],coords))),None)
+                    if idx is None or not page.get_textbox(fitz.Rect(coords)).strip():
+                        raise BuildError(f'Source appendix annotation mismatch: {uri}')
+                    remaining.pop(idx)
+        tmp.replace(pdf_path)
+    finally:
+        if tmp.exists(): tmp.unlink()
+
+
 class MuPdfPrinter:
     """Browser-free printable layout with MuPDF's bundled CJK fonts."""
     def render(self, html_path: Path, pdf_path: Path, source_paths: list[Path]) -> None:
@@ -296,7 +358,11 @@ class MuPdfPrinter:
         _, body = render_markdown(source)
         body = expand_blank_writing_tables(body)
         if source.stem == "answers":
-            body += render_fonti(paper)
+            if paper.manifest.get("pdf_source_appendix"):
+                pointer = '<p><em>Fonti dei testi: vedi l’appendice “Fonti, licenze e attribuzioni”.</em></p>'
+                body = FONTI_POINTER_RE.sub(pointer, body) if FONTI_POINTER_RE.search(body) else body + pointer
+            else:
+                body += render_fonti(paper)
         css = Path(__file__).with_name("assets").joinpath("mupdf.css").read_text(encoding="utf-8")
         blocks = PrintableBlocks()
         blocks.feed(body)
@@ -327,6 +393,15 @@ class MuPdfPrinter:
                         if device is None or y > 720 or (re.match(r"<h[123]", block) and y > 660) or (section_break and y > 48):
                             new_page()
                         story = fitz.Story(html=block, user_css=css)
+                        # A Story may report completion even when a table begun
+                        # near the foot of a page silently loses its final rows.
+                        # Measure the bounded table on a fresh page first, then
+                        # move it intact when the remaining area is too small.
+                        if re.match(r"<table\b", block) and y > 48:
+                            full_more, full_filled = story.place(fitz.Rect(51, 48, 544, 785))
+                            story.reset()
+                            if full_more or full_filled[3] - 48 + 8 > 785 - y:
+                                new_page()
                         while True:
                             more, filled = story.place(fitz.Rect(51, y, 544, 785))
                             if more and block.startswith('<section class="writing-task">') and y > 48:
@@ -370,6 +445,8 @@ class MuPdfPrinter:
                     if not len(document) or any(not page.get_text().strip() for page in document):
                         raise BuildError(f"MuPDF produced empty pages for {source}")
                     require_pdf_coverage(document, blocks.text_nodes, source)
+                if paper.manifest.get("pdf_source_appendix"):
+                    append_licensed_sources(fitz, final, paper)
                 final.replace(pdf_path)
         except BuildError:
             raise
@@ -775,7 +852,12 @@ def render_topbar() -> str:
   </header>"""
 
 
-def render_hero(total_papers: int, total_sessions: int, total_sources: int, latest_session: str) -> str:
+def render_hero(total_papers: int, total_sessions: int, total_sources: int, latest_session: str,
+                latest_levels: list[str]) -> str:
+    levels = [level for level in LEVEL_ORDER if level in latest_levels]
+    cover_level = (f"Livello {levels[0]}" if len(levels) == 1
+                   else "Livelli " + " · ".join(levels) if levels else "Livelli A1–C1")
+    cover_session = f"Sessione {latest_session}" if latest_session else "Archivio di esercitazioni"
     return f"""    <section class="hero">
       <div class="hero-inner">
         <div class="hero-copy">
@@ -807,8 +889,8 @@ def render_hero(total_papers: int, total_sessions: int, total_sources: int, late
               <span class="cover-title">CILS — Certificazione di Italiano come Lingua Straniera</span>
               <span class="cover-rule"></span>
               <span class="cover-sub">Quaderno di esame</span>
-              <span class="cover-level">Livello UNO — B1</span>
-              <span class="cover-session">Sessione {html.escape(latest_session)}</span>
+              <span class="cover-level">{html.escape(cover_level)}</span>
+              <span class="cover-session">{html.escape(cover_session)}</span>
               <span class="cover-note">Esercitazione non ufficiale<br>da testi autentici</span>
             </div>
             <div class="stamp" data-depth="1.25"><span>Verificato<br>alla cieca<br>·100%·</span></div>
@@ -1080,7 +1162,7 @@ def render_index(papers: list[Paper], out_root: Path) -> str:
 <body>
 {render_topbar()}
   <main id="contenuto">
-{render_hero(total_papers, len(sessions), total_sources, latest_session)}
+{render_hero(total_papers, len(sessions), total_sources, latest_session, [p.level for p in papers_by_date.get(latest_session, [])])}
 {render_livelli(level_counts)}
 {ultima}
 {render_metodo()}

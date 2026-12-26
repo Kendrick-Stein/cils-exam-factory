@@ -1,6 +1,6 @@
 generated_by: scripts/build_pool_index.py
 note: Derived from factory/corpus/pool/*.md. Do not edit by hand — regenerate.
-count: 103
+count: 109
 sources:
 - url: https://www.ansa.it/sito/notizie/cultura/tv/2026/05/25/storia-pop-100-pillole-rai-per-raccontare-il-passato-con-il-linguaggio_0ab765ec-c999-438b-8625-45ae21f1f320.html
   title: Storia Pop, 100 pillole Rai per raccontare il passato con il linguaggio di
@@ -1617,3 +1617,90 @@ sources:
   perishable_until: null
   fetch_intent: B1/T6
   source_file: factory/corpus/pool/54a71910e744.md
+- url: https://www.comune.cagliari.it/portale/page/it/navetta_natale_servizio_gratuito_tra_centro_shopping_e_mercato?contentId=NVT269738
+  title: Navetta Natale, servizio gratuito tra centro, shopping e mercato
+  publisher: Comune di Cagliari
+  published: '2026-12-01'
+  fetched: '2026-12-24'
+  genre: news_general
+  cefr: A2
+  usable_levels:
+  - A2
+  words: 109
+  perishable: true
+  perishable_until: '2027-01-10'
+  fetch_intent: A2/T6
+  source_file: factory/corpus/pool/a33875ac92f1.md
+- url: https://www.comune.cagliari.it/portale/page/it/la_galleria_comunale_darte_protagonista_del_dicembre_ai_musei_civici_di_cagliari?contentId=NVT269507
+  title: La Galleria Comunale d’Arte protagonista del dicembre ai Musei Civici di
+    Cagliari
+  publisher: Comune di Cagliari (G.A.)
+  published: '2026-11-26'
+  fetched: '2026-12-25'
+  genre: practical_realia
+  cefr: A2
+  usable_levels:
+  - A2
+  words: 172
+  perishable: true
+  perishable_until: '2026-12-31'
+  fetch_intent: A2/T3
+  source_file: factory/corpus/pool/755bf850bc60.md
+- url: https://www.comune.cagliari.it/portale/page/it/raccolta_dei_rifiuti_porta_a_porta_nessuna_variazione_per_natale_santo_stefano_capodanno_ed_epifania?contentId=NVT270665
+  title: 'Raccolta dei rifiuti porta a porta: nessuna variazione per Natale, Santo
+    Stefano, Capodanno ed Epifania'
+  publisher: Comune di Cagliari (mm)
+  published: '2026-12-21'
+  fetched: '2026-12-25'
+  genre: practical_realia
+  cefr: A2
+  usable_levels:
+  - A2
+  words: 180
+  perishable: true
+  perishable_until: '2027-01-06'
+  fetch_intent: A2/T2
+  source_file: factory/corpus/pool/c7a4bce10c38.md
+- url: https://www.comune.torino.it/novita/comunicati/lex-scuola-via-venaria-diventa-nuova-casa-degli-scout
+  title: L'ex scuola di via Venaria diventa la nuova casa degli scout
+  publisher: Città di Torino
+  published: '2026-12-19'
+  fetched: '2026-12-25'
+  genre: news_general
+  cefr: A2
+  usable_levels:
+  - A2
+  words: 198
+  perishable: false
+  perishable_until: null
+  fetch_intent: A2/T1
+  source_file: factory/corpus/pool/298ac1e57ed2.md
+- url: https://www.comune.torino.it/novita/comunicati/porta-palazzo-nuovi-sapori-banchi-mercato-coperto-si-apre-alla-cucina-dalla
+  title: 'Porta Palazzo, nuovi sapori tra i banchi: il mercato coperto si apre alla
+    cucina'
+  publisher: Città di Torino
+  published: '2026-12-22'
+  fetched: '2026-12-25'
+  genre: news_general
+  cefr: A2
+  usable_levels:
+  - A2
+  words: 101
+  perishable: false
+  perishable_until: null
+  fetch_intent: A2/T4
+  source_file: factory/corpus/pool/a087883619c9.md
+- url: https://www.mondotrentino.net/Iniziative/Interviste/Jessica-Caniglia
+  title: Jessica Caniglia — da Trento al Costa Rica
+  publisher: MondoTrentino, Provincia autonoma di Trento
+  published: '2026-11-27'
+  fetched: '2026-12-25'
+  genre: intervista
+  cefr: A2
+  usable_levels:
+  - A2
+  words: 119
+  perishable: false
+  perishable_until: null
+  fetch_intent: A2/T5
+  source_file: factory/corpus/pool/f983e6513c70.md

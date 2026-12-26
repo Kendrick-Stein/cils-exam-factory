@@ -1,0 +1,216 @@
+exam: cils
+level: A2
+session: '2026-12-25'
+title: CILS A2 (adulti) · Esercitazione
+status: published
+sources:
+- id: T1
+  url: https://www.comune.torino.it/novita/comunicati/lex-scuola-via-venaria-diventa-nuova-casa-degli-scout
+  title: L'ex scuola di via Venaria diventa la nuova casa degli scout
+  publisher: Città di Torino - www.comune.torino.it
+  published: '2026-12-19'
+  accessed: '2026-12-25'
+  origin: pool/298ac1e57ed2.md
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: Comunicato 550, testo redazionale, paragrafi descrittivi 23,31–35; semplificazione
+    A2, nessuna citazione o immagine.
+  words_used: 190
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.torino.it/note-legali
+  attribution: Città di Torino - www.comune.torino.it
+- id: T2
+  url: https://www.comune.cagliari.it/portale/page/it/raccolta_dei_rifiuti_porta_a_porta_nessuna_variazione_per_natale_santo_stefano_capodanno_ed_epifania?contentId=NVT270665
+  title: 'Raccolta dei rifiuti porta a porta: nessuna variazione per Natale, Santo
+    Stefano, Capodanno ed Epifania'
+  publisher: Comune di Cagliari (mm)
+  published: '2026-12-21'
+  accessed: '2026-12-25'
+  origin: pool/c7a4bce10c38.md
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: Avviso 21 dicembre, righe 74–86; date e orari di San Paolo e Sant’Elia,
+    esclusi gli altri centri.
+  words_used: 170
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.cagliari.it/portale/page/it/note_legali
+  attribution: Comune di Cagliari (mm)
+- id: T3
+  url: https://www.comune.cagliari.it/portale/page/it/la_galleria_comunale_darte_protagonista_del_dicembre_ai_musei_civici_di_cagliari?contentId=NVT269507
+  title: La Galleria Comunale d’Arte protagonista del dicembre ai Musei Civici di
+    Cagliari
+  publisher: Comune di Cagliari (G.A.)
+  published: '2026-11-26'
+  accessed: '2026-12-25'
+  origin: pool/755bf850bc60.md
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: Calendario 26 novembre, righe 76–84; sei attività distinte; titoli e
+    completamenti semplificati, nessun testo tratto dai libri citati.
+  words_used: 138
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.cagliari.it/portale/page/it/note_legali
+  attribution: Comune di Cagliari (G.A.)
+- id: T4
+  url: https://www.comune.torino.it/novita/comunicati/porta-palazzo-nuovi-sapori-banchi-mercato-coperto-si-apre-alla-cucina-dalla
+  title: 'Porta Palazzo, nuovi sapori tra i banchi: il mercato coperto si apre alla
+    cucina'
+  publisher: Città di Torino - www.comune.torino.it
+  published: '2026-12-22'
+  accessed: '2026-12-25'
+  origin: pool/a087883619c9.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Comunicato 559, 22 dicembre, righe 23–26; nuovo progetto di estrazione
+    dei fumi, costo e obiettivi.
+  words_used: 106
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.torino.it/note-legali
+  attribution: Città di Torino - www.comune.torino.it
+- id: T5
+  url: https://www.mondotrentino.net/Iniziative/Interviste/Jessica-Caniglia
+  title: Jessica Caniglia — da Trento al Costa Rica
+  publisher: MondoTrentino — Provincia autonoma di Trento
+  published: '2026-11-27'
+  accessed: '2026-12-25'
+  origin: pool/f983e6513c70.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: Articolo/intervista 27 novembre, righe 63–84, 93–95; licenza d’uso del
+    testo a riga 116, semplificato in terza persona, nessuna citazione diretta. Alias
+    Village escluso.
+  words_used: 101
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.mondotrentino.net/Iniziative/Interviste/Jessica-Caniglia
+  attribution: MondoTrentino — Provincia autonoma di Trento
+- id: T6
+  url: https://www.comune.cagliari.it/portale/page/it/navetta_natale_servizio_gratuito_tra_centro_shopping_e_mercato?contentId=NVT269738
+  title: Navetta Natale, servizio gratuito tra centro, shopping e mercato
+  publisher: Comune di Cagliari (E.M.)
+  published: '2026-12-01'
+  accessed: '2026-12-25'
+  origin: pool/a33875ac92f1.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: Avviso 1 dicembre, righe 73–83; minibus elettrico, date, fasce orarie,
+    capacità; semplificazione lessicale.
+  words_used: 127
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.cagliari.it/portale/page/it/note_legali
+  attribution: Comune di Cagliari (E.M.)
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/A2.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-12-25'
+  - stage: corpus
+    at: '2026-12-25'
+  - stage: authoring
+    at: '2026-12-25'
+  - stage: format_audit
+    at: '2026-12-25T03:12:29+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-25T03:12:29+00:00'
+    result: pass
+    issues: 0
+  - stage: blind_validation
+    at: '2026-12-25T03:13:28+00:00'
+    agreement: 46/46
+    flags: 2
+    result: fail
+  - stage: reconcile
+    round: 1
+    at: '2026-12-25'
+    fixed_items:
+    - S1.1
+    - S1.6
+    - S1.7
+    - S1.8
+    - S3.1
+    - S3.2
+    - S3.3
+    - S3.4
+    - S3.5
+    - S3.6
+    - S3.7
+    - S3.8
+  - stage: assembly
+    at: '2026-12-25'
+  - stage: blind_validation
+    at: '2026-12-25T03:14:57+00:00'
+    agreement: 46/46
+    flags: 1
+    result: fail
+  - stage: reconcile
+    round: 2
+    at: '2026-12-25'
+    fixed_items:
+    - S3.2
+  - stage: assembly
+    at: '2026-12-25'
+  - stage: format_audit
+    at: '2026-12-25T03:15:33+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-25T03:15:33+00:00'
+    result: pass
+    issues: 0
+  - stage: blind_validation
+    at: '2026-12-25T03:15:50+00:00'
+    agreement: 46/46
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-12-25T03:15:51+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-25T03:15:51+00:00'
+    result: pass
+    issues: 0
+  - stage: build
+    result: fail
+    at: '2026-12-25'
+    attempts: 2
+    detail: Initial MuPDF coverage failure 7 missing L3 answer nodes; table preflight
+      retry then 1 missing long source URL. No publish.
+  - stage: format_audit
+    at: '2026-12-26T03:54:53+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-26T03:54:53+00:00'
+    result: pass
+    issues: 0
+  - stage: build
+    at: '2026-12-26'
+    result: pass
+    detail: MuPDF; paper 12 exercise pages + 1 credit appendix, answers 6 pages +
+      1 credit appendix; both 18 exact reopened URI annotations; visual inspection
+      of all pages and 232 historical PDF hashes unchanged.
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 46
+  final_agreement: 46
+  agreement: 46/46
+  flags: 0
+  mismatches: 0
+  result: pass
+pdf_source_appendix: true

@@ -1,0 +1,15 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Descrivi un luogo della tua città dove ti piace passare il tempo libero. Spiega dove si trova, che cosa fai lì e con chi ci vai.",
+    "W2_PROMPT": "Scrivi un messaggio a un amico per invitarlo a una mostra nel fine settimana. Indica il giorno, l’ora e il luogo dell’incontro e chiedi se può venire."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Nel mio quartiere c’è un piccolo parco vicino alla fermata dell’autobus. Ci vado spesso la domenica con un amico. Facciamo una passeggiata, poi ci sediamo su una panchina e parliamo della settimana. Mi piace perché è tranquillo e ci sono tanti alberi. In estate portiamo anche qualcosa da bere.",
+    "MODEL_W1_PHRASES": "nel mio quartiere（在我社区里）; ci vado spesso（我常去那里）; fare una passeggiata（散步）; qualcosa da bere（喝的东西）",
+    "MODEL_W2": "Ciao Marco! Sabato vorrei andare a una mostra di fotografie. Ti va di venire con me? Ci vediamo alle tre davanti al museo. Fammi sapere! A presto.",
+    "MODEL_W2_PHRASES": "vorrei andare（我想去）; ti va di…?（你愿意……吗）; davanti al museo（在博物馆前面）; fammi sapere（告诉我）"
+  },
+  "key": {},
+  "glossario_candidates": []
+}

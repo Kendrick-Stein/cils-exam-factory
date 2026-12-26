@@ -1,0 +1,15 @@
+{
+  "prova": "O",
+  "slots": {
+    "O1_DOMANDE": "**1.** Che cosa fai durante la settimana?\n\n**2.** Dove fai di solito la spesa?\n\n**3.** A che ora esci di casa al mattino?\n\n**4.** Come vai al lavoro o a scuola?\n\n**5.** Che cosa hai fatto lo scorso fine settimana?\n\n**6.** Dove ti piacerebbe andare in vacanza?",
+    "O2_ARGOMENTI": "**1.** Racconta un viaggio che hai fatto: dove sei andato, con chi e che cosa hai visto.\n\n**2.** Descrivi una tua giornata abituale: a che ora ti alzi, che cosa fai durante il giorno e la sera."
+  },
+  "answer_slots": {
+    "MODEL_O1": "**1. Che cosa fai durante la settimana?**  \nDal lunedì al venerdì studio. La sera preparo la cena e leggo un po’.\n\n**2. Dove fai di solito la spesa?**  \nFaccio la spesa al mercato vicino a casa, perché la frutta è fresca.\n\n**3. A che ora esci di casa al mattino?**  \nEsco di casa alle otto. Prima faccio colazione con il caffè e il pane.\n\n**4. Come vai al lavoro o a scuola?**  \nVado a scuola in autobus. Se fa bel tempo, torno a casa a piedi.\n\n**5. Che cosa hai fatto lo scorso fine settimana?**  \nSabato ho incontrato alcuni amici e domenica ho cucinato con mia sorella.\n\n**6. Dove ti piacerebbe andare in vacanza?**  \nMi piacerebbe andare al mare in Sicilia. Vorrei nuotare e visitare qualche città.",
+    "MODEL_O1_PHRASES": "di solito（通常）; a piedi（步行）; fare la spesa（购物）; lo scorso fine settimana（上周末）",
+    "MODEL_O2": "**Argomento n. 1 — Un viaggio**\n\nLa scorsa estate sono andato a Firenze con un amico. Siamo partiti in treno la mattina presto e siamo arrivati prima di pranzo. Abbiamo visitato il centro e un museo. Faceva molto caldo, quindi nel pomeriggio abbiamo mangiato un gelato in una piazza. La sera abbiamo cenato in un piccolo ristorante vicino all’albergo. Mi è piaciuto molto il viaggio e vorrei tornare a Firenze.\n\n**Argomento n. 2 — La giornata abituale**\n\nDurante la settimana mi alzo alle sette. Faccio colazione a casa e poi prendo l’autobus per andare a scuola. Studio tutta la mattina e all’una pranzo con i miei compagni. Il pomeriggio faccio i compiti oppure vado in biblioteca. La sera torno a casa, preparo la cena e telefono ai miei genitori. Prima di dormire leggo qualche pagina di un libro. Di solito vado a letto verso le undici.",
+    "MODEL_O2_PHRASES": "partire in treno（乘火车出发）; faceva caldo（当时天气热）; durante la settimana（平时工作日）; prima di dormire（睡前）"
+  },
+  "key": {},
+  "glossario_candidates": []
+}

@@ -1,0 +1,20 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "○ **1. Biblioteca del museo**  \nIl 2 dicembre alle quattro del pomeriggio, alla Galleria Comunale d’Arte, c’è un incontro per chi ha bisogno di aiuto nella biblioteca.\n\n○ **2. Lettori ad Arte**  \nIl 3 dicembre alle sedici e trenta, i membri del gruppo di lettura si incontrano alla Galleria Comunale d’Arte. Il tema è un romanzo.\n\n○ **3. Primi libri**  \nIl 10 dicembre alle sedici, alla Galleria, c’è un’attività per bambini da zero a due anni accompagnati da un genitore o un adulto.\n\n○ **4. Incontro con gli artisti**  \nIl 13 dicembre alle undici, alla Galleria, si può visitare la mostra Oltre il confine. Questa volta le guide saranno molto speciali.\n\n○ **5. Una lettera a Babbo Natale**  \nIl 17 dicembre alle sedici e trenta, la Galleria invita i bambini dai sei ai dieci anni a un laboratorio creativo per Natale.\n\n○ **6. Brunch al museo**  \nIl 27 dicembre alle undici, alla Galleria Comunale d’Arte, le famiglie possono visitare le collezioni con gli esperti. Dopo la visita c’è una sorpresa.",
+    "L3_OPTIONS": "**A.** Dopo aver visto le opere del museo, le famiglie potranno condividere un pasto insieme in un’atmosfera informale.\n\n**B.** Durante il corso si imparano i passi di un ballo popolare con un insegnante di danza.\n\n**C.** I più piccoli scoprono i libri ascoltando suoni e toccando materiali diversi, insieme a chi li accompagna.\n\n**D.** Potete imparare a cercare il volume che vi interessa e a usare meglio i servizi della biblioteca.\n\n**E.** Le opere esposte sono presentate dalla curatrice della mostra insieme ai tre artisti che le hanno create.\n\n**F.** Alla fine dell’incontro si può portare a casa una pianta da mettere sul balcone o in giardino.\n\n**G.** I partecipanti leggono alcune parti del libro di Allen Levi e discutono insieme le loro impressioni.\n\n**H.** Ogni bambino può usare la propria fantasia per preparare una lettera personale da mandare a Babbo Natale."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | D | 借阅馆活动教学查找书。 |\n| L3.2 | G | 读书小组讨论 Allen Levi 的书。 |\n| L3.3 | C | 两岁以内孩子和成人共同感官阅读。 |\n| L3.4 | E | 策展人和三位参展艺术家引导。 |\n| L3.5 | H | 六到十岁孩子写圣诞老人信。 |\n| L3.6 | A | 家庭参观之后共同用餐。 |",
+    "ANS_L3_UNUSED": "B, F"
+  },
+  "key": {
+    "L3.1": "D",
+    "L3.2": "G",
+    "L3.3": "C",
+    "L3.4": "E",
+    "L3.5": "H",
+    "L3.6": "A"
+  },
+  "glossario_candidates": []
+}

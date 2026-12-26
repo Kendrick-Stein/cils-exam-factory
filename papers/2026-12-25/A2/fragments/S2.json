@@ -1,0 +1,24 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "Da Trento al Costa Rica",
+    "S2_TEXT_WITH_GAPS": "Tempi: presente, passato prossimo e imperfetto.\n\nJessica (nascere, passato prossimo) __è nata (0)__ a Bolzano e (crescere, passato prossimo) __(1)__ a Trento. Quando (andare, imperfetto) __(2)__ ancora a scuola, studiava di giorno e ogni sera (lavorare, imperfetto) __(3)__ nei bar del centro. Dopo la scuola (iniziare, passato prossimo) __(4)__ a lavorare in uno studio, ma quel lavoro non le (piacere, imperfetto) __(5)__. Poi (iscriversi, passato prossimo) __(6)__ a un corso per diventare agente immobiliare. Ha lavorato in questo settore per dieci anni. Nel 2017 (trasferirsi, passato prossimo) __(7)__ in Costa Rica.\n\nAdesso Jessica (dirigere, presente) __(8)__ un albergo con un ristorante e una piscina. Ogni mattina controlla le colazioni, (fare, presente) __(9)__ una riunione con i colleghi e si occupa delle camere. Oggi (tornare, presente) __(10)__ regolarmente in Trentino."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | è cresciuta | passato prossimo | S2.6 | si è iscritta | passato prossimo |\n| S2.2 | andava | imperfetto | S2.7 | si è trasferita | passato prossimo |\n| S2.3 | lavorava | imperfetto | S2.8 | dirige | presente |\n| S2.4 | ha iniziato | passato prossimo | S2.9 | fa | presente |\n| S2.5 | piaceva | imperfetto | S2.10 | torna | presente |",
+    "ANS_S2_NOTES": "- **S2.1** crescere 此处用 essere，主语 Jessica 阴性，cresciuta。\n- **S2.2** 过去的持续背景用 imperfetto。\n- **S2.3** ogni sera 描述过去反复习惯，lavorava。\n- **S2.4** iniziare 及物用 avere，ha iniziato。\n- **S2.5** il lavoro 为单数，过去持续感受为 piaceva。\n- **S2.6** 反身动词复合过去时用 essere，si è iscritta。\n- **S2.7** 人称是第三人称阴性单数，si è trasferita。\n- **S2.8** dirigere 现在时第三人称单数 dirige。\n- **S2.9** fare 不规则现在时第三人称 fa。\n- **S2.10** tornare 现在时第三人称 torna。"
+  },
+  "key": {
+    "S2.1": "è cresciuta",
+    "S2.2": "andava",
+    "S2.3": "lavorava",
+    "S2.4": "ha iniziato",
+    "S2.5": "piaceva",
+    "S2.6": "si è iscritta",
+    "S2.7": "si è trasferita",
+    "S2.8": "dirige",
+    "S2.9": "fa",
+    "S2.10": "torna"
+  },
+  "glossario_candidates": []
+}

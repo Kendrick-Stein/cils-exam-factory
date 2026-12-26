@@ -1,0 +1,22 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "I rifiuti durante le feste, dicembre 2026 e gennaio 2027",
+    "T2_TEXT": "Il Comune di Cagliari informa i cittadini che durante le feste la raccolta dei rifiuti a domicilio non cambia. Sia le famiglie sia le attività commerciali devono seguire il loro calendario normale il 25 e il 26 dicembre, il primo e il 6 gennaio. Anche il servizio di raccolta nel centro storico continua normalmente.\n\nCambiano invece gli orari dei centri dove si possono portare i rifiuti. Il 24 e il 31 dicembre il centro di San Paolo apre solo dalle nove e trenta alle dodici e trenta. Il centro di Sant'Elia, negli stessi giorni, apre alle otto e chiude alle quattordici. Tutti e due i centri restano chiusi il 25 e il 26 dicembre e il primo e il 6 gennaio.\n\nDomenica 27 dicembre e domenica 3 gennaio, a San Paolo si può andare al mattino dalle nove e trenta fino alle dodici e trenta oppure dalle quindici e trenta alle diciannove e trenta. A Sant'Elia, invece, si può entrare dalle otto alle venti senza una pausa a metà giornata.",
+    "L2_ITEMS": "**1.** Il servizio di raccolta a domicilio segue il calendario normale anche il 25 dicembre.  \nVero ○ Falso ○\n\n**2.** Le attività commerciali devono seguire un calendario speciale per il primo gennaio.  \nVero ○ Falso ○\n\n**3.** Durante le feste cambia anche il servizio di raccolta nel centro storico.  \nVero ○ Falso ○\n\n**4.** Il 24 dicembre il centro di San Paolo apre alle nove e trenta.  \nVero ○ Falso ○\n\n**5.** Il 31 dicembre il centro di Sant’Elia chiude alle dodici e trenta.  \nVero ○ Falso ○\n\n**6.** Il 6 gennaio entrambi i centri sono chiusi.  \nVero ○ Falso ○\n\n**7.** Domenica 3 gennaio a San Paolo si può entrare alle quattordici.  \nVero ○ Falso ○\n\n**8.** Domenica 27 dicembre Sant’Elia apre fino alle venti.  \nVero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | V | 圣诞当日仍按原来的上门收运日历。 |\n| L2.2 | F | 商业用户和家庭都按原日历。 |\n| L2.3 | F | 市中心收运维持正常。 |\n| L2.4 | V | San Paolo 当日 9:30 开门。 |\n| L2.5 | F | Sant'Elia 14:00 结束。 |\n| L2.6 | V | 两中心 1、6 日全天关闭。 |\n| L2.7 | F | 午间休息，15:30 才恢复。 |\n| L2.8 | V | 当日 8:00–20:00 连续开放。 |"
+  },
+  "key": {
+    "L2.1": "V",
+    "L2.2": "F",
+    "L2.3": "F",
+    "L2.4": "V",
+    "L2.5": "F",
+    "L2.6": "V",
+    "L2.7": "F",
+    "L2.8": "V"
+  },
+  "glossario_candidates": []
+}

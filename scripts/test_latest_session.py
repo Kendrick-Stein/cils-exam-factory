@@ -33,9 +33,31 @@ class LatestSessionTests(unittest.TestCase):
             self.assertIn('C2 non è incluso', latest)
             self.assertIn('papers/2026-09-29/C1/paper.pdf', page)
             self.assertNotIn('Cinque fascicoli', page)
+            self.assertIn('class="cover-level">Livello A1</span>', page)
+            self.assertIn('class="cover-session">Sessione 2026-09-30-r10</span>', page)
 
     def test_empty_collection(self):
-        self.assertIn('Nessun fascicolo pubblicato', render_index([], Path('/tmp')))
+        page = render_index([], Path('/tmp'))
+        self.assertIn('Nessun fascicolo pubblicato', page)
+        self.assertIn('class="cover-session">Archivio di esercitazioni</span>', page)
+        self.assertNotIn('Livello UNO — B1', page)
+
+    def test_mixed_latest_cover(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            units = [('2026-12-23', 'A2'), ('2026-12-23', 'C1'),
+                     ('2026-12-22', 'B1')]
+            papers = []
+            for date, level in units:
+                folder = root / 'papers' / date / level
+                folder.mkdir(parents=True)
+                for kind in ('paper', 'answers'):
+                    (folder / f'{kind}.pdf').write_bytes(b'%PDF-fixture')
+                papers.append(Paper(date, level, folder, {}))
+            page = render_index(papers, root)
+            self.assertIn('class="cover-level">Livelli A2 · C1</span>', page)
+            self.assertIn('class="cover-session">Sessione 2026-12-23</span>', page)
+            self.assertNotIn('class="cover-level">Livello UNO — B1', page)
 
 
 if __name__ == '__main__':

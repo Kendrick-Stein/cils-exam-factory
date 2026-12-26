@@ -1,0 +1,9 @@
+{
+  "prova": "GLOSSARIO",
+  "slots": {},
+  "answer_slots": {
+    "GLOSSARIO_ROWS": "| sede | nome f. | 场所 | headquarters | ha aperto una nuova sede |\n| iscritto | nome m. | 成员 | member | ha ottanta iscritti |\n| quartiere | nome m. | 街区 | neighbourhood | tutto il quartiere |\n| a carico di | locuzione | 由……承担 | paid by | a carico dell’associazione |\n| raccolta | nome f. | 收集 | collection | la raccolta dei rifiuti |\n| rifiuto | nome m. | 垃圾 | waste | portare i rifiuti |\n| orario | nome m. | 时间表 | timetable | gli orari dei centri |\n| pausa | nome f. | 休息 | break | una pausa a metà giornata |\n| curatrice | nome f. | 策展人 | curator | la curatrice della mostra |\n| mostra | nome f. | 展览 | exhibition | visitare la mostra |\n| lettera | nome f. | 信件 | letter | una lettera personale |\n| collezione | nome f. | 收藏 | collection | visitare le collezioni |\n| impianto | nome m. | 设备 | system | due impianti |\n| fumo | nome m. | 烟 | smoke | il fumo delle cucine |\n| attirare | verbo | 吸引 | to attract | attirare nuovi clienti |\n| iscriversi | verbo | 报名 | to enrol | si è iscritta a un corso |\n| colazione | nome f. | 早餐 | breakfast | controlla le colazioni |\n| riunione | nome f. | 会议 | meeting | fa una riunione |\n| corsa | nome f. | 班次 | run | la prima corsa |\n| biglietto | nome m. | 车票 | ticket | senza pagare il biglietto |"
+  },
+  "key": {},
+  "glossario_candidates": []
+}

@@ -1,0 +1,18 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "Una vecchia scuola diventa la casa degli scout",
+    "T1_TEXT": "Il 19 dicembre a Torino c'è stata una festa speciale: il gruppo scout CNGEI Torino 3 ha aperto una nuova sede. Si trova al numero 100 di via Venaria, in un edificio che prima era una scuola dell'infanzia. Il Comune ha dato all'associazione la possibilità di usare questo spazio per sei anni. Alla fine di questo periodo, l'accordo potrà essere rinnovato.\n\nIl gruppo lavora nella zona nord di Torino da più di quarant'anni. Oggi ha ottanta iscritti: circa cinquanta hanno tra otto e diciannove anni. Nella nuova casa i ragazzi potranno incontrarsi, imparare e fare attività insieme.\n\nIl programma non è solo per gli scout. L'associazione vuole organizzare anche attività sull'ambiente e progetti per aiutare altre persone. Inoltre desidera collaborare con altre associazioni e istituzioni della zona. Il nuovo spazio vuole diventare un luogo d'incontro per tutto il quartiere.\n\nQuesta scuola è uno dei quattro vecchi edifici scolastici che il Comune vuole usare per nuove attività sociali ed educative. Il progetto per preparare la sede di via Venaria costa più di 168 mila euro. La spesa è a carico dell'associazione, che può così utilizzare un edificio già presente nel quartiere.",
+    "L1_ITEMS": "**1. La nuova sede del gruppo è**\n\nA) in un edificio scolastico riutilizzato.  \nB) dentro una biblioteca comunale.  \nC) in una scuola ancora aperta.  \n\n**2. Circa cinquanta iscritti al gruppo**\n\nA) si sono iscritti a dicembre.  \nB) hanno tra otto e diciannove anni.  \nC) hanno più di quarant’anni.  \n\n**3. L’associazione vuole organizzare attività**\n\nA) solo per i soci adulti.  \nB) esclusivamente di sport.  \nC) anche per aiutare altre persone.  \n\n**4. I lavori per preparare la sede sono pagati**\n\nA) dall’associazione.  \nB) da tutte le scuole della città.  \nC) dai frequentatori delle altre sedi.  "
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | A | 原文说以前是幼儿园，现在用作童军活动场所。 |\n| L1.2 | B | 八到十九岁的成员约五十人；四十多年指组织历史。 |\n| L1.3 | C | 文中提到环境活动及帮助他人的项目。 |\n| L1.4 | A | La spesa è a carico dell'associazione。 |"
+  },
+  "key": {
+    "L1.1": "A",
+    "L1.2": "B",
+    "L1.3": "C",
+    "L1.4": "A"
+  },
+  "glossario_candidates": []
+}

@@ -1,0 +1,24 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Pranzare al mercato",
+    "S1_TEXT_WITH_GAPS": "__A (0)__ Torino, al mercato coperto di Porta Palazzo, chi decide __(1)__ fare la spesa avrà anche la possibilità __(2)__ mangiare un piatto caldo senza uscire dall’edificio. __(3)__ 22 dicembre 2026 il Comune ha approvato il progetto. Si tratta __(4)__ due impianti che porteranno fuori il fumo delle cucine. I venditori potranno usare apparecchi elettrici __(5)__ cucinare. \n\nOltre __(6)__ migliorare il mercato, il progetto ha l’obiettivo __(7)__ attirare nuovi clienti e dare spazio a nuove attività. Il progetto costa circa 183 mila euro: tutti __(8)__ soldi per i lavori arrivano da fondi per il commercio. Il progetto mira __(9)__ rispettare sia la storia sia __(10)__ architettura dell’edificio."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | di | S1.6 | a |\n| S1.2 | di | S1.7 | di |\n| S1.3 | Il | S1.8 | i |\n| S1.4 | di | S1.9 | a |\n| S1.5 | per | S1.10 | l’ |",
+    "ANS_S1_NOTES": "- **S1.1** decidere di + 不定式。\n- **S1.2** possibilità di + 不定式。\n- **S1.3** 特定日期用定冠词 il。\n- **S1.4** trattarsi di 固定结构。\n- **S1.5** 表示目的 per + 不定式。\n- **S1.6** oltre a + 不定式，表示“除了……之外”。\n- **S1.7** avere l’obiettivo di + 不定式。\n- **S1.8** tutto 的阳性复数 tutti 后，soldi 前需要定冠词 i。\n- **S1.9** mirare a + 不定式。\n- **S1.10** sia…sia… 并列已有 la storia，architettura 前用 l’。"
+  },
+  "key": {
+    "S1.1": "di",
+    "S1.2": "di",
+    "S1.3": "Il",
+    "S1.4": "di",
+    "S1.5": "per",
+    "S1.6": "a",
+    "S1.7": "di",
+    "S1.8": "i",
+    "S1.9": "a",
+    "S1.10": "l’"
+  },
+  "glossario_candidates": []
+}

@@ -320,7 +320,10 @@ https://www.comune.bologna.it/novita/comunicati-stampa/piazza-lucio-dalla-ospite
 https://www.comune.bologna.it/novita/comunicati-stampa/tutta-mia-la-citta-un-avviso-pubblico-rivolto-ad-attivita-commerciali-e-aperte-al-pubblico-ampliare
 https://www.comune.bologna.it/novita/comunicati-stampa/tutta-mia-la-notte-approvato-un-protocollo-dintenti-e-un-manifesto-condiviso-la-sicurezza
 https://www.comune.bolzano.bz.it/Vivere-il-comune/Luoghi/Biblioteca-Civica-C.-Battisti
+https://www.comune.cagliari.it/portale/page/it/la_galleria_comunale_darte_protagonista_del_dicembre_ai_musei_civici_di_cagliari?contentId=NVT269507
 https://www.comune.cagliari.it/portale/page/it/mem__mediateca_del_mediterraneo?contentId=LGO12204
+https://www.comune.cagliari.it/portale/page/it/navetta_natale_servizio_gratuito_tra_centro_shopping_e_mercato?contentId=NVT269738
+https://www.comune.cagliari.it/portale/page/it/raccolta_dei_rifiuti_porta_a_porta_nessuna_variazione_per_natale_santo_stefano_capodanno_ed_epifania?contentId=NVT270665
 https://www.comune.campobellodilicata.ag.it/it/news/divieto-di-accensione-delle-stoppie-e-di-altri-fuochi-dal-15-maggio-al-31-ottobre-2026
 https://www.comune.castelgandolfo.rm.it/it/news/dal-20-al-26-luglio-castel-gandolfo-si-accende-di-cultura-gusto-e-tradizione
 https://www.comune.castiadas.su.it/it/news/bando-per-la-partecipazione-al-centro-estivo-anno-2026
@@ -381,8 +384,10 @@ https://www.comune.torino.it/novita/comunicati/al-via-piano-straordinario-per-so
 https://www.comune.torino.it/novita/comunicati/aperta-nuova-biblioteca-centrale-oltre-20mila-metri-quadrati-sala-lettura-piu
 https://www.comune.torino.it/novita/comunicati/estate-torino-programmazione-2026-nei-punti-estivi-della-citta-aperture-delle
 https://www.comune.torino.it/novita/comunicati/inaugurato-nuovo-polo-educativo-0-6-via-pietro-giuria
+https://www.comune.torino.it/novita/comunicati/lex-scuola-via-venaria-diventa-nuova-casa-degli-scout
 https://www.comune.torino.it/novita/comunicati/natale-torino-tutta-unaltra-luce-un-mese-festa-musica-spettacoli-tradizioni
 https://www.comune.torino.it/novita/comunicati/piazza-baldissera-inaugurato-nuovo-snodo-un-intervento-che-ridisegna-mobilita
+https://www.comune.torino.it/novita/comunicati/porta-palazzo-nuovi-sapori-banchi-mercato-coperto-si-apre-alla-cucina-dalla
 https://www.comune.torino.it/novita/comunicati/riqualificazione-continuita-apertura-al-territorio-al-via-una-nuova-gestione-per
 https://www.comune.torino.it/novita/comunicati/riuso-sostenibilita-nasce-mercato-tematico-torino-green
 https://www.comune.torino.it/novita/notizie/iscrizioni-estate-ragazzi-2026
@@ -540,6 +545,7 @@ https://www.minimetrospa.it/terminal-pian-di-massiano/
 https://www.ministeroturismo.gov.it/green-tour-scheda-tecnica/
 https://www.ministeroturismo.gov.it/wp-content/uploads/2026/05/Bando-abilitazione-Guide-Turistiche_2026-3.pdf
 https://www.modellocurriculum.com/londra-bruxelles-maastricht-berlino-e-dresda-andrea-si-racconta.html
+https://www.mondotrentino.net/Iniziative/Interviste/Jessica-Caniglia
 https://www.mondotrentino.net/Iniziative/Interviste/Tiziana-Carpi
 https://www.mountainblog.it/corse-degli-ultrapapa-intervista-doppia-carlo-dagradi-renzo-zanetti/
 https://www.mountainblog.it/experience-news/avventura-in-eritrea-diario-di-bordo-di-angela-gemignani-parte-1/
