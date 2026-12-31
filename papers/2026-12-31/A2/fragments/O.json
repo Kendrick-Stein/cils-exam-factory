@@ -1,0 +1,15 @@
+{
+  "prova": "O",
+  "slots": {
+    "O1_DOMANDE": "**1.** Che cosa fai di solito appena ti svegli?  \n**2.** Dove preferisci studiare o lavorare?\n\n**3.** Che cosa compri al mercato?  \n**4.** Come vai di solito in centro?\n\n**5.** A che ora ceni la sera?  \n**6.** Dove hai passato le ultime vacanze?",
+    "O2_ARGOMENTI": "**1.** Racconta una festa in famiglia: dove eravate, che cosa avete fatto e qual è stato il momento più bello.\n\n**2.** Descrivi il tuo sabato mattina: a che ora ti alzi, dove vai e con chi passi il tempo."
+  },
+  "answer_slots": {
+    "MODEL_O1": "**1. Che cosa fai di solito appena ti svegli?**  \nApro la finestra e bevo un bicchiere d’acqua. Poi faccio colazione.\n\n**2. Dove preferisci studiare o lavorare?**  \nPreferisco la biblioteca vicino a casa. È tranquilla e ha grandi tavoli.\n\n**3. Che cosa compri al mercato?**  \nCompro frutta e verdura per la settimana. A volte prendo anche un pezzo di formaggio.\n\n**4. Come vai di solito in centro?**  \nPrendo il tram perché la fermata è sotto casa mia.\n\n**5. A che ora ceni la sera?**  \nCeno verso le otto. Il venerdì mangio più tardi perché ho lezione.\n\n**6. Dove hai passato le ultime vacanze?**  \nHo passato una settimana al lago con due amici. Ogni giorno facevamo una passeggiata.",
+    "MODEL_O1_PHRASES": "appena mi sveglio（一醒来）; a volte（有时）; sotto casa mia（我家楼下）; verso le otto（八点左右）",
+    "MODEL_O2": "**Argomento n. 1 — Una festa in famiglia**\n\nA maggio abbiamo festeggiato i sessant’anni di mio padre. Eravamo tutti a casa dei miei genitori. Mia sorella e io abbiamo preparato una torta al cioccolato. Dopo pranzo, abbiamo guardato insieme le vecchie foto di famiglia. La più bella era una foto di papà da bambino, con una bicicletta rossa. Lui ha sorriso e ci ha raccontato la storia di quella bicicletta. Per me è stato il momento più bello della giornata.\n\n**Argomento n. 2 — Il sabato mattina**\n\nIl sabato mattina mi alzo alle nove, un po’ più tardi del solito. Preparo il caffè e faccio colazione con calma. Poi esco con il mio cane e vado al parco. Lì incontro spesso una mia amica che ha un cane piccolo. Mentre i cani giocano, noi parliamo della settimana. Prima di tornare a casa passo dal panettiere e compro il pane per il pranzo.",
+    "MODEL_O2_PHRASES": "da bambino（小时候）; più tardi del solito（比平时晚）; con calma（不慌不忙地）; passare dal panettiere（顺路去面包店）"
+  },
+  "key": {},
+  "glossario_candidates": []
+}

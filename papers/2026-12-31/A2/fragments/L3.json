@@ -1,0 +1,42 @@
+{
+  "prova": "L3",
+  "slots": {
+    "L3_ITEMS": "○ **1. Un ritratto a colori**  \nIl 27 dicembre in via dei Cavalieri potete creare un ritratto con le vostre mani. Non è necessario saper disegnare per partecipare.\n\n○ **2. Una mattina al cinema**  \nDomenica 27 dicembre al Fulgor si fa colazione alle dieci. Dopo aver mangiato, potete vedere uno dei due film in programma.\n\n○ **3. Uno spettacolo sui pattini**  \nIl 21 dicembre al Palasport Flaminio circa cento atleti festeggiano la quarantacinquesima edizione di Pattini sotto l’albero. Quale storia portano in pista?\n\n○ **4. La scuola di ballo**  \nIl 23 dicembre al Palasport Flaminio gli allievi della Rimini Dance Company ballano per la festa di Natale. È previsto anche un ospite speciale.\n\n○ **5. Una corsa per famiglie**  \nIl 24 dicembre si parte di corsa da piazzale Fellini alle quindici. Non è una gara: potete correre con un vestito di Natale.\n\n○ **6. Lezioni sul ghiaccio**  \nA Marina Centro, vicino al mare, fino al 10 gennaio potete imparare a pattinare su una pista coperta di seicento metri quadrati.",
+    "L3_OPTIONS": "**A.** Oltre agli studenti della scuola di danza, alla festa ci sarà anche un ospite molto atteso: Babbo Natale.\n\n**B.** Chi vuole ascoltare il concerto di chitarra deve presentare il biglietto prima di entrare nella sala.\n\n**C.** Le proiezioni cominciano alle dieci e mezza, cioè trenta minuti dopo l’orario di inizio della colazione.\n\n**D.** Sul posto potete prendere a noleggio i pattini e seguire anche un corso di hockey sul ghiaccio.\n\n**E.** Per fare il viso di una persona vi servono cartoncini colorati, un paio di forbici e la colla.\n\n**F.** Per partecipare bisogna iscriversi, ma non si paga. Si può scegliere tra due percorsi, di quattro o otto chilometri.\n\n**G.** Per il loro spettacolo sui pattini, gli sportivi hanno scelto la storia dello Schiaccianoci come punto di partenza.\n\n**H.** Alla fine del giro in bicicletta una guida vi accompagna a visitare il museo della città."
+  },
+  "answer_slots": {
+    "ANS_L3_ROWS": "| L3.1 | E | 不用画笔也能做肖像：用彩色卡纸、剪刀和胶水拼出人脸。 |\n| L3.2 | C | 十点吃早餐，半小时后放电影。 |\n| L3.3 | G | 这里讲运动员穿着溜冰鞋表演《胡桃夹子》，不是面向公众的课程。 |\n| L3.4 | A | 舞蹈学校的特别来宾是圣诞老人。 |\n| L3.5 | F | 家庭跑有四公里和八公里两条路线，报名免费。 |\n| L3.6 | D | 海边的室内冰场既能租冰鞋，也可以学冰球。 |",
+    "ANS_L3_UNUSED": "B, H"
+  },
+  "key": {
+    "L3.1": "E",
+    "L3.2": "C",
+    "L3.3": "G",
+    "L3.4": "A",
+    "L3.5": "F",
+    "L3.6": "D"
+  },
+  "glossario_candidates": [
+    [
+      "ritratto",
+      "nome m.",
+      "肖像",
+      "portrait",
+      "creare un ritratto"
+    ],
+    [
+      "forbici",
+      "nome f. pl.",
+      "剪刀",
+      "scissors",
+      "un paio di forbici"
+    ],
+    [
+      "a noleggio",
+      "loc. avv.",
+      "以租用方式",
+      "for hire",
+      "prendere a noleggio i pattini"
+    ]
+  ]
+}

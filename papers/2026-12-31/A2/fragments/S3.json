@@ -1,0 +1,54 @@
+{
+  "prova": "S3",
+  "slots": {
+    "T6_TITLE": "Il concerto di Capodanno a Cagliari",
+    "S3_TEXT_WITH_GAPS": "Il 31 dicembre 2026 a Cagliari, in piazza Yenne, c’è il __concerto (0)__ di Capodanno. La __(1)__ comincia alle 21.30. Di fronte al palco, sulla destra, c’è uno spazio per le persone con disabilità. Ci sono __(2)__ posti: cinquanta per chi usa la __(3)__ a rotelle e cinquanta sedie per gli accompagnatori o per le persone con altre disabilità.\n\nPer __(4)__ un posto bisogna mandare il modulo e i documenti richiesti per __(5)__ elettronica. Le prenotazioni __(6)__ alle 11.30 del 31 dicembre. È il nuovo termine per la domanda. Ci sono controlli agli ingressi: si consiglia di arrivare entro le 21, con almeno mezz’ora di __(7)__ sull’inizio del concerto. In via Santa Margherita ci sono __(8)__ riservati per le auto che trasportano persone con disabilità.",
+    "S3_OPT0_A": "concerto",
+    "S3_OPT0_B": "mercato",
+    "S3_OPT0_C": "corso",
+    "S3_OPTION_ROWS": "| 1. | lezione | musica | partita |\n| 2. | settanta | novanta | cento |\n| 3. | sedia | tavola | scala |\n| 4. | liberare | cambiare | prenotare |\n| 5. | posta | firma | tessera |\n| 6. | cominciano | chiudono | riprendono |\n| 7. | ritardo | anticipo | pausa |\n| 8. | parcheggi | biglietti | abbonamenti |"
+  },
+  "answer_slots": {
+    "ANS_S3_ROWS": "| S3.1 | B | 场合是新年音乐会，21:30 开始的是音乐演出，不是课程或比赛。 |\n| S3.2 | C | 两组各五十个座位，合起来是一百个。 |\n| S3.3 | A | sedia a rotelle 是轮椅的日常说法。 |\n| S3.4 | C | 下句的 prenotazioni 和申请截止时间表明现在是订位。 |\n| S3.5 | A | 这里说发送表格的渠道，per posta elettronica 意为通过电子邮件。 |\n| S3.6 | B | termine per la domanda 是提交申请的最后期限，也就是预约截止时间。 |\n| S3.7 | B | 21 点比 21:30 早半小时，con mezz’ora di anticipo 表示提前半小时。 |\n| S3.8 | A | 最后一句说的是接送观众的车在街上有专用车位，不是门票或通票。 |"
+  },
+  "key": {
+    "S3.1": "B",
+    "S3.2": "C",
+    "S3.3": "A",
+    "S3.4": "C",
+    "S3.5": "A",
+    "S3.6": "B",
+    "S3.7": "B",
+    "S3.8": "A"
+  },
+  "glossario_candidates": [
+    [
+      "palco",
+      "nome m.",
+      "舞台",
+      "stage",
+      "Di fronte al palco"
+    ],
+    [
+      "accompagnatore",
+      "nome m.",
+      "陪同人员",
+      "companion",
+      "per gli accompagnatori"
+    ],
+    [
+      "modulo",
+      "nome m.",
+      "表格",
+      "form",
+      "mandare il modulo"
+    ],
+    [
+      "entro",
+      "prep.",
+      "不迟于",
+      "by",
+      "entro le 21"
+    ]
+  ]
+}

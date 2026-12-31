@@ -1,0 +1,175 @@
+exam: cils
+level: A2
+session: '2026-12-31'
+title: CILS A2 (adulti) · Esercitazione
+status: published
+sources:
+- id: T1
+  url: https://www.comune.rimini.it/novita/notizie/laboratori-civivo-miramare-proseguono-gli-incontri-famiglie-e-ragazzi
+  title: Laboratori CIVIVO, a Miramare proseguono gli incontri per famiglie e ragazzi
+  publisher: Comune di Rimini, Ufficio stampa
+  published: '2026-12-09'
+  accessed: '2026-12-31'
+  origin: pool/85a6ba733e40.md
+  used_in: Comprensione della lettura, Prova n. 1
+  adapted: true
+  adaptation: Laboratori di Miramare (101–104). Ridotti i dettagli sui libri e sui
+    laboratori. Solo date, senza giorni della settimana discordanti o recapiti.
+  words_used: 197
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.rimini.it/note-legali
+  attribution: Comune di Rimini, Ufficio stampa
+- id: T2
+  url: https://www.comune.rimini.it/novita/notizie/capodanno-rimini-trasporti-potenziati-le-giornate-del-30-e-31-dicembre
+  title: 'Capodanno a Rimini: trasporti potenziati per le giornate del 30 e 31 dicembre'
+  publisher: Comune di Rimini, Ufficio stampa
+  published: '2026-12-29'
+  accessed: '2026-12-31'
+  origin: pool/e5ecfd057172.md
+  used_in: Comprensione della lettura, Prova n. 2
+  adapted: true
+  adaptation: C’entro facile e servizio serale (104–118). Mantenuti gli orari del
+    quadro dettagliato, non l’ora indicativa riepilogativa; esclusi autobus e altri
+    servizi.
+  words_used: 187
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.rimini.it/note-legali
+  attribution: Comune di Rimini, Ufficio stampa
+- id: T3
+  url: https://www.comune.rimini.it/novita/notizie/arriva-il-natale-tutte-le-cose-da-fare-rimini-dal-21-al-29-dicembre
+  title: Arriva il Natale, tutte le cose da fare a Rimini dal 21 al 29 dicembre
+  publisher: Comune di Rimini, Ufficio stampa
+  published: '2026-12-19'
+  accessed: '2026-12-31'
+  origin: pool/0f1d26843d53.md
+  used_in: Comprensione della lettura, Prova n. 3
+  adapted: true
+  adaptation: Calendario del 19 dicembre, sezioni 108/160, 125, 128, 129, 130/340–341,
+    134/258. Sei eventi distinti; esclusa la lettura in biblioteca.
+  words_used: 134
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.rimini.it/note-legali
+  attribution: Comune di Rimini, Ufficio stampa
+- id: T4
+  url: https://www.comune.rimini.it/novita/notizie/la-regina-della-neve-lunedi-28-dicembre-alla-sala-della-cineteca-una-eccezionale
+  title: La regina della neve, lunedì 28 dicembre alla sala della cineteca una eccezionale
+    matineé di letture
+  publisher: Comune di Rimini, Ufficio stampa
+  published: '2026-12-23'
+  accessed: '2026-12-31'
+  origin: pool/8afc1bda2bce.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 1
+  adapted: true
+  adaptation: Notizia del 23 dicembre (101, prime due frasi, e 102–103). Solo presentazione
+    e ingresso, senza testo della fiaba.
+  words_used: 124
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.rimini.it/note-legali
+  attribution: Comune di Rimini, Ufficio stampa
+- id: T5
+  url: https://www.comune.rimini.it/novita/notizie/i-100-anni-di-nonna-sandrina-detta-tina
+  title: I 100 anni di nonna Sandrina, detta Tina
+  publisher: Comune di Rimini, Ufficio stampa
+  published: '2026-12-21'
+  accessed: '2026-12-31'
+  origin: pool/620a28dd9d71.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 2
+  adapted: true
+  adaptation: Rimini, 21 dicembre, profilo biografico (99–102). Prima la vita nei
+    campi, poi il compleanno; omessi i commenti e i dettagli della cerimonia.
+  words_used: 103
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.rimini.it/note-legali
+  attribution: Comune di Rimini, Ufficio stampa
+- id: T6
+  url: https://www.comune.cagliari.it/portale/page/it/capodanno_a_cagliari_prorogate_le_prenotazioni_per_larea_riservata_alle_persone_con_disabilita?contentId=NVT270927
+  title: Capodanno a Cagliari, prorogate le prenotazioni per l’area riservata alle
+    persone con disabilità
+  publisher: Comune di Cagliari (E.M.)
+  published: '2026-12-30'
+  accessed: '2026-12-31'
+  origin: pool/1dddbe53c417.md
+  used_in: Analisi delle strutture di comunicazione, Prova n. 3
+  adapted: true
+  adaptation: Avviso del 30 dicembre (99–103). Ridotte le istruzioni a orari, posti,
+    invio dei documenti, accesso e parcheggi. Senza indirizzo e-mail né allegati.
+  words_used: 124
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_evidence: https://www.comune.cagliari.it/portale/page/it/note_legali
+  attribution: Comune di Cagliari (E.M.)
+pipeline:
+  generator: genpapers
+  template: factory/exams/cils/templates/A2.md
+  variant_profile: cils-2024-standard
+  stages:
+  - stage: scaffold
+    at: '2026-12-31'
+  - stage: corpus
+    at: '2026-12-31'
+  - stage: authoring
+    at: '2026-12-31'
+  - stage: assembly
+    at: '2026-12-31'
+    items: 46
+  - stage: blind_validation
+    at: '2026-12-31T03:57:13+00:00'
+    agreement: 46/46
+    flags: 0
+    result: pass
+  - stage: format_audit
+    at: '2026-12-31T03:57:14+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-31T03:57:14+00:00'
+    result: pass
+    issues: 0
+  - stage: build
+    at: '2026-12-31'
+    result: fail
+    detail: 'Layout: separate line on p. 7 of the key; oral topics split across pp.
+      11–12. No distribution.'
+  - stage: layout
+    at: '2026-12-31'
+    detail: Compact line breaks for six O1 questions; select 16 glossary entries.
+      No change to question wording, models or scoring.
+  - stage: format_audit
+    at: '2026-12-31T03:58:22+00:00'
+    result: pass
+    issues: 0
+  - stage: quality_audit
+    at: '2026-12-31T03:58:22+00:00'
+    result: pass
+    issues: 0
+  - stage: oral_layout_review
+    at: '2026-12-31'
+    result: pass
+    detail: Independent blind check O1/O2 after spacing only. All objective text and
+      keys byte-identical.
+  - stage: build
+    at: '2026-12-31'
+    result: pass
+    detail: 'MuPDF: 12 + 1 student, 6 + 1 solutions; 18 verified source and license
+      links per document. All pages visually reviewed. 234 previous PDFs byte-for-byte
+      unchanged.'
+pdf_source_appendix: true
+quality:
+  variant_profile: cils-2024-standard
+  source_policy: excerpt-first
+  source_attribution: manifest-only
+  max_rewrite: level_simplification
+  audit_result: pass
+  audit_issues: 0
+validation:
+  objective_items: 46
+  final_agreement: 46
+  agreement: 46/46
+  flags: 0
+  mismatches: 0
+  result: pass

@@ -1,0 +1,9 @@
+{
+  "prova": "GLOSSARIO",
+  "slots": {},
+  "answer_slots": {
+    "GLOSSARIO_ROWS": "| laboratorio | nome m. | 工作坊 | workshop | al primo laboratorio |\n| fare merenda | loc. verb. | 吃点心 | to have a snack | fanno merenda insieme |\n| indizio | nome m. | 线索 | clue | indizi nascosti |\n| appendere | verbo | 悬挂 | to hang up | una pianta da appendere |\n| fermata | nome f. | 车站，停靠点 | stop | Vicino a ogni fermata |\n| destinazione | nome f. | 目的地 | destination | la vostra destinazione |\n| entrambe | agg. indef. | 两者都（阴性） | both | in entrambe le direzioni |\n| forbici | nome f. pl. | 剪刀 | scissors | un paio di forbici |\n| a noleggio | loc. avv. | 以租用方式 | for hire | prendere a noleggio i pattini |\n| fiaba | nome f. | 童话 | fairy tale | legge una fiaba |\n| trattore | nome m. | 拖拉机 | tractor | guidava il trattore |\n| compiere gli anni | loc. verb. | 过生日 | to turn a given age | ha compiuto cento anni |\n| palco | nome m. | 舞台 | stage | Di fronte al palco |\n| accompagnatore | nome m. | 陪同人员 | companion | per gli accompagnatori |\n| modulo | nome m. | 表格 | form | mandare il modulo |\n| entro | prep. | 不迟于 | by | entro le 21 |"
+  },
+  "key": {},
+  "glossario_candidates": []
+}

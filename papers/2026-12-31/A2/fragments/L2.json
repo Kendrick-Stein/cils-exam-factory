@@ -1,0 +1,44 @@
+{
+  "prova": "L2",
+  "slots": {
+    "T2_TITLE": "A Rimini con il trenino: dicembre 2026 e gennaio 2027",
+    "T2_TEXT": "Per tutto il mese di dicembre e fino al 6 gennaio potete andare dai parcheggi al centro storico di Rimini con il trenino. Il viaggio è gratuito. Vicino a ogni fermata trovate gli orari.\n\nDi solito il trenino parte ogni trenta minuti circa, dalle 9 alle 12.45 e dalle 15 alle 19.30. Il primo gennaio c’è un cambiamento: si viaggia soltanto nel pomeriggio.\n\nScegliete la linea in base alla vostra destinazione. Dalla rotonda delle Celle si arriva in viale Tiberio. Dal parcheggio Settebello si va in piazza Tre Martiri. Il trenino della linea Marzabotto porta in piazza Malatesta. Quello che parte davanti al Palacongressi arriva all’Arco d’Augusto. Su queste quattro linee il trenino non si ferma durante il percorso.\n\nLe sere del 30 e del 31 dicembre due trenini gratuiti collegano Marina Centro e il centro storico in entrambe le direzioni. Da una parte si prende il trenino in viale Vespucci, dall’altra al parcheggio di piazza Gramsci. I due trenini passano ogni venti o trenta minuti circa. Il servizio serale comincia alle 21. La prima sera finisce a mezzanotte e mezza, la seconda alle tre di notte.",
+    "L2_ITEMS": "**1.** Per andare in centro dal parcheggio si deve pagare il viaggio in trenino.  \nVero ○ Falso ○\n\n**2.** Gli orari si possono leggere vicino alle fermate.  \nVero ○ Falso ○\n\n**3.** Il primo gennaio si può partire anche alle dieci di mattina.  \nVero ○ Falso ○\n\n**4.** Per arrivare in piazza Tre Martiri si può partire dal parcheggio Settebello.  \nVero ○ Falso ○\n\n**5.** La linea Marzabotto arriva all’Arco d’Augusto.  \nVero ○ Falso ○\n\n**6.** Sulle quattro linee dei parcheggi si va direttamente dalla partenza alla destinazione.  \nVero ○ Falso ○\n\n**7.** La sera del 30 dicembre si può usare il trenino anche per tornare dal centro storico a Marina Centro.  \nVero ○ Falso ○\n\n**8.** Il servizio serale del 31 dicembre termina a mezzanotte e mezza.  \nVero ○ Falso ○"
+  },
+  "answer_slots": {
+    "ANS_L2_ROWS": "| L2.1 | F | gratuito 表示免费，因此不用付车费。 |\n| L2.2 | V | 每个站点附近都能查到时刻表。 |\n| L2.3 | F | 元旦是例外，只有下午有车。 |\n| L2.4 | V | Settebello 停车场这条线的终点正是 Tre Martiri 广场。 |\n| L2.5 | F | Marzabotto 线到 Malatesta 广场；拱门是另一条线的终点。 |\n| L2.6 | V | 途中不停靠，所以是直达。 |\n| L2.7 | V | in entrambe le direzioni 表示双向通行，也包括从老城返回海滨。 |\n| L2.8 | F | 零点半是第一晚的结束时间；31 日这班夜车开到次日凌晨三点。 |"
+  },
+  "key": {
+    "L2.1": "F",
+    "L2.2": "V",
+    "L2.3": "F",
+    "L2.4": "V",
+    "L2.5": "F",
+    "L2.6": "V",
+    "L2.7": "V",
+    "L2.8": "F"
+  },
+  "glossario_candidates": [
+    [
+      "fermata",
+      "nome f.",
+      "车站，停靠点",
+      "stop",
+      "Vicino a ogni fermata"
+    ],
+    [
+      "destinazione",
+      "nome f.",
+      "目的地",
+      "destination",
+      "la vostra destinazione"
+    ],
+    [
+      "entrambe",
+      "agg. indef.",
+      "两者都（阴性）",
+      "both",
+      "in entrambe le direzioni"
+    ]
+  ]
+}

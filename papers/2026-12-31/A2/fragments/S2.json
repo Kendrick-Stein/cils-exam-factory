@@ -1,0 +1,46 @@
+{
+  "prova": "S2",
+  "slots": {
+    "T5_TITLE": "I cento anni di Tina",
+    "S2_TEXT_WITH_GAPS": "Tempi: presente, passato prossimo e imperfetto.\n\nSandrina Muratori (nascere, passato prossimo) __è nata (0)__ a Longiano il 16 dicembre 1926. Tutti la chiamano Tina. Sandrina (crescere, passato prossimo) __(1)__ in campagna. A Felloniche, ogni giorno (lavorare, imperfetto) __(2)__ nei campi con il marito Carlo. Quando (guidare, imperfetto) __(3)__ il trattore, (portare, imperfetto) __(4)__ un grande cappello di paglia. Dopo il lavoro (accendere, imperfetto) __(5)__ il fuoco per fare la piada.\n\nDopo la morte del marito, Tina (trasferirsi, passato prossimo) __(6)__ a Rimini per stare vicino alla figlia. Oggi Tina (vivere, presente) __(7)__ a Rimini. Madre e figlia (aiutarsi, presente) __(8)__. Il 16 dicembre 2026 Tina (compiere, passato prossimo) __(9)__ cento anni. Il sabato successivo (fare, passato prossimo) __(10)__ festa a casa e ha ricevuto una medaglia e un biglietto di auguri."
+  },
+  "answer_slots": {
+    "ANS_S2_ROWS": "| S2.1 | è cresciuta | passato prossimo | S2.6 | si è trasferita | passato prossimo |\n| S2.2 | lavorava | imperfetto | S2.7 | vive | presente |\n| S2.3 | guidava | imperfetto | S2.8 | si aiutano | presente |\n| S2.4 | portava | imperfetto | S2.9 | ha compiuto | passato prossimo |\n| S2.5 | accendeva | imperfetto | S2.10 | ha fatto | passato prossimo |",
+    "ANS_S2_NOTES": "- **S2.1** crescere 在这里表示“长大”，用 essere，过去分词随 Tina 用阴性单数。\n- **S2.2** ogni giorno 表示以前每天重复的劳动，主语是 Tina。\n- **S2.3** 过去经常开拖拉机，guidare 变为第三人称单数 guidava。\n- **S2.4** 戴帽子是开拖拉机时的习惯，和 guidava 时态一致。\n- **S2.5** 描述每天收工后生火的习惯，-ere 动词用 -eva。\n- **S2.6** 搬家是一次变化；要写全 si、助动词 è 和阴性单数的 trasferita。\n- **S2.7** Oggi 转回现在，Tina 是单数。\n- **S2.8** 母女二人互相帮助，用 si 加第三人称复数 aiutano。\n- **S2.9** compiere cento anni 表示满一百岁，助动词用 avere。\n- **S2.10** fare festa 表示庆祝，fare 的过去分词是不规则形式 fatto。"
+  },
+  "key": {
+    "S2.1": "è cresciuta",
+    "S2.2": "lavorava",
+    "S2.3": "guidava",
+    "S2.4": "portava",
+    "S2.5": "accendeva",
+    "S2.6": "si è trasferita",
+    "S2.7": "vive",
+    "S2.8": "si aiutano",
+    "S2.9": "ha compiuto",
+    "S2.10": "ha fatto"
+  },
+  "glossario_candidates": [
+    [
+      "campo",
+      "nome m.",
+      "田地",
+      "field",
+      "lavorava nei campi"
+    ],
+    [
+      "trattore",
+      "nome m.",
+      "拖拉机",
+      "tractor",
+      "guidava il trattore"
+    ],
+    [
+      "compiere gli anni",
+      "loc. verb.",
+      "过生日",
+      "to turn a given age",
+      "ha compiuto cento anni"
+    ]
+  ]
+}

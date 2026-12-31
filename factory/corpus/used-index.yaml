@@ -1,7 +1,7 @@
 generated_by: scripts/build_used_index.py
 note: Derived from every papers/<session>/<LEVEL>/manifest.yaml sources block. Do
   not edit by hand — regenerate.
-unique_sources: 709
+unique_sources: 715
 sources:
 - url: https://blog.giallozafferano.it/semplicibonta/bruschetta-al-pomodoro-fresco/
   title: Bruschetta al pomodoro fresco
@@ -9122,4 +9122,78 @@ sources:
     level: A2
     prova: Analisi delle strutture di comunicazione, Prova n. 2
     words: 101
+    status: published
+- url: https://www.comune.cagliari.it/portale/page/it/capodanno_a_cagliari_prorogate_le_prenotazioni_per_larea_riservata_alle_persone_con_disabilita?contentId=NVT270927
+  title: Capodanno a Cagliari, prorogate le prenotazioni per l’area riservata alle
+    persone con disabilità
+  publisher: Comune di Cagliari (E.M.)
+  genre: off-whitelist
+  first_used: '2026-12-31'
+  times_used: 1
+  uses:
+  - date: '2026-12-31'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 3
+    words: 124
+    status: published
+- url: https://www.comune.rimini.it/novita/notizie/arriva-il-natale-tutte-le-cose-da-fare-rimini-dal-21-al-29-dicembre
+  title: Arriva il Natale, tutte le cose da fare a Rimini dal 21 al 29 dicembre
+  publisher: Comune di Rimini, Ufficio stampa
+  genre: off-whitelist
+  first_used: '2026-12-31'
+  times_used: 1
+  uses:
+  - date: '2026-12-31'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 3
+    words: 134
+    status: published
+- url: https://www.comune.rimini.it/novita/notizie/capodanno-rimini-trasporti-potenziati-le-giornate-del-30-e-31-dicembre
+  title: 'Capodanno a Rimini: trasporti potenziati per le giornate del 30 e 31 dicembre'
+  publisher: Comune di Rimini, Ufficio stampa
+  genre: off-whitelist
+  first_used: '2026-12-31'
+  times_used: 1
+  uses:
+  - date: '2026-12-31'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 2
+    words: 187
+    status: published
+- url: https://www.comune.rimini.it/novita/notizie/i-100-anni-di-nonna-sandrina-detta-tina
+  title: I 100 anni di nonna Sandrina, detta Tina
+  publisher: Comune di Rimini, Ufficio stampa
+  genre: off-whitelist
+  first_used: '2026-12-31'
+  times_used: 1
+  uses:
+  - date: '2026-12-31'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 2
+    words: 103
+    status: published
+- url: https://www.comune.rimini.it/novita/notizie/la-regina-della-neve-lunedi-28-dicembre-alla-sala-della-cineteca-una-eccezionale
+  title: La regina della neve, lunedì 28 dicembre alla sala della cineteca una eccezionale
+    matineé di letture
+  publisher: Comune di Rimini, Ufficio stampa
+  genre: off-whitelist
+  first_used: '2026-12-31'
+  times_used: 1
+  uses:
+  - date: '2026-12-31'
+    level: A2
+    prova: Analisi delle strutture di comunicazione, Prova n. 1
+    words: 124
+    status: published
+- url: https://www.comune.rimini.it/novita/notizie/laboratori-civivo-miramare-proseguono-gli-incontri-famiglie-e-ragazzi
+  title: Laboratori CIVIVO, a Miramare proseguono gli incontri per famiglie e ragazzi
+  publisher: Comune di Rimini, Ufficio stampa
+  genre: off-whitelist
+  first_used: '2026-12-31'
+  times_used: 1
+  uses:
+  - date: '2026-12-31'
+    level: A2
+    prova: Comprensione della lettura, Prova n. 1
+    words: 197
     status: published

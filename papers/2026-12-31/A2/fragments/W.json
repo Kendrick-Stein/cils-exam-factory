@@ -1,0 +1,15 @@
+{
+  "prova": "W",
+  "slots": {
+    "W1_PROMPT": "Racconta una volta in cui hai imparato a fare qualcosa di nuovo. Dove eri? Chi era con te? Come è andata?",
+    "W2_PROMPT": "Domani non puoi riportare i libri in biblioteca. Scrivi un messaggio a un amico: spiega perché, chiedi aiuto e proponi quando dargli i libri."
+  },
+  "answer_slots": {
+    "MODEL_W1": "Il mese scorso ho imparato a fare il pane con mia nonna. Siamo andati al mercato a comprare la farina. A casa abbiamo preparato tutto in cucina. Il mio primo pane era un po’ duro, ma aveva un buon sapore. Ora lo preparo ogni domenica.",
+    "MODEL_W1_PHRASES": "il mese scorso（上个月）; imparare a fare（学习做）; un po’ duro（有点硬）; avere un buon sapore（味道好）",
+    "MODEL_W2": "Ciao Giulia! Domani lavoro fino alle sette e non posso andare in biblioteca. Puoi riportare tu i miei libri? Te li porto stasera dopo cena. Grazie mille! Luca",
+    "MODEL_W2_PHRASES": "fino alle sette（到七点为止）; puoi riportare tu…?（你能帮忙归还……吗？）; te li porto（我把它们送给你）; dopo cena（晚饭后）"
+  },
+  "key": {},
+  "glossario_candidates": []
+}

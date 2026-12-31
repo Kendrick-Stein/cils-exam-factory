@@ -1,0 +1,46 @@
+{
+  "prova": "S1",
+  "slots": {
+    "T4_TITLE": "Una fiaba in biblioteca",
+    "S1_TEXT_WITH_GAPS": "__A (0)__ Rimini, lunedì 28 dicembre 2026, Alessia Canducci legge una fiaba nella Sala della Cineteca della Biblioteca Gambalunga. Che ore sono quando comincia la lettura? Sono __(1)__ dieci e mezza del mattino. Qual è __(2)__ titolo della fiaba? La regina della neve. Si tratta __(3)__ una storia che Hans Christian Andersen ha scritto nel 1844. In origine la storia era divisa __(4)__ sette parti. I personaggi fanno pensare __(5)__ quelli dei racconti che Andersen ascoltava __(6)__ bambino.\n\nA chi è dedicato l’incontro? Ai bambini e ai ragazzi __(7)__ partire dai sette anni, ma anche agli adulti che sono rimasti un po’ bambini. Prima __(8)__ entrare bisogna pagare? No, non c’è bisogno __(9)__ comprare un biglietto. Si entra fino __(10)__ quando ci sono posti liberi."
+  },
+  "answer_slots": {
+    "ANS_S1_ROWS": "| S1.1 | le | S1.6 | da |\n| S1.2 | il | S1.7 | a |\n| S1.3 | di | S1.8 | di |\n| S1.4 | in | S1.9 | di |\n| S1.5 | a | S1.10 | a |",
+    "ANS_S1_NOTES": "- **S1.1** 报时用复数阴性定冠词：sono le dieci e mezza。\n- **S1.2** 问这篇童话的标题，用定冠词；titolo 是阳性单数。\n- **S1.3** si tratta di… 表示“这是……”。\n- **S1.4** dividere in parti 表示分成若干部分。\n- **S1.5** fare pensare a 表示“使人想起”。\n- **S1.6** da bambino 表示“小时候”。\n- **S1.7** a partire da 表示“从……起”。\n- **S1.8** prima di 接不定式，表示做某事之前。\n- **S1.9** c’è bisogno di 加不定式，表示需要做某事。\n- **S1.10** fino a quando 在这里表示“只要还有……”。"
+  },
+  "key": {
+    "S1.1": "le",
+    "S1.2": "il",
+    "S1.3": "di",
+    "S1.4": "in",
+    "S1.5": "a",
+    "S1.6": "da",
+    "S1.7": "a",
+    "S1.8": "di",
+    "S1.9": "di",
+    "S1.10": "a"
+  },
+  "glossario_candidates": [
+    [
+      "fiaba",
+      "nome f.",
+      "童话",
+      "fairy tale",
+      "legge una fiaba"
+    ],
+    [
+      "in origine",
+      "loc. avv.",
+      "起初",
+      "originally",
+      "In origine la storia era divisa in sette parti."
+    ],
+    [
+      "posto libero",
+      "loc. nom.",
+      "空位",
+      "available seat",
+      "ci sono posti liberi"
+    ]
+  ]
+}

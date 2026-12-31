@@ -1,0 +1,47 @@
+{
+  "prova": "L1",
+  "slots": {
+    "T1_TITLE": "A Miramare i ragazzi imparano a creare",
+    "T1_TEXT": "Il 5 dicembre, a Miramare, molte famiglie hanno partecipato al primo laboratorio nella casina del parco Spina Verde. Per i bambini della scuola dell’infanzia e della scuola primaria i posti erano tutti occupati.\n\nIl 12 dicembre c’è un nuovo incontro per i più piccoli, dalle 16.30 alle 18.30. I bambini ascoltano prima due storie. Una racconta una passeggiata di sera, quando tutto si addormenta. L’altra parla di amicizia. Poi i bambini preparano biglietti di auguri da regalare. Alla fine fanno merenda insieme. Possono partecipare fino a quindici bambini, accompagnati dai familiari. Per prenotare si manda un messaggio su WhatsApp.\n\nIl 19 dicembre ci sono due laboratori gratuiti per ragazzi dai dieci ai quattordici anni. Il primo si tiene dalle dieci alle tredici nella sala di piazza Decio Raggi, al numero 2. I ragazzi lavorano in squadra: devono trovare la soluzione di un gioco con l’aiuto di indizi nascosti. Scoprono anche il mondo dei robot e provano a programmare.\n\nDalle quindici alle diciotto il gruppo cambia posto: si va in viale Losanna, al parco Spina Verde. Qui i ragazzi fanno a mano decorazioni per le feste con materiali naturali. Con terra e muschio preparano una pianta da appendere.",
+    "L1_ITEMS": "**1. Al primo incontro del 5 dicembre**\n\nA) c’erano ancora molti posti liberi.  \nB) i posti per i bambini erano finiti.  \nC) mancavano le famiglie dei bambini.\n\n**2. Il 12 dicembre, subito dopo le due storie, i bambini**\n\nA) fanno merenda con le famiglie.  \nB) vanno a passeggiare nel parco.  \nC) realizzano dei biglietti da regalare.\n\n**3. Per risolvere il gioco del 19 mattina, i ragazzi**\n\nA) collaborano e usano gli indizi.  \nB) preparano ognuno una decorazione.  \nC) raccontano una storia ai più piccoli.\n\n**4. Per la seconda attività del 19 dicembre i ragazzi**\n\nA) restano nella sala della mattina.  \nB) si spostano in un parco.  \nC) entrano in una scuola primaria."
+  },
+  "answer_slots": {
+    "ANS_L1_ROWS": "| L1.1 | B | 开头说名额都满了，tutti occupati 对应选项中的 posti finiti。 |\n| L1.2 | C | 先听两个故事，接着做贺卡，最后才吃点心。散步是故事情节。 |\n| L1.3 | A | lavorano in squadra 表示合作，indizi nascosti 是解题线索。 |\n| L1.4 | B | 上午在广场的活动室，下午改去 Spina Verde 公园。 |"
+  },
+  "key": {
+    "L1.1": "B",
+    "L1.2": "C",
+    "L1.3": "A",
+    "L1.4": "B"
+  },
+  "glossario_candidates": [
+    [
+      "laboratorio",
+      "nome m.",
+      "工作坊",
+      "workshop",
+      "al primo laboratorio"
+    ],
+    [
+      "fare merenda",
+      "loc. verb.",
+      "吃点心",
+      "to have a snack",
+      "fanno merenda insieme"
+    ],
+    [
+      "indizio",
+      "nome m.",
+      "线索",
+      "clue",
+      "indizi nascosti"
+    ],
+    [
+      "appendere",
+      "verbo",
+      "悬挂",
+      "to hang up",
+      "una pianta da appendere"
+    ]
+  ]
+}
